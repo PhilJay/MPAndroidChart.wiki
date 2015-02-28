@@ -1,1 +1,1 @@
-Viewport
+ - <code>fitScreen()</code>: Resets all zooming and dragging and makes the chart fit exactly it's bounds.
