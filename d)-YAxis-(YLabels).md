@@ -45,6 +45,8 @@ At runtime, use ```public AxisDependency getAxisDependency()``` to determine the
  - <code>setShowOnlyMinMax(boolean enabled)</code>: If enabled, this axis will only show it's minimum and maximum value. This will ignore/override the defined label-count.
  - <code>setPosition(YAxisLabelPosition pos)</code>: Sets the position where the axis-labels should be drawn. Either INSIDE_CHART or OUTSIDE_CHART.
 
+Customizations that affect the value range of the axis **need to be applied before setting data** for the chart.
+
 **Custom formatting for axis labels**
  - <code>setValueFormatter(ValueFormatter f)</code>: Sets a custom `ValueFormatter` for this axis. This interface allows to format/modify the original label text and instead return a customized text.
 
