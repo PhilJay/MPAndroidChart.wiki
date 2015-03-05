@@ -1,1 +1,1 @@
-Welcome to the MPAndroidChart wiki!
+![1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/b)--Getting-Started)
