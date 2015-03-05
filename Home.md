@@ -5,3 +5,19 @@
 [3. YAxis (YLabels)](https://github.com/PhilJay/MPAndroidChart/wiki/YAxis-(YLabels))
 
 [4. XAxis (XLabels)](https://github.com/PhilJay/MPAndroidChart/wiki/XAxis-(XLabels))
+
+[5. Setting Data](https://github.com/PhilJay/MPAndroidChart/wiki/Setting-Data)
+
+[6. Setting Colors](https://github.com/PhilJay/MPAndroidChart/wiki/Setting-Colors)
+
+[7. Styling Data](https://github.com/PhilJay/MPAndroidChart/wiki/Styling-Data)
+
+[8. Legend](https://github.com/PhilJay/MPAndroidChart/wiki/Legend)
+
+[9. Dynamical & Realtime Data](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamical-&-Realtime-Data)
+
+[10. Animations](https://github.com/PhilJay/MPAndroidChart/wiki/Animations)
+
+[11. Modifying the Viewport](https://github.com/PhilJay/MPAndroidChart/wiki/Modifying-the-Viewport)
+
+[12. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
