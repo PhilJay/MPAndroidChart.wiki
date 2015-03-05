@@ -1,1 +1,1 @@
-![1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/Getting-Started)
+[1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/Getting-Started)
