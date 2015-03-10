@@ -4,7 +4,9 @@ This library allows you to fully customize the possible touch (and gesture) inte
  - <code>setTouchEnabled(boolean enabled)</code>: Allows to enable/disable all possible touch-interactions with the chart.
  - <code>setTouchEnabled(boolean enabled)</code>: Allows to enable/disable all possible touch-interactions with the chart.
  - <code>setDragEnabled(boolean enabled)</code>: Enables/disables dragging (panning) for the chart.
- - <code>setScaleEnabled(boolean enabled)</code>: Enables/disables scaling for the chart.
+ - <code>setScaleEnabled(boolean enabled)</code>: Enables/disables scaling for the chart on both axes.
+ - <code>setScaleXEnabled(boolean enabled)</code>:  Enables/disables scaling on the x-axis.
+ - <code>setScaleYEnabled(boolean enabled)</code>:  Enables/disables scaling on the y-axis.
  - <code>setPinchZoom(boolean enabled)</code>: If set to true, pinch-zooming is enabled. If disabled, x- and y-axis can be zoomed separately.
  - <code>setHighlightEnabled(boolean enabled)</code>: If set to true, highlighting/selecting values via touch is possible on the chart.
  - <code>setHighlightIndicatorEnabled(boolean enabled)</code>: If set to true, the indicator lines (or bars) that show which value has been selected are drawn.
