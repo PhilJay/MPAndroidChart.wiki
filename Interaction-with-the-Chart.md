@@ -85,3 +85,6 @@ Simply let your class that should receive the callbacks implement this interface
 ```java
 chart.setOnChartGestureListener(this);
 ```
+
+**Get all highlighted**
+ - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
