@@ -1,6 +1,7 @@
-**Clearing the chart**
+**Chart content**
  - <code>clear()</code>: Clears the chart of all data (by setting the data object to null). Calls `invalidate()` to refresh the chart.
  - <code>clearValues()</code>: Clears the chart of all DataSet objects and thereby all Entries. **Does not** remove the provided x-values from the chart. Calls `invalidate()` to refresh the chart.
+ - <code>isEmpty()</code>: Will return true if the charts data object is null, or if it contains no entries.
 
 **Some more methods** (of the `Chart` class)
 
