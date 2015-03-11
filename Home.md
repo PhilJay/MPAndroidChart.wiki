@@ -18,8 +18,8 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [9. Dynamical & Realtime Data](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamical-&-Realtime-Data)
 
-[10. Animations](https://github.com/PhilJay/MPAndroidChart/wiki/Animations)
+[10. Modifying the Viewport](https://github.com/PhilJay/MPAndroidChart/wiki/Modifying-the-Viewport)
 
-[11. Modifying the Viewport](https://github.com/PhilJay/MPAndroidChart/wiki/Modifying-the-Viewport)
+[11. Animations](https://github.com/PhilJay/MPAndroidChart/wiki/Animations)
 
 [12. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
