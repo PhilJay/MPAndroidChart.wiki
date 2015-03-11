@@ -22,4 +22,6 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [11. Animations](https://github.com/PhilJay/MPAndroidChart/wiki/Animations)
 
-[12. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
+[12. MarkerView (Popup-View)](https://github.com/PhilJay/MPAndroidChart/wiki/MarkerView)
+
+[13. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
