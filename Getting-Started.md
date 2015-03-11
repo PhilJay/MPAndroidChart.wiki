@@ -36,6 +36,9 @@ Here are some general styling methods you can directly use on the chart:
  - <code>setNoDataTextDescription(String desc)</code>: Sets the text that should appear if the chart is empty.
  - <code>setDrawGridBackground(boolean enabled)</code>: If enabled, the background rectangle behind the chart drawing-area will be drawn.
  - <code>setGridBackgroundColor(int color)</code>: Sets the color the grid-background should be drawn with.
+ - <code>setDrawBorders(boolean enabled)</code>: Enables / disables drawing the chart borders (lines surrounding the chart).
+ - <code>setBorderColor(int color)</code>: Sets the color of the chart border lines.
+ - <code>setBorderWidth(float width)</code>: Sets the width of the chart border lines in dp.
 
 **Useful getter methods**
  - <code>getData()</code>: Will return the data object you set for the chart.
