@@ -13,3 +13,8 @@ mChart.animateXY(3000, 3000); // animate horizontal and vertical 3000 millisecon
 ```
 
 If `animate(...)` (of any kind) is called, no further calling of `invalidate()` is necessary to refresh the chart.
+
+
+**Side note**
+
+Due the the removal of the _nineoldandroids-library_, **Animations will not work** on Android versions prior to 3.0 (API level 11). However, this will not cause the application to crash. Calling one of the above mentioned animation methods will simply do nothing in that case.
