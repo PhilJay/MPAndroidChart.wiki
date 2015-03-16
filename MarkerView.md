@@ -7,8 +7,8 @@ The `MakerView` class can be extended by any user created class in order to disp
 
 **Custom implementation**
 
-Below you can find an example of how a custom-implementation of the `MarkerView` could look like. Important are that you implement the following methods:
- - <code>refreshContent(Entry e, int dataSetIndex)</code>: This method gets called everytime the `MarkerView` is redrawn, and gives you the chance to update the content it displays.
+Below you can find an example of what a custom-implementation of the `MarkerView` could look like. Important is that you implement the following methods:
+ - <code>refreshContent(Entry e, int dataSetIndex)</code>: This method gets called everytime the `MarkerView` is redrawn, and gives you the chance to update the content it displays (e.g. set the text for a `TextView`, ...).
  - <code>getXOffset()</code>: Here, you should return the offset to the position on the x-axis where the marker is drawn. By default, the marker will be drawn with it's top left edge at the position of the entry.
  - <code>getYOffset()</code>: Here, you should return the offset to the position on the y-axis where the marker is drawn. By default, the marker will be drawn with it's top left edge at the position of the entry.
 
