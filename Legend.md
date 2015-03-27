@@ -17,12 +17,12 @@ Legend legend = chart.getLegend();
  - <code>setTypeface(Typeface tf)</code>: Sets a custom `Typeface` for the legend labels.
 
 **Customizing the legend**
- - <code>setPosition(LegendPosition pos)</code>: Sets the `LegendPosition` which defines where the `Legend` should appear. Choose between RIGHT_OF_CHART, RIGHT_OF_CHART_CENTER, RIGHT_OF_CHART_INSIDE, BELOW_CHART_LEFT, BELOW_CHART_RIGHT, BELOW_CHART_CENTER or PIECHART_CENTER (`PieChart` only).
+ - <code>setPosition(LegendPosition pos)</code>: Sets the `LegendPosition` which defines where the `Legend` should appear. Choose between RIGHT_OF_CHART, RIGHT_OF_CHART_CENTER, RIGHT_OF_CHART_INSIDE, BELOW_CHART_LEFT, BELOW_CHART_RIGHT, BELOW_CHART_CENTER or PIECHART_CENTER (`PieChart` only), ... and more.
  - <code>setForm(LegendForm shape)</code>: Sets the `LegendForm` that should be used. This is the shape that is drawn next to the legend-labels with the color of the `DataSet` the legend-entry represents. Choose between SQUARE, CIRCLE or LINE.
  - <code>setFormSize(float size)</code>: Sets the size of the legend-forms in dp.
  - <code>setXEntrySpace(float space)</code>: Sets the space between the legend-entries on the horizontal axis.
  - <code>setYEntrySpace(float space)</code>: Sets the space between the legend-entries on the vertical axis.
- - <code>setFprmToTextSpacefloat space)</code>: Sets the space between the legend-label and the corresponding legend-form.
+ - <code>setFormToTextSpacefloat space)</code>: Sets the space between the legend-label and the corresponding legend-form.
 
 Example:
 
@@ -35,6 +35,8 @@ Example:
     l.setForm(LegendForm.CIRCLE); // set what type of form/shape should be used
     l.setPosition(LegendPosition.BELOW_CHART_LEFT);
     l.setTypeface(...);
+    l.setTextSize(12f);
+    l.setTextColor(Color.BLACK);
     l.setXEntrySpace(5f); // set the space between the legend entries on the x-axis
     l.setYEntrySpace(5f); // set the space between the legend entries on the y-axis
     // and many more...
