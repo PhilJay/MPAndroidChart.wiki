@@ -27,9 +27,6 @@ Legend legend = chart.getLegend();
 Example:
 
 ```java
-    // setting data...
-    chart.setData(....);
-    
     Legend l = chart.getLegend();
     l.setFormSize(10f); // set the size of the legend forms/shapes
     l.setForm(LegendForm.CIRCLE); // set what type of form/shape should be used
