@@ -2,7 +2,7 @@ By default, all chart types support legends and will automatically generate and 
 
 The number of entries the automatically generated legend contains depends on the number of different colors (across all `DataSet` objects) as well as on the `DataSet` labels. The labels of the `Legend` depend on the labels set for the used `DataSet` objects in the chart. If no labels for the `DataSet` objects have been specified, the chart will automatically generate them. If multiple colors are used for one `DataSet`, those colors are **grouped** and only described by one label.
 
-For customizing the `Legend`, use you can retreive the `Legend` object from the chart **after setting data** using the `getLegend()` method. This method will return `null` if no data has been set:
+For customizing the `Legend`, use you can retreive the `Legend` object from the chart using the `getLegend()` method:
 
 ```java
 Legend legend = chart.getLegend();
