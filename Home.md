@@ -26,6 +26,10 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [13. The ChartData class](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class)
 
-[14. The DataSet class](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class)
+[14. Data classes in detail](https://github.com/PhilJay/MPAndroidChart/wiki/Data-classes-in-detail)
 
-[15. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
+[15. The DataSet class](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class)
+
+[16. DataSet classes in detail](https://github.com/PhilJay/MPAndroidChart/wiki/DataSet-classes-in-detail)
+
+[17. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
