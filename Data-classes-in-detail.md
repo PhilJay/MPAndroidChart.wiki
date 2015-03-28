@@ -1,1 +1,1 @@
-detail
+This wiki entry focuses on the subclasses of the `ChartData` class.
