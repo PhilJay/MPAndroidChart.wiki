@@ -22,3 +22,9 @@ Below mentioned methods are only applicable for the specifically mentioned `Data
  - <code>setCircleColorHole(int color)</code>: Sets the color of the inner circle of the line-circles (the hole).
  - <code>setDrawCircleHole(boolean enabled)</code>: Set this to true to allow drawing a hole in each circle of this dataset. If set to false, circles will be drawn filled (without hole).
  - <code>enableDashedLine(float lineLength, float spaceLength, float phase)</code>: Enables the line to be drawn in dashed mode, e.g. like this "- - - - - -". "lineLength" is the length of the line pieces, "spaceLength" is the length of space in between the pieces, "phase" is the offset, in degrees (normally, use 0)
+
+**BarDataSet** (class `BarDataSet`)
+ - <code>setBarSpacePercent(float percent)</code>: Sets the space between the bars in percent of the total bar width.
+ - <code>setBarShadowColor(int color)</code>: Sets the color used for drawing the bar-shadows. The bar shadows is a surface behind the bar that indicates the maximum value. Don't for get to use `getResources().getColor(...)` to set this. Or `Color.rgb(...)`.
+ - <code>setHighLightAlpha(int alpha)</code>: Set the alpha value (transparency) that is used for drawing the highlight indicator bar. min = 0 (fully transparent), max = 255 (fully opaque).
+ - <code>setStackLabels(String[] labels)</code>: Sets labels for different values of bar-stacks, in case there are one.
