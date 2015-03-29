@@ -12,7 +12,7 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [6. Setting Colors](https://github.com/PhilJay/MPAndroidChart/wiki/Setting-Colors)
 
-[7. Styling Data](https://github.com/PhilJay/MPAndroidChart/wiki/Styling-Data)
+[7. Specific chart settings](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings)
 
 [8. Legend](https://github.com/PhilJay/MPAndroidChart/wiki/Legend)
 
