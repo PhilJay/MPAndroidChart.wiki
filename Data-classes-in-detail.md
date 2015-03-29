@@ -16,3 +16,25 @@ All other subclasses of `ChartData` not mentioned here do not provide any specif
 
 This data object is designed to contain instances of all other data objects. Use the `setData(...)` methods to provide the data for this object. This is used for the `CombinedChart` only.
 
+This is what it looks like internally:
+
+```java
+public class CombinedData extends ChartData {
+    
+    // ...
+
+    public CombinedData(List<String> xVals) { ... }
+
+    public CombinedData(String[] xVals) { ... }
+
+    public void setData(LineData data) { ... }
+
+    public void setData(BarData data) { ... }
+
+    public void setData(ScatterData data) { ... }
+
+    public void setData(CandleData data) { ... }
+
+    // ...
+}
+```
