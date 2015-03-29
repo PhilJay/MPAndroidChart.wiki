@@ -1,3 +1,5 @@
+This wiki entry is intended to provide better insight into the data model behind _MPAndroidChart_.
+
 The `ChartData` class is the baseclass of all data classes (subclasses), like `LineData`, `BarData`, ... and so on. It is used to provide data for the `Chart` via the `setData(...)` method of the chart.
 
 ```java
