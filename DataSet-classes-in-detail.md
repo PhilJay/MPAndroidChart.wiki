@@ -1,6 +1,17 @@
 This wiki entry focuses on the subclasses of the `DataSet` class. 
 All other subclasses of `DataSet` not mentioned here do not provide any specific enhancements.
 
+**Line-, Bar-, Scatter- & CandleDataSet** (below mentioned methods can be used for any of the mentioned `DataSet` classes)
+ - <code>setHighLightColor(int color)</code>: Sets the color that is used for drawing the highlight indicators. Don't forget to resolve the color using `getResources().getColor(...)` or `Color.rgb(...)` (or simply `Color.BLACK`).
+
+**Line- & RadarDataSet** (methods only for `LineDataSet` and `RadarDataSet`)
+ - <code>setFillColor(int color)</code>: Sets the color that is used for filling the line surface.
+ - <code>setFillAlpha(int alpha)</code>: Sets the alpha value (transparency) that is used for filling the line surface (0-255), default: 85, 255 = fully opaque, 0 = fully transparent
+ - <code>setDrawFilled(boolean filled)</code>: Set to true if the DataSet should be drawn filled (surface, area), and not just as a line, disabling this will give great performance boost! default: false
+ - <code>setLineWidth(float width)</code>: Set the line width for this DataSet (min = 0.2f, max = 10f); default 1f NOTE: thinner line == better performance, thicker line == worse performance
+
+Below mentioned methods are only applicable for the specifically mentioned `DataSet` subclass.
+
 **LineDataSet** (class `LineDataSet`)
  - <code>setCircleSize(float size)</code>: Sets the size (radius) of the circle shaped value indicators, default size = 4f
  - <code>setDrawCircles(boolean enabled)</code>: Set this to true to enable the drawing of circle indicators for this `LineDataSet`, default true
