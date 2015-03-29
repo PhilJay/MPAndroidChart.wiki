@@ -28,3 +28,15 @@ Below mentioned methods are only applicable for the specifically mentioned `Data
  - <code>setBarShadowColor(int color)</code>: Sets the color used for drawing the bar-shadows. The bar shadows is a surface behind the bar that indicates the maximum value. Don't for get to use `getResources().getColor(...)` to set this. Or `Color.rgb(...)`.
  - <code>setHighLightAlpha(int alpha)</code>: Set the alpha value (transparency) that is used for drawing the highlight indicator bar. min = 0 (fully transparent), max = 255 (fully opaque).
  - <code>setStackLabels(String[] labels)</code>: Sets labels for different values of bar-stacks, in case there are one.
+
+**ScatterDataSet** (class `ScatterDataSet`)
+ - <code>setScatterShapeSize(float size)</code>: Sets the size in density pixels the drawn scattershape will have. This only applies for non custom shapes.
+ - <code>setScatterShape(ScatterShape shape)</code>: Sets the shape that is drawn on the position where the values are at.
+
+**CandleDataSet** (class `CandleDataSet`)
+ - <code>setBodySpace(float space)</code>: Sets the space that is left out on the left and right side of each candle body, default 0.1f (10%), max 0.45f, min 0f
+ - <code>setShadowWidth(float width)</code>: Sets the width of the candle-shadow-line in dp. Default 3f.
+
+**PieDataSet** (class `PieDataSet`)
+ - <code>setSliceSpace(float degrees)</code>: Sets the space that is left out between the piechart-slices, default: 0° --> no space, maximum 45, minimum 0 (no space)
+ - <code>setSelectionShift(float shift)</code>: Sets the distance the highlighted piechart-slice of this DataSet is "shifted" away from the center of the chart, default 12f
