@@ -3,6 +3,19 @@
  - <code>clearValues()</code>: Clears the chart of all DataSet objects and thereby all Entries. **Does not** remove the provided x-values from the chart. Calls `invalidate()` to refresh the chart.
  - <code>isEmpty()</code>: Will return true if the charts data object is null, or if it contains no entries.
 
+**Useful getter methods**
+ - <code>getData()</code>: Will return the data object you set for the chart.
+ - <code>getViewPortHandler()</code>: Will return `ViewPortHandler` object of the chart that contains information about the charts size and bounds (offsets, content-area).
+ - <code>getRenderer()</code>: Returns the main `DataRenderer` that is responsible for drawing the chart data.
+ - <code>getCenter()</code>: Returns the center point of the whole chart-view.
+ - <code>getCenterOffsets()</code>: Returns the center point of the chart drawing-area.
+ - <code>getAverage()</code>: Returns the average value across all values the chart holds.
+ - <code>getPercentOfTotal(float value)</code>: Returns the percentage the provided value makes up of the total value-sum inside the chart.
+ - <code>getValueCount()</code>: Returns the total number of values the chart holds.
+ - <code>getValueSum()</code>: Returns the sum of all values inside the chart.
+ - <code>getYMin()</code>: Returns lowest value the chart holds.
+ - <code>getYMax()</code>: Returns biggest value the chart holds.
+
 **Some more methods** (of the `Chart` class)
 
  - <code>saveToGallery(String title)</code>: Saves the current chart state as an image to the gallery.
