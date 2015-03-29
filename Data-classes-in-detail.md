@@ -13,5 +13,6 @@ All other subclasses of `ChartData` not mentioned here do not provide any specif
  - <code>setDataSet(PieDataSet set)</code>: Sets the `PieDataSet` this data object should represent.
 
 **CombinedData** (class `CombinedData`)
+
 This data object is designed to contain instances of all other data objects. Use the `setData(...)` methods to provide the data for this object. This is used for the `CombinedChart` only.
 
