@@ -21,4 +21,4 @@ The following mentioned methods are implemented in the `ChartData` class and can
  - <code>contains(T dataSet)</code>: Returns true if this data object contains the provided `DataSet`, false if not.
 
 **Clearing**
- - <code>clearValues()</code>: The data object of all `DataSet` objects and thereby all `Entries`. Does not remove the provided x-values. 
+ - <code>clearValues()</code>: Clears the data object of all `DataSet` objects and thereby all `Entries`. Does not remove the provided x-values. 
