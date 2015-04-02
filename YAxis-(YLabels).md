@@ -86,6 +86,7 @@ The `YAxis` supports so called `LimitLines` that allow to present special infoma
 - <code>addLimitLine(LimitLine l)</code>: Adds a new `LimitLine` to this axis.
 - <code>removeLimitLine(LimitLine l)</code>: Removes the specified `LimitLine` from this axis.
 - More methods for adding / removing available as well.
+- <code>setDrawLimitLinesBehindData(boolean enabled)</code>: Allows to control the z-order between the `LimitLines` and the actual data. If this is set to true, the `LimitLines` are drawn behind the actual data, otherwise on top. Default: false
 
 Limit lines (class `LimitLine`) are (as the name might indicate) plain and simple lines can be used to **provide additional information** for the user. 
 
