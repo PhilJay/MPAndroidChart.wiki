@@ -32,6 +32,8 @@ At runtime, use ```public AxisDependency getAxisDependency()``` to determine the
  - <code>setGridLineWidth(float width)</code>: Sets the width of the grid-lines of this axis.
  - <code>setAxisLineColor(int color)</code>: Sets the color of the axis-line of this axis.
  - <code>setAxisLineWidth(float width)</code>: Sets the width of the axis-line of this axis.
+ - <code>enableGridDashedLine(float lineLength, float spaceLength, float phase)</code>: Enables the grid line to be drawn in dashed mode, e.g. like this "- - - - - -". "lineLength" controls the length of the line pieces, "spaceLength" controls the space between the lines, "phase" controls the starting point.
+
 
 **Customizing the axis values**
  - <code>setStartAtZero(boolean enabled)</code>: If this is enabled, this axis will always have it's minimum value at zero (0), no matter which kind of data the chart displays.
