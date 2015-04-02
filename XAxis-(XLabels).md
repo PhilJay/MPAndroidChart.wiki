@@ -24,6 +24,7 @@ XAxis xAxis = chart.getXAxis();
  - <code>setGridLineWidth(float width)</code>: Sets the width of the grid-lines of this axis.
  - <code>setAxisLineColor(int color)</code>: Sets the color of the axis-line of this axis.
  - <code>setAxisLineWidth(float width)</code>: Sets the width of the axis-line of this axis.
+ - <code>enableGridDashedLine(float lineLength, float spaceLength, float phase)</code>: Enables the grid line to be drawn in dashed mode, e.g. like this "- - - - - -". "lineLength" controls the length of the line pieces, "spaceLength" controls the space between the lines, "phase" controls the starting point.
 
 **Customizing the axis values**
  - <code>setAdjustXLabels(boolean enabled)</code>: If set to true, the x-axis entries will adjust themselves when scaling. If set to false, the x-axis entries will always stay the same.
@@ -42,4 +43,3 @@ xAxis.setDrawGridLines(false);
 // and more...
 
 ```
-
