@@ -5,6 +5,8 @@ This library has various methods for modifying the viewport (what is visible on 
 **Restraining what's visible**
  - <code>setVisibleXRange(float xRange)</code>: Sets the size of the area (range on the x-axis) that should be maximum visible at once. If this is e.g. set to 10, no more than 10 values on the x-axis can be viewed at once without scrolling.
  - <code>setVisibleYRange(float yRange, AxisDependency axis)</code>: Sets the size of the area (range on the y-axis) that should be maximum visible at once. You also need to provide the axis this constraint should apply to.
+ - <code>setViewPortOffsets(float left, float top, float right, float bottom)</code>: Sets custom offsets for the current ViewPort (the offsets on the sides of the actual chart window). Setting this will prevent the chart from automatically calculating it's offsets. Use `resetViewPortOffsets()` to undo this.
+ - <code>resetViewPortOffsets()</code>: Resets all custom offsets set via `setViewPortOffsets(...)` method. Allows the chart to again calculate all offsets automatically.
 
 **Moving the view** (where it is aimed)
  - <code>fitScreen()</code>: Resets all zooming and dragging and makes the chart fit exactly it's bounds (fully zoom out).
@@ -25,5 +27,4 @@ chart.moveViewToX(10); // set the left edge of the chart to x-index 10
 // refresh
 chart.invalidate();
 ```
-
 
