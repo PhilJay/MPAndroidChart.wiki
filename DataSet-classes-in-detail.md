@@ -36,6 +36,9 @@ Below mentioned methods are only applicable for the specifically mentioned `Data
 **CandleDataSet** (class `CandleDataSet`)
  - <code>setBodySpace(float space)</code>: Sets the space that is left out on the left and right side of each candle body, default 0.1f (10%), max 0.45f, min 0f
  - <code>setShadowWidth(float width)</code>: Sets the width of the candle-shadow-line in dp. Default 3f.
+ - <code>setShadowColor(int color)</code>: Sets the color of the candle-shadow-line.
+
+Information concerning `CandleDataSet` colors: The usual `setColors(...)`, `setColor(...)`, ... methods only set the color of the body in the candlestickchart. Use `setShadowColor(...)` to modify the shadow line color.
 
 **PieDataSet** (class `PieDataSet`)
  - <code>setSliceSpace(float degrees)</code>: Sets the space that is left out between the piechart-slices, default: 0° --> no space, maximum 45, minimum 0 (no space)
