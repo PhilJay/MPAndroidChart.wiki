@@ -12,7 +12,8 @@ This library allows you to fully customize the possible touch (and gesture) inte
  - <code>setHighlightIndicatorEnabled(boolean enabled)</code>: If set to true, the indicator lines (or bars) that show which value has been selected are drawn.
 
 **Highlighting programmatically**
-- <code>highlightValues(Highlight[] highs)</code>: Highlights the values at the given indices in the given DataSets. Provide null or an empty array to undo all highlighting.
+ - <code>highlightValues(Highlight[] highs)</code>: Highlights the values at the given indices in the given DataSets. Provide null or an empty array to undo all highlighting.
+ - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
 
 **Selection callbacks**
 
@@ -78,6 +79,15 @@ public interface OnChartGestureListener {
      * @param velocityY
      */
     public void onChartFling(MotionEvent me1, MotionEvent me2, float velocityX, float velocityY);
+
+   /**
+     * Callbacks when the chart is scaled / zoomed via pinch zoom gesture.
+     * 
+     * @param me
+     * @param scaleX scalefactor on the x-axis
+     * @param scaleY scalefactor on the y-axis
+     */
+    public void onChartScale(MotionEvent me, float scaleX, float scaleY);
 }
 ```
 
@@ -85,6 +95,3 @@ Simply let your class that should receive the callbacks implement this interface
 ```java
 chart.setOnChartGestureListener(this);
 ```
-
-**Get all highlighted**
- - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
