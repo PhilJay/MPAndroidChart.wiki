@@ -39,3 +39,4 @@ Here are some general styling methods you can directly use on the chart:
  - <code>setDrawBorders(boolean enabled)</code>: Enables / disables drawing the chart borders (lines surrounding the chart).
  - <code>setBorderColor(int color)</code>: Sets the color of the chart border lines.
  - <code>setBorderWidth(float width)</code>: Sets the width of the chart border lines in dp.
+ - <code>setMaxVisibleValueCount(int count)</code>: Sets the number of maximum visible drawn value-labels on the chart. This only takes affect when `setDrawValues()` is enabled.
