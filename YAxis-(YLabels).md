@@ -55,30 +55,3 @@ yAxis.setValueFormatter(new MyValueFormatter());
 //... and more
 
 ```
-
-**Limit Lines**
-
-The `YAxis` supports so called `LimitLines` that allow to present special infomation, like borders or constraints. This is how you add and remove `LimitLines` from the `YAxis`:
-
-- <code>addLimitLine(LimitLine l)</code>: Adds a new `LimitLine` to this axis.
-- <code>removeLimitLine(LimitLine l)</code>: Removes the specified `LimitLine` from this axis.
-- More methods for adding / removing available as well.
-- <code>setDrawLimitLinesBehindData(boolean enabled)</code>: Allows to control the z-order between the `LimitLines` and the actual data. If this is set to true, the `LimitLines` are drawn behind the actual data, otherwise on top. Default: false
-
-Limit lines (class `LimitLine`) are (as the name might indicate) plain and simple lines can be used to **provide additional information** for the user. 
-
-As an example, your chart might display various blood pressure measurement results the user logged with an application. In order to inform the user that a systolic blood pressure of over 140 mmHg is considered to be a health risk, you could add a `LimitLine` at 140 to provide that information.
-
-Example: 
-```java
-YAxis leftAxis = chart.getAxisLeft();
-
-LimitLine ll = new LimitLine(140f, "Critical Blood Pressure");
-ll.setLineColor(Color.RED);
-ll.setLineWidth(4f);
-ll.setTextColor(Color.BLACK);
-ll.setTextSize(12f);
-// .. and more styling options
-
-leftAxis.addLimitLine(ll);
-```
