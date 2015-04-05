@@ -1,11 +1,5 @@
 The `YAxis` class (in versions older than 2.0.0 `YLabels` called), is the data and **information container for everything related with the vertical-axis**. Each Line-, Bar-, Scatter or CandleStickChart has a left and a right `YAxis` object, responsible for either the left, or the right axis respectively. The RadarChart has only one `YAxis`. By default, both axes of the chart are enabled and will be drawn.
 
-The `YAxis` class allows specific styling and consists (can consist) of the following components/parts:
- - The labels (drawn in vertical alignment), which contain the axis description values
- - A so called "axis-line" that is drawn directly next to and parallel to the labels
- - The "grid-lines", each originating from an axis-label in horizontal direction
- - `LimitLines`, that allow to present special infomation, like borders or constraints
-
 In order to **acquire an instance** of the `YAxis` class, call one of the following methods:
 ```java
 YAxis leftAxis = chart.getAxisLeft();
@@ -17,23 +11,6 @@ YAxis yAxis = radarChart.getYAxis(); // this method radarchart only
 ```
 
 At runtime, use ```public AxisDependency getAxisDependency()``` to determine the side of the chart this axis represents.
-
-**Control which parts (of the axis) should be drawn**
- - <code>setEnabled(boolean enabled)</code>: Sets the axis enabled or disabled. If disabled, no part of the axis will be drawn.
- - <code>setDrawAxisLine(boolean enabled)</code>: Set this to true if the line alongside the axis (axis-line) should be drawn or not.
- - <code>setDrawGridLines(boolean enabled)</code>:  Set this to true to enable drawing the grid lines for the axis.
- - <code>setDrawLabels(boolean enabled)</code>: Set this to true to enable drawing the labels of the axis.
-
-**Styling / modifying the axis**
- - <code>setTextColor(int color)</code>: Sets the color of the axis labels.
- - <code>setTextSize(float size)</code>: Sets the text-size of the axis labels in dp.
- - <code>setTypeface(Typeface tf)</code>: Sets a custom `Typeface` for the axis labels.
- - <code>setGridColor(int color)</code>: Sets the color of the grid-lines of this axis.
- - <code>setGridLineWidth(float width)</code>: Sets the width of the grid-lines of this axis.
- - <code>setAxisLineColor(int color)</code>: Sets the color of the axis-line of this axis.
- - <code>setAxisLineWidth(float width)</code>: Sets the width of the axis-line of this axis.
- - <code>enableGridDashedLine(float lineLength, float spaceLength, float phase)</code>: Enables the grid line to be drawn in dashed mode, e.g. like this "- - - - - -". "lineLength" controls the length of the line pieces, "spaceLength" controls the space between the lines, "phase" controls the starting point.
-
 
 **Customizing the axis values**
  - <code>setStartAtZero(boolean enabled)</code>: If this is enabled, this axis will always have it's minimum value at zero (0), no matter which kind of data the chart displays.
