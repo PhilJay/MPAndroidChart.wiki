@@ -10,22 +10,6 @@ In order to **acquire an instance** of the `XAxis` class, do the following:
 XAxis xAxis = chart.getXAxis();
 ```
 
-**Control which parts (of the axis) should be drawn**
- - <code>setEnabled(boolean enabled)</code>: Sets the axis enabled or disabled. If disabled, no part of the axis will be drawn.
- - <code>setDrawAxisLine(boolean enabled)</code>: Set this to true if the line alongside the axis (axis-line) should be drawn or not.
- - <code>setDrawGridLines(boolean enabled)</code>:  Set this to true to enable drawing the grid lines for the axis.
- - <code>setDrawLabels(boolean enabled)</code>: Set this to true to enable drawing the labels of the axis.
-
-**Styling / modifying the axis**
- - <code>setTextColor(int color)</code>: Sets the color of the axis labels.
- - <code>setTextSize(float size)</code>: Sets the text-size of the axis labels in dp.
- - <code>setTypeface(Typeface tf)</code>: Sets a custom `Typeface` for the axis labels.
- - <code>setGridColor(int color)</code>: Sets the color of the grid-lines of this axis.
- - <code>setGridLineWidth(float width)</code>: Sets the width of the grid-lines of this axis.
- - <code>setAxisLineColor(int color)</code>: Sets the color of the axis-line of this axis.
- - <code>setAxisLineWidth(float width)</code>: Sets the width of the axis-line of this axis.
- - <code>enableGridDashedLine(float lineLength, float spaceLength, float phase)</code>: Enables the grid line to be drawn in dashed mode, e.g. like this "- - - - - -". "lineLength" controls the length of the line pieces, "spaceLength" controls the space between the lines, "phase" controls the starting point.
-
 **Customizing the axis values**
  - <code>setAdjustXLabels(boolean enabled)</code>: If set to true, the x-axis entries will adjust themselves when scaling. If set to false, the x-axis entries will always stay the same.
  - <code>setAvoidFirstLastClipping(boolean enabled)</code>: If set to true, the chart will avoid that the first and last axis label entry in the x-axis "clip" off the edge of the chart or the screen.
