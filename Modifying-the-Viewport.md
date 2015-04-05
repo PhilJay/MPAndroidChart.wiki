@@ -12,7 +12,8 @@ This library has various methods for modifying the viewport (what is visible on 
  - <code>fitScreen()</code>: Resets all zooming and dragging and makes the chart fit exactly it's bounds (fully zoom out).
  - <code>moveViewToX(float xIndex)</code>: Moves the left side (edge) of the current viewport to the specified x-index.
  - <code>moveViewToY(float yValue, AxisDependency axis)</code>: Centers the viewport to the specified y-value on the provided y-axis (left or right).
- - <code>moveViewTo(float xIndex, float yValue, AxisDependency axis)</code>: This will move the left side of the current viewport to the specified x-index on the x-axis, and center the viewport to the specified y-value on the provided y-axis.
+ - <code>moveViewTo(float xIndex, float yValue, AxisDependency axis)</code>: This will move the left side of the current viewport to the specified x-index on the x-axis, and center the viewport to the specified y-value on the provided y-axis (makes sense incombination with `setVisibleXRange(...)` and `setVisibleYRange(...)`.
+ - <code>centerViewTo(int xIndex, float yValue, AxisDependency axis)</code>: This will move the center of the current viewport to the specified x-index and y-value (makes sense incombination with `setVisibleXRange(...)` and `setVisibleYRange(...)`.
  
 
 
