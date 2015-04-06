@@ -15,6 +15,8 @@
  - <code>getValueSum()</code>: Returns the sum of all values inside the chart.
  - <code>getYMin()</code>: Returns lowest value the chart holds.
  - <code>getYMax()</code>: Returns biggest value the chart holds.
+ - <code>getLowestVisibleXIndex()</code>: Returns the lowest x-index (value on the x-axis) that is still visible on the chart.
+ - <code>getHighestVisibleXIndex()</code>: Returns the highest x-index (value on the x-axis) that is still visible on the chart.
 
 **Some more methods** (of the `Chart` class)
 
