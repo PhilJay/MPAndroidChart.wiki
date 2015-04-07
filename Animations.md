@@ -64,7 +64,18 @@ mChart.animateXY(3000, 3000, AnimationEasing.EasingOption.EaseOutBack);
 You can also **create your own** easing functions by implementing the `EasingFunction` interface:
 
 ```java
+ /**
+  * Interface for creating custom made easing functions. 
+  */
   public static interface EasingFunction {
-      public float ease(long elapsed, long duration)
+
+      /**
+       * Called each time the animation state is updated.
+       * 
+       * @param elapsed - the time that has passed so far
+       * @param duration - the total animation duration
+       * @return
+       */
+      public float ease(long elapsed, long duration);
   }
 ```
