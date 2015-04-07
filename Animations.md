@@ -15,6 +15,56 @@ mChart.animateXY(3000, 3000); // animate horizontal and vertical 3000 millisecon
 If `animate(...)` (of any kind) is called, no further calling of `invalidate()` is necessary to refresh the chart.
 
 
-**Side note**
+**Animation easing**
 
-Due the the removal of the _nineoldandroids-library_, **Animations will not work** on Android versions prior to 3.0 (API level 11). However, this will not cause the application to crash. Calling one of the above mentioned animation methods will simply do nothing in that case.
+This library allows you to apply nice easing functions to your animations. You can choose between the following predefined easing functions:
+
+```java
+  public enum EasingOption {
+      Linear,
+      EaseInQuad,
+      EaseOutQuad,
+      EaseInOutQuad,
+      EaseInCubic,
+      EaseOutCubic,
+      EaseInOutCubic,
+      EaseInQuart,
+      EaseOutQuart,
+      EaseInOutQuart,
+      EaseInQuint,
+      EaseOutQuint,
+      EaseInOutQuint,
+      EaseInSine,
+      EaseOutSine,
+      EaseInOutSine,
+      EaseInExpo,
+      EaseOutExpo,
+      EaseInOutExpo,
+      EaseInCirc,
+      EaseOutCirc,
+      EaseInOutCirc,
+      EaseInElastic,
+      EaseOutElastic,
+      EaseInOutElastic,
+      EaseInBack,
+      EaseOutBack,
+      EaseInOutBack,
+      EaseInBounce,
+      EaseOutBounce,
+      EaseInOutBounce,
+  }
+```
+
+Call any animation method with an easing function:
+```java
+// animate both axes with easing
+mChart.animateXY(3000, 3000, AnimationEasing.EasingOption.EaseOutBack); 
+```
+
+You can also **create your own** easing functions by implementing the `EasingFunction` interface:
+
+```java
+  public static interface EasingFunction {
+      public float ease(long elapsed, long duration)
+  }
+```
