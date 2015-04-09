@@ -1,3 +1,5 @@
+Note: **ANIMATIONS ONLY WORK FOR API LEVEL 11 (Android 3.0.x) AND HIGHER**.
+
 All chart types support animations that can be used to create / build up the chart in an awesome looking way. Three different kinds of animation methods exist that animate either both, or x- and y-axis separately:
 
  - `animateX(int durationMillis)`: Animates the charts values on the horizontal axis, meaning that the chart will build up within the specified time from left to right.
@@ -17,10 +19,10 @@ If `animate(...)` (of any kind) is called, no further calling of `invalidate()` 
 
 **Animation easing**
 
-This library allows you to apply nice easing functions to your animations. You can choose between the following predefined easing functions:
+This library allows you to apply nice easing functions to your animations. You can choose between the following static **predefined** easing functions:
 
 ```java
-  public enum EasingOption {
+  public interface EasingFunction {
       Linear,
       EaseInQuad,
       EaseOutQuad,
@@ -55,10 +57,10 @@ This library allows you to apply nice easing functions to your animations. You c
   }
 ```
 
-Call any animation method with an easing function:
+Call any animation method with a predefined easing function:
 ```java
 // animate both axes with easing
-mChart.animateXY(3000, 3000, AnimationEasing.EasingOption.EaseOutBack); 
+mChart.animateXY(3000, 3000, EasingFunction.EaseOutBack); 
 ```
 
 You can also **create your own** easing functions by implementing the `EasingFunction` interface:
@@ -67,15 +69,11 @@ You can also **create your own** easing functions by implementing the `EasingFun
  /**
   * Interface for creating custom made easing functions. 
   */
-  public static interface EasingFunction {
-
-      /**
-       * Called each time the animation state is updated.
-       * 
-       * @param elapsed - the time that has passed so far
-       * @param duration - the total animation duration
-       * @return
-       */
-      public float ease(long elapsed, long duration);
+  public interface EasingFunction {
+     /**
+      * Called everytime the animation is updated.
+      * @param input - the time passed since the animation started (value between 0 and 1)
+      */
+      public float getInterpolation(float input);
   }
 ```
