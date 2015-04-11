@@ -90,7 +90,7 @@ Basically, there are two ways of easing your animation:
   }
  ```
 
- Then call it this way (be aware, this will not run below Android 3.0):
+ Then call it this way (be aware, this will not run below Android 3.0 and crash):
  ```java
  // animate both axes with easing
  mChart.animateY(3000, new MyEasingFunction()); 
