@@ -59,7 +59,7 @@ This library allows you to apply nice easing functions to your animations. You c
 
 Basically, there are two ways of easing your animation: 
 
-1. Predefined easing options: (this code will run on any Android version)
+**1. Predefined easing options**: (this code will run on any Android version)
  ```java
  public void animateXY(int xduration, int yduration, Easing.EasingOption option); 
  ```
@@ -71,7 +71,7 @@ Basically, there are two ways of easing your animation:
  ```
  **Always use** `Easing.EasingOption` for predefined animation easing when you want your code to run below Android 3.0 (API level 11).
 
-2. Custom easing functions: (custom easing functions will crash below Android 3.0)
+**2. Custom easing functions**: (custom easing functions will crash below Android 3.0)
  ```java
  public void animateXY(int xduration, int yduration, EasingFunction function); 
  ```
