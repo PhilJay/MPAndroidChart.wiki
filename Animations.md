@@ -57,15 +57,26 @@ This library allows you to apply nice easing functions to your animations. You c
   }
 ```
 
-Call any animation method with a predefined easing function:
+Basically, there are two ways of easing your animation: 
+
+ - For predefined easing options: (this code will run on any Android version)
+```java
+public void animateXY(int xduration, int yduration, Easing.EasingOption option); 
+```
+
+Call any animation method with a predefined easing option:
 ```java
 // animate both axes with easing
 mChart.animateXY(3000, 3000, Easing.EasingOption.EaseOutBack); 
 ```
-
 **Always use** `Easing.EasingOption` for predefined animation easing when you want your code to run below Android 3.0 (API level 11).
 
-You can also **create your own** easing functions by creating your own easing-function class and implementing the `EasingFunction` interface:
+ - For custom easing functions: (custom easing functions will crash below Android 3.0)
+```java
+public void animateXY(int xduration, int yduration, EasingFunction function); 
+```
+
+**Create your own** easing functions by creating your own easing-function class and implementing the `EasingFunction` interface:
 
 ```java
  /**
