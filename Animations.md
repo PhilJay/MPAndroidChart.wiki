@@ -19,10 +19,10 @@ If `animate(...)` (of any kind) is called, no further calling of `invalidate()` 
 
 **Animation easing**
 
-This library allows you to apply nice easing functions to your animations. You can choose between the following static **predefined** easing functions:
+This library allows you to apply nice easing functions to your animations. You can choose between the following static **predefined** `Easing.EasingOption`:
 
 ```java
-  public interface EasingFunction {
+  public enum EasingOption {
       Linear,
       EaseInQuad,
       EaseOutQuad,
@@ -60,10 +60,12 @@ This library allows you to apply nice easing functions to your animations. You c
 Call any animation method with a predefined easing function:
 ```java
 // animate both axes with easing
-mChart.animateXY(3000, 3000, EasingFunction.EaseOutBack); 
+mChart.animateXY(3000, 3000, Easing.EasingOption.EaseOutBack); 
 ```
 
-You can also **create your own** easing functions by implementing the `EasingFunction` interface:
+**Always use** `Easing.EasingOption` for predefined animation easing when you want your code to run below Android 3.0 (API level 11).
+
+You can also **create your own** easing functions by creating your own easing-function class and implementing the `EasingFunction` interface:
 
 ```java
  /**
@@ -76,4 +78,10 @@ You can also **create your own** easing functions by implementing the `EasingFun
       */
       public float getInterpolation(float input);
   }
+```
+
+Then call it this way (be aware, this will not run below Android 3.0):
+```java
+// animate both axes with easing
+mChart.animateXY(3000, 3000, new MyEasingFunction()); 
 ```
