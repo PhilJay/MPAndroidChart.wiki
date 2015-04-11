@@ -1,6 +1,6 @@
 Note: **ANIMATIONS ONLY WORK FOR API LEVEL 11 (Android 3.0.x) AND HIGHER**.
 
-On lower Android versions, animations will not be executed (but also will not crash).
+On lower Android versions, animations will not be executed (but will not crash).
 
 All chart types support animations that can be used to create / build up the chart in an awesome looking way. Three different kinds of animation methods exist that animate either both, or x- and y-axis separately:
 
