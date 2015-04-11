@@ -59,26 +59,26 @@ This library allows you to apply nice easing functions to your animations. You c
 
 Basically, there are two ways of easing your animation: 
 
- - For predefined easing options: (this code will run on any Android version)
-```java
-public void animateXY(int xduration, int yduration, Easing.EasingOption option); 
-```
+1. Predefined easing options: (this code will run on any Android version)
+ ```java
+ public void animateXY(int xduration, int yduration, Easing.EasingOption option); 
+ ```
 
-Call any animation method with a predefined easing option:
-```java
-// animate both axes with easing
-mChart.animateXY(3000, 3000, Easing.EasingOption.EaseOutBack); 
-```
-**Always use** `Easing.EasingOption` for predefined animation easing when you want your code to run below Android 3.0 (API level 11).
+ Call any animation method with a predefined easing option:
+ ```java
+ // animate both axes with easing
+ mChart.animateXY(3000, 3000, Easing.EasingOption.EaseOutBack); 
+ ```
+ **Always use** `Easing.EasingOption` for predefined animation easing when you want your code to run below Android 3.0 (API level 11).
 
- - For custom easing functions: (custom easing functions will crash below Android 3.0)
-```java
-public void animateXY(int xduration, int yduration, EasingFunction function); 
-```
+2. Custom easing functions: (custom easing functions will crash below Android 3.0)
+ ```java
+ public void animateXY(int xduration, int yduration, EasingFunction function); 
+ ```
 
-**Create your own** easing functions by creating your own easing-function class and implementing the `EasingFunction` interface:
+ **Create your own** easing functions by creating your own easing-function class and implementing the `EasingFunction` interface:
 
-```java
+ ```java
  /**
   * Interface for creating custom made easing functions. 
   */
@@ -89,10 +89,10 @@ public void animateXY(int xduration, int yduration, EasingFunction function);
       */
       public float getInterpolation(float input);
   }
-```
+ ```
 
-Then call it this way (be aware, this will not run below Android 3.0):
-```java
-// animate both axes with easing
-mChart.animateXY(3000, 3000, new MyEasingFunction()); 
-```
+ Then call it this way (be aware, this will not run below Android 3.0):
+ ```java
+ // animate both axes with easing
+ mChart.animateXY(3000, 3000, new MyEasingFunction()); 
+ ```
