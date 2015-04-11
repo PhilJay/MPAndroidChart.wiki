@@ -58,19 +58,19 @@ Basically, there are two ways of easing your animation:
 
 **1. Predefined easing options**: (this code will run on any Android version)
  ```java
- public void animateXY(int xduration, int yduration, Easing.EasingOption option); 
+ public void animateY(int durationmillis, Easing.EasingOption option); 
  ```
 
  Call any animation method with a predefined easing option:
  ```java
  // animate both axes with easing
- mChart.animateXY(3000, 3000, Easing.EasingOption.EaseOutBack); 
+ mChart.animateY(3000, Easing.EasingOption.EaseOutBack); 
  ```
  **Always use** `Easing.EasingOption` for predefined animation easing when you want your code to run below Android 3.0 (API level 11).
 
 **2. Custom easing functions**: (custom easing functions will crash below Android 3.0)
  ```java
- public void animateXY(int xduration, int yduration, EasingFunction function); 
+ public void animateY(int durationmillis, EasingFunction function); 
  ```
 
  **Create your own** easing functions by creating your own easing-function class and implementing the `EasingFunction` interface:
@@ -91,5 +91,5 @@ Basically, there are two ways of easing your animation:
  Then call it this way (be aware, this will not run below Android 3.0):
  ```java
  // animate both axes with easing
- mChart.animateXY(3000, 3000, new MyEasingFunction()); 
+ mChart.animateY(3000, new MyEasingFunction()); 
  ```
