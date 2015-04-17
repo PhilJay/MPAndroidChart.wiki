@@ -1,4 +1,4 @@
-The `ValueFormatter` interface can be used to create custom-made formatter classes that can allow to format values within the chart (from `DataSets`) or values from the `YAxis`.
+The `ValueFormatter` interface can be used to create custom-made formatter classes that allow to format values within the chart (from `DataSets`) or values from the `YAxis` in a specific way.
 
 For using the `ValueFormatter`, simply create a new class and let it implement the interface and return whatever you want to be displayed from the `getFormattedValue(float value)` method.
 
