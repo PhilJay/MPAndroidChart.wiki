@@ -14,24 +14,26 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [7. Setting Colors](https://github.com/PhilJay/MPAndroidChart/wiki/Setting-Colors)
 
-[8. Specific chart settings](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings)
+[8. Formatting Values](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface)
 
-[9. Legend](https://github.com/PhilJay/MPAndroidChart/wiki/Legend)
+[9. Specific chart settings](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings)
 
-[10. Dynamical & Realtime Data](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamical-&-Realtime-Data)
+[10. Legend](https://github.com/PhilJay/MPAndroidChart/wiki/Legend)
 
-[11. Modifying the Viewport](https://github.com/PhilJay/MPAndroidChart/wiki/Modifying-the-Viewport)
+[11. Dynamical & Realtime Data](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamical-&-Realtime-Data)
 
-[12. Animations](https://github.com/PhilJay/MPAndroidChart/wiki/Animations)
+[12. Modifying the Viewport](https://github.com/PhilJay/MPAndroidChart/wiki/Modifying-the-Viewport)
 
-[13. MarkerView (Popup-View)](https://github.com/PhilJay/MPAndroidChart/wiki/MarkerView)
+[13. Animations](https://github.com/PhilJay/MPAndroidChart/wiki/Animations)
 
-[14. The ChartData class](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class)
+[14. MarkerView (Popup-View)](https://github.com/PhilJay/MPAndroidChart/wiki/MarkerView)
 
-[15. ChartData subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/Data-classes-in-detail)
+[15. The ChartData class](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class)
 
-[16. The DataSet class](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class)
+[16. ChartData subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/Data-classes-in-detail)
 
-[17. DataSet subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/DataSet-classes-in-detail)
+[17. The DataSet class](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class)
 
-[18. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
+[18. DataSet subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/DataSet-classes-in-detail)
+
+[19. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
