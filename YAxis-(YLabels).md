@@ -31,22 +31,7 @@ Customizations that affect the value range of the axis **need to be applied befo
 **Custom formatting for axis labels**
  - <code>setValueFormatter(ValueFormatter f)</code>: Sets a custom `ValueFormatter` for this axis. This interface allows to format/modify the original label text and instead return a customized text.
 
-Example of a custom formatter:
-```java
-public class MyValueFormatter implements ValueFormatter {
-
-    private DecimalFormat mFormat;
-    
-    public MyValueFormatter() {
-        mFormat = new DecimalFormat("###,###,##0.0"); // use one decimal
-    }
-    
-    @Override
-    public String getFormattedValue(float value) {
-        return mFormat.format(value) + " $"; // append a dollar-sign
-    }
-}
-```
+More on the `ValueFormatter` [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface/).
 
 Example code:
 ```java
