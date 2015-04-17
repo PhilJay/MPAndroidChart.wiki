@@ -12,7 +12,7 @@ The following mentioned methods are implemented in the `DataSet` class and can t
  - <code>setValueTextColor(int color)</code>: Sets the color of the value-text (color in which the value-labels are drawn) for this `DataSet` object.
  - <code>setValueTextSize(float size)</code>: Sets the size (in dp) of the value-text for this `DataSet` object.
  - <code>setValueTypeface(Typeface tf)</code>: Sets the `Typeface` for all value-labels for this `DataSet` object.
- - <code>setValueFormatter(ValueFormatter f)</code>: Sets a custom `ValueFormatter` for this `DataSet` object.
+ - <code>setValueFormatter(ValueFormatter f)</code>: Sets a custom `ValueFormatter` for this `DataSet` object, more on the `ValueFormatter` [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface).
  - <code>setDrawValues(boolean enabled)</code>: Enables / disables drawing values (value-text) for this `DataSet` object.
 
 If all values in your whole data object (not data-set) should e.g. have the same color, you can simply call one of the above mentioned on the `ChartData` object.
