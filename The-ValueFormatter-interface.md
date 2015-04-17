@@ -2,7 +2,7 @@ The `ValueFormatter` interface can be used to create custom-made formatter class
 
 For using the `ValueFormatter`, simply create a new class and let it implement the interface and return whatever you want to be displayed from the `getFormattedValue(float value)` method.
 
-Example of a custom formatter:
+**Example of a custom formatter**
 ```java
 public class MyValueFormatter implements ValueFormatter {
 
