@@ -14,7 +14,7 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [7. Setting Colors](https://github.com/PhilJay/MPAndroidChart/wiki/Setting-Colors)
 
-[8. Formatting Values](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface)
+[8. Formatting Values (ValueFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface)
 
 [9. Specific chart settings](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings)
 
