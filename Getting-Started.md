@@ -35,7 +35,7 @@ Here are some general styling methods you can directly use on the chart:
  - <code>setDescriptionColor(int color)</code>: Sets the color of the description text.
  - <code>setDescriptionPosition(float x, float y)</code>: Sets a custom position for the description text in pixels on the screen.
  - <code>setDescriptionTypeface(Typeface t)</code>: Sets the <code>Typeface</code> used for drawing the description text.
-  - <code>setDescriptionTextSize(float size)</code>: Sets the size of the description text in pixels, min 6f, max 16f.
+ - <code>setDescriptionTextSize(float size)</code>: Sets the size of the description text in pixels, min 6f, max 16f.
  - <code>setNoDataTextDescription(String desc)</code>: Sets the text that should appear if the chart is empty.
  - <code>setDrawGridBackground(boolean enabled)</code>: If enabled, the background rectangle behind the chart drawing-area will be drawn.
  - <code>setGridBackgroundColor(int color)</code>: Sets the color the grid-background should be drawn with.
