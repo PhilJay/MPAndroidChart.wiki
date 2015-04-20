@@ -13,6 +13,7 @@ This library allows you to fully customize the possible touch (and gesture) inte
 
 **Highlighting programmatically**
  - <code>highlightValues(Highlight[] highs)</code>: Highlights the values at the given indices in the given DataSets. Provide null or an empty array to undo all highlighting.
+ - <code>highlightValue(int xIndex, int dataSetIndex)</code>: Highlights the value at the given x-index in the given DataSet. Provide -1 as the x-index or dataSetIndex to undo all highlighting.
  - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
 
 **Selection callbacks**
