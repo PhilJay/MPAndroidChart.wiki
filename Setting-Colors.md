@@ -2,7 +2,7 @@ Since release [v1.4.0](https://github.com/PhilJay/MPAndroidChart/releases/tag/v1
 
 Instead of the `ColorTemplate`, colors can now be specified directly via `DataSet` object, which allows **separate styling** for each `DataSet`.
 
-In this short example, we have our two different `LineDataSet` objects representing the quarterly revenues of two companies (previously mentioned in the **Setting Data** tutorial), for which we now want to set different colors.
+In this short example, we have our two different `LineDataSet` objects representing the quarterly revenues of two companies (previously mentioned in the [Setting Data](https://github.com/PhilJay/MPAndroidChart/wiki/Setting-Data) tutorial), for which we now want to set different colors.
 
 What we want:
 
