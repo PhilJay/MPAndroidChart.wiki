@@ -18,7 +18,7 @@ XAxis xAxis = chart.getXAxis();
  - <code>setSpaceBetweenLabels(int characters)</code>: Sets the space that should be left out between the x-axis labels in characters, default: 4.
  - <code>setPosition(XAxisPosition pos)</code>: Sets the position where the `XAxis` should appear. Choose between TOP, BOTTOM, BOTH_SIDED, TOP_INSIDE or BOTTOM_INSIDE.
 
-Example:
+**Example Code**
 ```java
 XAxis xAxis = chart.getXAxis();
 xAxis.setPosition(XAxisPosition.BOTTOM);
