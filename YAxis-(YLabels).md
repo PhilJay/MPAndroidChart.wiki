@@ -33,11 +33,13 @@ Customizations that affect the value range of the axis **need to be applied befo
 
 More on the `ValueFormatter` [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface/).
 
-Example code:
+**Example code**
 ```java
 YAxis yAxis = mChart.getAxisLeft();
-yAxis .setTypeface(...); // set a different font
-yAxis .setTextSize(12f); // set the textsize
+yAxis.setTypeface(...); // set a different font
+yAxis.setTextSize(12f); // set the textsize
+yAxis.setAxisMaxValue(100f); // the axis maximum is 100
+yAxis.setTextColor(Color.BLACK);
 yAxis.setValueFormatter(new MyValueFormatter());
 //... and more
 
