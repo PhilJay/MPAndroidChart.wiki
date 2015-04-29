@@ -38,7 +38,7 @@ Limit lines (class `LimitLine`) are (as the name might indicate) plain and simpl
 
 As an example, your chart might display various blood pressure measurement results the user logged with an application. In order to inform the user that a systolic blood pressure of over 140 mmHg is considered to be a health risk, you could add a `LimitLine` at 140 to provide that information.
 
-Example: 
+**Example Code**
 ```java
 YAxis leftAxis = chart.getAxisLeft();
 
