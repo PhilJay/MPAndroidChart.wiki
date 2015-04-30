@@ -13,7 +13,8 @@ XAxis xAxis = chart.getXAxis();
 ```
 
 **Customizing the axis values**
- - <code>setAdjustXLabels(boolean enabled)</code>: If set to true, the x-axis entries will adjust themselves when scaling. If set to false, the x-axis entries will always stay the same.
+ - <code>setLabelsToSkip(int count)</code>: Sets the number of labels that should be skipped on the axis before the next label is drawn. This will disable the feature that automatically calculates an adequate space between the axis labels and set the number of labels to be skipped to the fixed number provided by this method. Call `resetLabelsToSkip(...)` to re-enable automatic calculation.
+ - <code>resetLabelsToSkip()</code>: Calling this will disable a custom number of labels to be skipped (set by `setLabelsToSkip(...))` while drawing the x-axis. Instead, the number of values to skip will again be calculated automatically.
  - <code>setAvoidFirstLastClipping(boolean enabled)</code>: If set to true, the chart will avoid that the first and last axis label entry in the x-axis "clip" off the edge of the chart or the screen.
  - <code>setSpaceBetweenLabels(int characters)</code>: Sets the space that should be left out between the x-axis labels in characters, default: 4.
  - <code>setPosition(XAxisPosition pos)</code>: Sets the position where the `XAxis` should appear. Choose between TOP, BOTTOM, BOTH_SIDED, TOP_INSIDE or BOTTOM_INSIDE.
