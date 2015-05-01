@@ -12,6 +12,9 @@ All other subclasses of `ChartData` not mentioned here do not provide any specif
  - <code>getDataSet()</code>: Returns the `PieDataSet` object that is set for this data object. `PieData` objects cannot contain multiple `PieDataSets`.
  - <code>setDataSet(PieDataSet set)</code>: Sets the `PieDataSet` this data object should represent.
 
+**BubbleData** (class `BubbleData`)
+ - <code>setHighlightCircleWidth(float width)</code>: Sets the width of the circle that surrounds the bubble when in highlighted state for all `BubbleDataSet` objects this data  object contains, in dp.
+
 **CombinedData** (class `CombinedData`)
 
 This data object is designed to contain instances of all other data objects. Use the `setData(...)` methods to provide the data for this object. This is used for the `CombinedChart` only.
