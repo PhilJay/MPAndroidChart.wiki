@@ -12,6 +12,10 @@ This library allows you to fully customize the possible touch (and gesture) inte
  - <code>setHighlightPerDragEnabled(boolean enabled)</code>: Set this to true to allow highlighting per dragging over the chart surface when it is fully zoomed out. Default: true
  - <code>setHighlightIndicatorEnabled(boolean enabled)</code>: If set to true, the indicator lines (or bars) that show which value has been selected are drawn.
 
+**Chart fling / deceleration**
+ - <code>setDragDecelerationEnabled(boolean enabled)</code>: If set to true, chart continues to scroll after touch up. Default: true.
+ - <code>setDragDecelerationFrictionCoef(float coef)</code>: Deceleration friction coefficient in [0 ; 1] interval, higher values indicate that speed will decrease slowly, for example if it set to 0, it will stop immediately. 1 is an invalid value, and will be converted to 0.9999 automatically.
+
 **Highlighting programmatically**
  - <code>highlightValues(Highlight[] highs)</code>: Highlights the values at the given indices in the given DataSets. Provide null or an empty array to undo all highlighting.
  - <code>highlightValue(int xIndex, int dataSetIndex)</code>: Highlights the value at the given x-index in the given DataSet. Provide -1 as the x-index or dataSetIndex to undo all highlighting.
