@@ -1,7 +1,7 @@
 This wiki entry focuses on the subclasses of the `DataSet` class. 
 All other subclasses of `DataSet` not mentioned here do not provide any specific enhancements.
 
-**Line-, Bar-, Scatter- & CandleDataSet** (below mentioned methods can be used for any of the mentioned `DataSet` classes)
+**Line-, Bar-, Scatter-, Bubble- & CandleDataSet** (below mentioned methods can be used for any of the mentioned `DataSet` classes)
  - <code>setHighLightColor(int color)</code>: Sets the color that is used for drawing the highlight indicators. Don't forget to resolve the color using `getResources().getColor(...)` or `Color.rgb(...)` (or simply `Color.BLACK`).
 
 **Line- & RadarDataSet** (methods only for `LineDataSet` and `RadarDataSet`)
@@ -41,6 +41,9 @@ Below mentioned methods are only applicable for the specifically mentioned `Data
  - <code>setIncreasingColor(int color)</code>: Sets the one and ONLY color that should be used for this DataSet when  open <= close. 
  - <code>setDecreasingPaintStyle(Paint.Style style)</code>: Sets paint style when open > close (fill or stroke).
  - <code>setIncreasingPaintStyle(Paint.Style style)</code>: Sets paint style when open <= close (fill or stroke).
+
+**BubbleDataSet** (class `BubbleDataSet`)
+ - <code>setHighlightCircleWidth(float width)</code>: Sets the width of the circle that surrounds the bubble when in highlighted state, in dp.
 
 Information concerning `CandleDataSet` colors: The usual `setColors(...)`, `setColor(...)`, ... methods can still be used for coloring the chart all at once. If specific colors (for body, shadow, ...) are needed, use the above mentioned methods.
 
