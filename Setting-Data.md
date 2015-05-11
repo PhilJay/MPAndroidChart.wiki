@@ -56,8 +56,11 @@ Then, fill the lists with <code>Entry</code> objects. Make sure the entry object
 Now that we have our lists of <code>Entry</code> objects, the <code>LineDataSet</code> objects can be created:
 ```java
     LineDataSet setComp1 = new LineDataSet(valsComp1, "Company 1");
+    setComp1.setAxisDependency(AxisDependency.LEFT);
     LineDataSet setComp2 = new LineDataSet(valsComp2, "Company 2");
+    setComp2.setAxisDependency(AxisDependency.LEFT);
 ```
+By calling `setAxisDependency(...)`, the axis the `DataSet` should be plotted against is specified.
 Last but not least, we create a list of <code>DataSets</code> and a list of x-axis entries and build our <code>ChartData</code> object:
 
 ```java
