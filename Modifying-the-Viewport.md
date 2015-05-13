@@ -15,7 +15,7 @@ This library has various methods for modifying the viewport (what is visible on 
  - <code>moveViewTo(float xIndex, float yValue, AxisDependency axis)</code>: This will move the left side of the current viewport to the specified x-index on the x-axis, and center the viewport to the specified y-value on the provided y-axis (makes sense in combination with `setVisibleXRange(...)` and `setVisibleYRange(...)`.
  - <code>centerViewTo(int xIndex, float yValue, AxisDependency axis)</code>: This will move the center of the current viewport to the specified x-index and y-value (makes sense in combination with `setVisibleXRange(...)` and `setVisibleYRange(...)`.
  
-**Zooming**
+**Zooming** (programmatically)
 - <code>zoomIn()</code>: Zooms in by 1.4f, into the charts center.
 - <code>zoomOut()</code>: Zooms out by 0.7f, from the charts center.
 - <code>zoom(float scaleX, float scaleY, float x, float y)</code>: Zooms in or out by the given scale factor. x and y are the coordinates (in pixels) of the zoom center. Remember that a scale of 1f = no zoom.
