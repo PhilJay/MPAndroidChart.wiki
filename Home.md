@@ -20,7 +20,7 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [10. Legend](https://github.com/PhilJay/MPAndroidChart/wiki/Legend)
 
-[11. Dynamical & Realtime Data](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamical-&-Realtime-Data)
+[11. Dynamic & Realtime Data](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamic-&-Realtime-Data)
 
 [12. Modifying the Viewport](https://github.com/PhilJay/MPAndroidChart/wiki/Modifying-the-Viewport)
 
