@@ -30,7 +30,7 @@ or create it in code (and then **add it to a layout**):
 - <code>notifyDataSetChanged()</code>: Lets the chart know it's underlying data has changed and performs all necessary recalculations (offsets, legend, maxima, minima, ...).
 
 **Logging**
-- <code>setLogEnabled(boolean enabled)</code>: Setting this to true will activate chart logcat output.
+- <code>setLogEnabled(boolean enabled)</code>: Setting this to true will activate chart logcat output. Enabling this is bad for performance, keep disabled if not necessary.
 
 **General Chart Styling**
 
