@@ -23,6 +23,7 @@ or create it in code (and then **add it to a layout**):
 ```   
 **Refreshing**
 - <code>invalidate()</code>: Calling this method on the chart will redraw (refresh) it.
+- <code>notifyDataSetChanged()</code>: Lets the chart know its underlying data has changed and performs all necessary recalculations (offsets, legend, maxima, minima, ...).
 
 **Logging**
 - <code>setLogEnabled(boolean enabled)</code>: Setting this to true will activate chart logcat output.
