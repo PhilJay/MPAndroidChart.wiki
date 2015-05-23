@@ -22,7 +22,7 @@ Legend legend = chart.getLegend();
  - <code>setFormSize(float size)</code>: Sets the size of the legend-forms in dp.
  - <code>setXEntrySpace(float space)</code>: Sets the space between the legend-entries on the horizontal axis.
  - <code>setYEntrySpace(float space)</code>: Sets the space between the legend-entries on the vertical axis.
- - <code>setFormToTextSpacefloat space)</code>: Sets the space between the legend-label and the corresponding legend-form.
+ - <code>setFormToTextSpace(float space)</code>: Sets the space between the legend-label and the corresponding legend-form.
 
 **Setting custom labels & colors**
  - <code>setCustom(int[] colors, String[] labels)</code>: Sets a custom legend's labels and colors arrays. The colors count should match the labels count. Each color is for the form drawn at the same index. A null label will start a group. A (-2) color will avoid drawing a form This will disable the feature that automatically calculates the legend labels and colors from the datasets. Call `resetCustom()` to re-enable automatic calculation (and then `notifyDataSetChanged()` is needed to auto-calculate the legend again)
