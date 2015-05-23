@@ -22,8 +22,9 @@ or create it in code (and then **add it to a layout**):
 
     // get a layout defined in xml
     RelativeLayout rl = (RelativeLayout) findViewById(R.id.relativeLayout);
-    rl.add(chart); // add the programmatically create chart
+    rl.add(chart); // add the programmatically created chart
 ```   
+
 **Refreshing**
 - <code>invalidate()</code>: Calling this method on the chart will redraw (refresh) it.
 - <code>notifyDataSetChanged()</code>: Lets the chart know it's underlying data has changed and performs all necessary recalculations (offsets, legend, maxima, minima, ...).
