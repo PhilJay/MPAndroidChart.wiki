@@ -8,7 +8,7 @@ For using a <code>LineChart, BarChart, ScatterChart, CandleStickChart, PieChart 
         android:layout_height="match_parent" />
 ``` 
 
-And then retreive it from your `Activity`, `Fragment` or whatever:
+And then retrieve it from your `Activity`, `Fragment` or whatever:
 ```java
     LineChart chart = (LineChart) findViewById(R.id.chart);
 ``` 
