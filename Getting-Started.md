@@ -1,6 +1,6 @@
 **Setup**
 
-For using a <code>LineChart, BarChart, ScatterChart, CandleStickChart, PieChart or RadarChart </code>, define it in .xml:
+For using a <code>LineChart, BarChart, ScatterChart, CandleStickChart, PieChart, BubbleChart or RadarChart </code>, define it in .xml:
 ```xml
     <com.github.mikephil.charting.charts.LineChart
         android:id="@+id/chart"
@@ -10,6 +10,7 @@ For using a <code>LineChart, BarChart, ScatterChart, CandleStickChart, PieChart 
 
 And then retrieve it from your `Activity`, `Fragment` or whatever:
 ```java
+    // in this example, a LineChart is initialized from xml
     LineChart chart = (LineChart) findViewById(R.id.chart);
 ``` 
 
