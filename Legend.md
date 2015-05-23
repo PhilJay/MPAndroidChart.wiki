@@ -29,11 +29,8 @@ Legend legend = chart.getLegend();
  - <code>resetCustom()</code>: Calling this will disable the custom legend labels (set by `setCustom(...)`). Instead, the labels will again be calculated automatically (after `notifyDataSetChanged()` is called).
  - <code>setExtraLabels(String[] labels)</code>: Sets labels that will be appended to the end of the labels array after calculating the legend. A null label will start a group. (if the legend has already been calculated, you will need to call `notifyDataSetChanged()`)
  - <code>setExtraColors(List<Integer> colors)</code>: Sets colors that will be appended to the end of the colors array after calculating the legend. (if the legend has already been calculated, you will need to call `notifyDataSetChanged()`)
- 
 
-
-Example:
-
+**Example**
 ```java
     Legend l = chart.getLegend();
     l.setFormSize(10f); // set the size of the legend forms/shapes
