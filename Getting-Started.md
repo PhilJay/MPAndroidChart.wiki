@@ -49,3 +49,5 @@ Here are some general styling methods you can directly use on the chart:
  - <code>setBorderColor(int color)</code>: Sets the color of the chart border lines.
  - <code>setBorderWidth(float width)</code>: Sets the width of the chart border lines in dp.
  - <code>setMaxVisibleValueCount(int count)</code>: Sets the number of maximum visible drawn value-labels on the chart. This only takes affect when `setDrawValues()` is enabled.
+
+For more specific styling & settings for individual chart types, please have a look at the [specific chart settings](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings) wiki page.
