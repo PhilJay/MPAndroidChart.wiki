@@ -6,6 +6,8 @@ In chapter [1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/G
 **BarChart**
  - <code>setDrawValueAboveBar(boolean enabled)</code>: If set to true, all values are drawn above their bars, instead of below their top.
  - <code>setDrawBarShadow(boolean enabled)</code>: If set to true, a grey area is drawn behind each bar that indicates the maximum value. Enabling his will reduce performance by about 40%.
+ - <code>setDrawValuesForWholeStack(boolean enabled)</code>: If set to true, all values of stacked bars are drawn individually, and not just their sum on top of all.
+ - <code>setDrawHighlightArrow(boolean enabled)</code>: Set this to true to draw the highlightning arrow above each bar when highlighted.
 
 **PieChart**
  - <code>setDrawSliceText(boolean enabled)</code>: Set this to true to draw the x-value text into the pie slices.
