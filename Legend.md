@@ -40,5 +40,9 @@ Legend legend = chart.getLegend();
     l.setTextColor(Color.BLACK);
     l.setXEntrySpace(5f); // set the space between the legend entries on the x-axis
     l.setYEntrySpace(5f); // set the space between the legend entries on the y-axis
+
+    // set custom labels and colors
+    l.setCustom(ColorTemplate.VORDIPLOM_COLORS, new String[] { "Set1", "Set2", "Set3", "Set4", "Set5" });
+
     // and many more...
 ```
