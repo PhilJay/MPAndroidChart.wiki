@@ -3,6 +3,10 @@ In chapter [1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/G
 **LineChart**
  - <code>setFillFormatter(FillFormatter formatter)</code>: Sets a `FillFormatter` for the `LineChart` that allows to customize where the fill-line of filled DataSets is drawn.
 
+**BarChart**
+ - <code>setDrawValueAboveBar(boolean enabled)</code>: If set to true, all values are drawn above their bars, instead of below their top.
+ - <code>setDrawBarShadow(boolean enabled)</code>: If set to true, a grey area is drawn behind each bar that indicates the maximum value. Enabling his will reduce performance by about 40%.
+
 **PieChart**
  - <code>setDrawSliceText(boolean enabled)</code>: Set this to true to draw the x-value text into the pie slices.
  - <code>setUsePercentValues(boolean enabled)</code>: If this is enabled, values inside the chart are drawn in percent and not with their original value. Values provided for the `ValueFormatter` to format are then provided in percent.
