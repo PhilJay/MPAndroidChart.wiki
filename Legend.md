@@ -27,8 +27,7 @@ Legend legend = chart.getLegend();
 **Setting custom labels & colors**
  - <code>setCustom(int[] colors, String[] labels)</code>: Sets a custom legend's labels and colors arrays. The colors count should match the labels count. Each color is for the form drawn at the same index. A null label will start a group. A (-2) color will avoid drawing a form This will disable the feature that automatically calculates the legend labels and colors from the datasets. Call `resetCustom()` to re-enable automatic calculation (and then `notifyDataSetChanged()` is needed to auto-calculate the legend again)
  - <code>resetCustom()</code>: Calling this will disable the custom legend labels (set by `setCustom(...)`). Instead, the labels will again be calculated automatically (after `notifyDataSetChanged()` is called).
- - <code>setExtraLabels(String[] labels)</code>: Sets labels that will be appended to the end of the labels array after calculating the legend. A null label will start a group. (if the legend has already been calculated, you will need to call `notifyDataSetChanged()`)
- - <code>setExtraColors(List<Integer> colors)</code>: Sets colors that will be appended to the end of the colors array after calculating the legend. (if the legend has already been calculated, you will need to call `notifyDataSetChanged()`)
+ - <code>setExtra(int[] colors, String[] labels)</code>: Sets colors and labels that will be appended to the end of the auto calculated colors and labels arrays after calculating the legend. (if the legend has already been calculated, you will need to call `notifyDataSetChanged()` to let the changes take effect)
 
 **Example**
 ```java
