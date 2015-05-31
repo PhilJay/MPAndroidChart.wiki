@@ -16,6 +16,10 @@ Legend legend = chart.getLegend();
  - <code>setTextSize(float size)</code>: Sets the text-size of the legend labels in dp.
  - <code>setTypeface(Typeface tf)</code>: Sets a custom `Typeface` for the legend labels.
 
+**Wrapping / clipping avoidance**
+ - <code>setWordWrapEnabled(boolean enabled)</code>: If enabled, the content of the legend will not clip outside the charts bounds, but instead create a new line. Please note that this reduces performance and is only available for legends below the chart.
+ - <code>setMaxSizePercent(float maxSize)</code>: Sets the maximum relative size out of the whole chart view in percent. Default: 0.95f (95%)
+
 **Customizing the legend**
  - <code>setPosition(LegendPosition pos)</code>: Sets the `LegendPosition` which defines where the `Legend` should appear. Choose between RIGHT_OF_CHART, RIGHT_OF_CHART_CENTER, RIGHT_OF_CHART_INSIDE, BELOW_CHART_LEFT, BELOW_CHART_RIGHT, BELOW_CHART_CENTER or PIECHART_CENTER (`PieChart` only), ... and more.
  - <code>setForm(LegendForm shape)</code>: Sets the `LegendForm` that should be used. This is the shape that is drawn next to the legend-labels with the color of the `DataSet` the legend-entry represents. Choose between SQUARE, CIRCLE or LINE.
