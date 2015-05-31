@@ -1,5 +1,9 @@
 In chapter [1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/Getting-Started) general chart settings and styling methods applicable for all chart types were mentioned. This chapter focuses on specific settings for the individual chart types.
 
+**Line-, Bar-, Scatter-, Candle- & BubbleChart**
+
+ - <code>setAutoScaleMinMaxEnabled(boolean enabled)</code>: Flag that indicates if auto scaling on the y axis is enabled. If enabled the y axis automatically adjusts to the min and max y values of the current x axis range whenever the viewport changes. This is especially interesting for charts displaying financial data. Default: false
+
 **LineChart**
  - <code>setFillFormatter(FillFormatter formatter)</code>: Sets a `FillFormatter` for the `LineChart` that allows to customize where the fill-line of filled DataSets is drawn.
 
