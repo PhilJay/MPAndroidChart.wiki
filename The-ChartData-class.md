@@ -22,3 +22,6 @@ The following mentioned methods are implemented in the `ChartData` class and can
 
 **Clearing**
  - <code>clearValues()</code>: Clears the data object of all `DataSet` objects and thereby all `Entries`. Does not remove the provided x-values. 
+
+**Highlighting**
+ - <code>setHighlightEnabled(boolean enabled)</code>: Set this to true to allow highlighting via touch for this `ChartData` object and all underlying `DataSets`.
