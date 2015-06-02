@@ -17,5 +17,8 @@ The following mentioned methods are implemented in the `DataSet` class and can t
 
 If all values in your whole data object (not data-set) should e.g. have the same color, you can simply call one of the above mentioned on the `ChartData` object.
 
+**Highlighting**
+ - <code>setHighlightEnabled(boolean enabled)</code>: Set this to true to allow highlighting via touch for this specific `DataSet`.
+
 **Getters / Convenience**
  - <code>contains(Entry entry)</code>: Checks if this `DataSet` object contains the specified `Entry`. Returns true if so, false if not. NOTE: Performance is pretty bad on this one, do not over-use in performance critical situations.
