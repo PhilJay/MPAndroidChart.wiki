@@ -27,7 +27,7 @@ This library has various methods for modifying the viewport (what is visible on 
 chart.setData(...); // first set data
 
 // now modify viewport
-chart.setVisibleXRange(20); // allow 20 values to be displayed on the x-axis
+chart.setVisibleXRangeMaximum(20); // allow 20 values to be displayed at once on the x-axis, not more
 chart.moveViewToX(10); // set the left edge of the chart to x-index 10
 
 // refresh
