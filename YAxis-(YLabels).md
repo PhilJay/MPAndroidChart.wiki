@@ -23,7 +23,8 @@ At runtime, use ```public AxisDependency getAxisDependency()``` to determine the
  - <code>setInverted(boolean enabled)</code>: If set to true, this axis will be inverted which means the highest value will be on the bottom, the lowest value on top.
  - <code>setSpaceTop(float percent)</code>: Sets the top spacing (in percent of the total axis-range) of the highest value in the chart in comparison to the highest value on the axis. 
  - <code>setSpaceBottom(float percent)</code>: Sets the bottom spacing (in percent of the total axis-range) of the lowest value in the chart in comparison to the lowest value on the axis. 
- - <code>setShowOnlyMinMax(boolean enabled)</code>: If enabled, this axis will only show it's minimum and maximum value. This will ignore/override the defined label-count.
+ - <code>setShowOnlyMinMax(boolean enabled)</code>: If enabled, this axis will only show it's minimum and maximum value. This will ignore/override the defined label-count (if not forced).
+ - <code>setLabelCount(int count, boolean force)</code>: Sets the number of labels for the y-axis. Be aware that this number is not fixed (if force == false) and can only be approximated. If force is enabled (true), then the exact specified label-count is drawn - this can lead to uneven numbers on the axis.
  - <code>setPosition(YAxisLabelPosition pos)</code>: Sets the position where the axis-labels should be drawn. Either INSIDE_CHART or OUTSIDE_CHART.
 
 Customizations that affect the value range of the axis **need to be applied before setting data** for the chart.
@@ -41,6 +42,7 @@ yAxis.setTextSize(12f); // set the textsize
 yAxis.setAxisMaxValue(100f); // the axis maximum is 100
 yAxis.setTextColor(Color.BLACK);
 yAxis.setValueFormatter(new MyValueFormatter());
+yAxis.setLabelCount(6, false);
 //... and more
 
 ```
