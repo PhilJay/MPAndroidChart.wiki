@@ -1,4 +1,4 @@
-The `abstract` `MakerView` class can be extended by any user created class in order to display a customized (popup) `View` whenever a value is highlighted in the chart.
+The `abstract` `MakerView` class can be extended by any user-created class in order to display a customized (popup) `View` whenever a value is highlighted in the chart.
 
 ```java
 public class YourCustomMarkerView extends MarkerView { ...
