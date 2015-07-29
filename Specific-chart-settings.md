@@ -18,3 +18,7 @@ In chapter [1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/G
  - <code>setUsePercentValues(boolean enabled)</code>: If this is enabled, values inside the chart are drawn in percent and not with their original value. Values provided for the `ValueFormatter` to format are then provided in percent.
  - <code>setCenterTextWordWrapEnabled(boolean enabled)</code>: Set this to true to auto-wrap the center-text and fit it into the empty space. Please note that word wrapping takes a toll on performance if word wrapping is disabled, newlines are still respected.
  - <code>setCenterTextRadiusPercent(float percent)</code>: Sets the rectangular radius of the bounding box for the center text, as a percentage of the pie hole default 1.f (100%).
+ - <code>setHoleRadius(float percent)</code>: Sets the radius of the hole in the center of the piechart in percent of the maximum radius (max = the radius of the whole chart), default 50%
+ - <code>setTransparentCircleRadius(float percent)</code>: Sets the radius of the transparent circle that is drawn next to the hole in the piechart in percent of the maximum radius (max = the radius of the whole chart), default 55% -> means 5% larger than the center-hole by default
+ - <code>setTransparentCircleColor(int color)</code>: Sets the color of the transparent circle.
+ - <code>setTransparentCircleAlpha(int alpha)</code>: Sets the amount of transparency (0-255) the transparent circle should have.
