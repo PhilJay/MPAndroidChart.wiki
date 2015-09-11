@@ -16,6 +16,8 @@ This library has various methods for modifying the viewport (what is visible on 
  - <code>moveViewToY(float yValue, AxisDependency axis)</code>: Centers the viewport to the specified y-value on the provided y-axis (left or right).
  - <code>moveViewTo(float xIndex, float yValue, AxisDependency axis)</code>: This will move the left side of the current viewport to the specified x-index on the x-axis, and center the viewport to the specified y-value on the provided y-axis (makes sense in combination with `setVisibleXRange(...)` and `setVisibleYRange(...)`.
  - <code>centerViewTo(int xIndex, float yValue, AxisDependency axis)</code>: This will move the center of the current viewport to the specified x-index and y-value (makes sense in combination with `setVisibleXRange(...)` and `setVisibleYRange(...)`.
+
+_Note_: All `moveViewTo(...)` methods will automatically `invalidate()` (refresh) the chart. There is no need for further calling `invalidate()`.
  
 **Zooming** (programmatically)
 - <code>zoomIn()</code>: Zooms in by 1.4f, into the charts center.
