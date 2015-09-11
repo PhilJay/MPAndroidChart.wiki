@@ -1,5 +1,7 @@
 For **adding new data** to the chart or **removing data** dynamically, there are various methods that allow to either add or remove `Entry` objects to an existing `DataSet` or `DataSet` objects to/from an existing `ChartData` object. 
 
+**Possibilities of adding / removing data dynamically**
+
 Class `DataSet` (and all subclasses):
  - `addEntry(Entry e)`: Adds the given `Entry` object to the `DataSet`.
 
@@ -29,6 +31,8 @@ After adding or removing data dynamically, `notifyDataSetChanged()` **must be ca
  chart.notifyDataSetChanged(); // let the chart know it's data changed
  chart.invalidate(); // refresh
 ````
+
+_Note_: Methods like `moveViewTo(...)` will automatically call `invalidate()`.
 
 **Examples of dynamic data**
 
