@@ -23,6 +23,13 @@ Class `ChartData` (and all subclasses):
 
 After adding or removing data dynamically, `notifyDataSetChanged()` **must be called** on the chart before refreshing it (by calling `invalidate()`).
 
+````java
+ // more code ...
+ exampleData.addEntry(...);
+ chart.notifyDataSetChanged(); // let the chart know it's data changed
+ chart.invalidate(); // refresh
+````
+
 **Examples of dynamic data**
 
 For examples of how to implement dynamical data adding/removing, please refer the example app and the following example `Activities` in it:
