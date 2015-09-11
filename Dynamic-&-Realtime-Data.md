@@ -18,3 +18,14 @@ Class `ChartData` (and all subclasses):
  - `public boolean removeEntry(int xIndex, int dataSetIndex)`: Removes the `Entry` at the given x-index from the `DataSet` with the given dataset index. Returns true if successful.
  - `public boolean removeDataSet(DataSet d)`: Removes the given `DataSet` object from the `ChartData` object. Returns true if successful.
  - `public boolean removeDataSet(int index)`: Removes the `DataSet` at the given index from the `ChartData` object. Returns true if successful.
+
+**Keep in mind**
+
+After adding or removing data dynamically, `notifyDataSetChanged()` **must be called** on the chart before refreshing it (by calling `invalidate()`).
+
+**Examples of dynamic data**
+
+For examples of how to implement dynamical data adding/removing, please refer the example app and the following example `Activities` in it:
+
+ - [DynamicalAddingActivity](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/DynamicalAddingActivity.java)
+ - [RealtimeDataActivity](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/RealtimeLineChartActivity.java)
