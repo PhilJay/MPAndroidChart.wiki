@@ -1,4 +1,9 @@
-The `FillFormatter` class **allows to customize** where the filled line of a `LineDataSet` should end. All that needs to be done is create a new class and implement the `FillFormatter` interface. In the `public float getFillLinePosition(...)` method the ending point of the filled area can be returned.
+The `FillFormatter` interface **allows to customize** where the filled line of a `LineDataSet` should end. All that needs to be done is create a new class and implement the `FillFormatter` interface. Use the
+
+```java
+public float getFillLinePosition(LineDataSet dataSet, LineDataProvider provider)
+```
+method of the interface for implementing a custom logic that calculates the ending point of the fill line for the individual `LineDataSet`.
 
 ```java
 public class MyCustomFillFormatter implements FillFormatter {
