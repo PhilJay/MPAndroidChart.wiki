@@ -36,6 +36,8 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [18. DataSet subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/DataSet-classes-in-detail)
 
-[19. Proguard](https://github.com/PhilJay/MPAndroidChart/wiki/Proguard)
+[19. Customizing the Fill-Line-Position (FillFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/FillFormatter)
 
-[20. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
+[20. Proguard](https://github.com/PhilJay/MPAndroidChart/wiki/Proguard)
+
+[21. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
