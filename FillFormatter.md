@@ -5,6 +5,8 @@ public float getFillLinePosition(LineDataSet dataSet, LineDataProvider provider)
 ```
 method of the interface for implementing a custom logic that calculates the ending point of the fill line for the individual `LineDataSet`.
 
+Creating a class the implements the interface:
+
 ```java
 public class MyCustomFillFormatter implements FillFormatter {
 
@@ -19,7 +21,7 @@ public class MyCustomFillFormatter implements FillFormatter {
 }
 ```
 
-And then set the formatter to your `LineDataSet`:
+And then set the custom-formatter to your `LineDataSet`:
 
 ```java
 lineDataSet.setFillFormatter(new MyCustomFillFormatter());
