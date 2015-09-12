@@ -36,4 +36,6 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [18. DataSet subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/DataSet-classes-in-detail)
 
-[19. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
+[19. Proguard](https://github.com/PhilJay/MPAndroidChart/wiki/Proguard)
+
+[20. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
