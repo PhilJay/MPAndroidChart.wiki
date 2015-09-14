@@ -28,7 +28,8 @@ xAxis.setTextSize(10f);
 xAxis.setTextColor(Color.RED);
 xAxis.setDrawAxisLine(true);
 xAxis.setDrawGridLines(false);
-xAxis.setXValueFormatter(new MyCustomFormatter()); // set a custom value formatter
+// set a custom value formatter
+xAxis.setXValueFormatter(new MyCustomFormatter()); 
 // and more...
 
 ```
