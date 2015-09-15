@@ -42,4 +42,4 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [21. Proguard](https://github.com/PhilJay/MPAndroidChart/wiki/Proguard)
 
-[21. Miscellaneous](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
+[21. Miscellaneous (more useful stuff)](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
