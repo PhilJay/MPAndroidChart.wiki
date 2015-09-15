@@ -5,7 +5,7 @@
 
 **Useful getter methods**
  - <code>getData()</code>: Will return the data object you set for the chart.
- - <code>getViewPortHandler()</code>: Will return `ViewPortHandler` object of the chart that contains information about the charts size and bounds (offsets, content-area).
+ - <code>getViewPortHandler()</code>: Will return `ViewPortHandler` object of the chart that contains information about the charts size and bounds (offsets, content-area), as well as about the charts current scale (zoom) and translation (scrolling) state.
  - <code>getRenderer()</code>: Returns the main `DataRenderer` that is responsible for drawing the chart data.
  - <code>getCenter()</code>: Returns the center point of the whole chart-view.
  - <code>getCenterOffsets()</code>: Returns the center point of the chart drawing-area.
