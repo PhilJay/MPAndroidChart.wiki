@@ -17,7 +17,7 @@ This library has various methods for modifying the viewport (what is visible on 
  - <code>moveViewTo(float xIndex, float yValue, AxisDependency axis)</code>: This will move the left side of the current viewport to the specified x-index on the x-axis, and center the viewport to the specified y-value on the provided y-axis (makes sense in combination with `setVisibleXRange(...)` and `setVisibleYRange(...)`.
  - <code>centerViewTo(int xIndex, float yValue, AxisDependency axis)</code>: This will move the center of the current viewport to the specified x-index and y-value (makes sense in combination with `setVisibleXRange(...)` and `setVisibleYRange(...)`.
 
-_Note_: All `moveViewTo(...)` methods will automatically `invalidate()` (refresh) the chart. There is no need for further calling `invalidate()`.
+_Note_: All `moveViewTo(...)` methods will **automatically** `invalidate()` (refresh) the chart. There is no need for further calling `invalidate()`.
  
 **Zooming** (programmatically)
 - <code>zoomIn()</code>: Zooms in by 1.4f, into the charts center.
@@ -31,8 +31,6 @@ chart.setData(...); // first set data
 // now modify viewport
 chart.setVisibleXRangeMaximum(20); // allow 20 values to be displayed at once on the x-axis, not more
 chart.moveViewToX(10); // set the left edge of the chart to x-index 10
-
-// refresh
-chart.invalidate();
+// moveViewToX(...) also calls invalidate()
 ```
 
