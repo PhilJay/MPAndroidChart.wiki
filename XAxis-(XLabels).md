@@ -18,6 +18,8 @@ XAxis xAxis = chart.getXAxis();
  - <code>setAvoidFirstLastClipping(boolean enabled)</code>: If set to true, the chart will avoid that the first and last axis label entry in the x-axis "clip" off the edge of the chart or the screen.
  - <code>setSpaceBetweenLabels(int characters)</code>: Sets the space that should be left out between the x-axis labels in characters, default: 4.
  - <code>setPosition(XAxisPosition pos)</code>: Sets the position where the `XAxis` should appear. Choose between TOP, BOTTOM, BOTH_SIDED, TOP_INSIDE or BOTTOM_INSIDE.
+
+**Formatting values**
  - <code>setXValueFormatter(XValueFormatter formatter)</code>: Sets a custom formatter for dynamically adjusting the x-values before drawing them. More information [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-XValueFormatter-interface).
 
 **Example Code**
