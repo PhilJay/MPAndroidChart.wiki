@@ -1,4 +1,4 @@
-The `ValueFormatter` interface can be used to create custom-made formatter classes that allow to format values within the chart (from `DataSets`) or values from the `YAxis` in a specific way.
+The `ValueFormatter` interface can be used to create custom-made formatter classes that allow to format values within the chart (from `DataSets`) in a specific way.
 
 For using the `ValueFormatter`, simply create a new class and let it implement the interface and return whatever you want to be displayed from the `getFormattedValue(float value)` method.
 
@@ -13,17 +13,16 @@ public class MyValueFormatter implements ValueFormatter {
     }
     
     @Override
-    public String getFormattedValue(float value) {
-        return mFormat.format(value) + " $"; // append a dollar-sign
+    public String getFormattedValue(float value, Entry entry, int dataSetIndex, ViewPortHandler viewPortHandler) {
+        // write your logic here
+        return mFormat.format(value) + " $"; // e.g. append a dollar-sign
     }
 }
 ```
 
-Then, set your formatter to the `YAxis`, `ChartData` or `DataSet` object:
+Then, set your formatter to the `ChartData` or `DataSet` object:
 
 ```java
-// usage on axis
-yAxis.setValueFormatter(new MyValueFormatter());
 
 // usage on whole data object
 lineData.setValueFormatter(new MyValueFormatter());
@@ -35,5 +34,5 @@ lineDataSet.setValueFormatter(new MyValueFormatter());
 
 **Predefined custom Formatters**
 
- - [LargeValueFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/utils/LargeValueFormatter.java): Can be used for formatting large values > "1.000". It will turn values like "1.000" into "1k", "1.000.000" will be "1m" (million), "1.000.000.000" will be "1b" (billion) and values like one trillion will be e.g. "1t". It does not support numbers with decimal digits like "1.000,5".
- - [PercentFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/utils/PercentFormatter.java): Used for displaying a "%" sign after each value with 1 decimal digit. Especially useful for the `PieChart`.
+ - [LargeValueFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/formatter/LargeValueFormatter.java): Can be used for formatting large values > "1.000". It will turn values like "1.000" into "1k", "1.000.000" will be "1m" (million), "1.000.000.000" will be "1b" (billion) and values like one trillion will be e.g. "1t". It does not support numbers with decimal digits like "1.000,5".
+ - [PercentFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/formatter/PercentFormatter.java): Used for displaying a "%" sign after each value with 1 decimal digit. Especially useful for the `PieChart`.
