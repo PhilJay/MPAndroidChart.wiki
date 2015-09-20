@@ -20,7 +20,7 @@ XAxis xAxis = chart.getXAxis();
  - <code>setPosition(XAxisPosition pos)</code>: Sets the position where the `XAxis` should appear. Choose between TOP, BOTTOM, BOTH_SIDED, TOP_INSIDE or BOTTOM_INSIDE.
 
 **Formatting values**
- - <code>setXValueFormatter(XValueFormatter formatter)</code>: Sets a custom formatter for dynamically adjusting the x-values before drawing them. More information [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-XValueFormatter-interface).
+ - <code>setValueFormatter(XAxisValueFormatter formatter)</code>: Sets a custom formatter for dynamically adjusting the x-values before drawing them. More information [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-XAxisValueFormatter-interface).
 
 **Example Code**
 ```java
