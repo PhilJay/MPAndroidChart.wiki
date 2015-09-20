@@ -1,10 +1,10 @@
 The `XValueFormatter` interface can be used to create custom-made formatter classes that allow to **dynamically adjust x-values** before drawing them to the screen.
 
-For using the `XValueFormatter`, simply create a new class and let it implement the interface and return whatever you want to be displayed as a x-axis label from the `getXValue(...)` method.
+For using the `XValueFormatter`, simply create a new class and let it implement the interface and return whatever you want to be displayed as a `XAxis` label from the `getXValue(...)` method.
 
 **Example of a custom formatter**
 ```java
-public class MyCustomXValueFormatter implements XValueFormatter {
+public class MyCustomXValueFormatter implements XAxisValueFormatter {
     
     @Override
     public String getXValue(String original, int index, ViewPortHandler viewPortHandler) {
@@ -22,7 +22,7 @@ Then, set your formatter to the `XAxis`:
 XAxis xAxis = chart.getXAxis();
 
 // set the formatter
-xAxis.setXValueFormatter(new MyCustomXValueFormatter());
+xAxis.setValueFormatter(new MyCustomXValueFormatter());
 ```
 
 **Predefined XValueFormatters**
