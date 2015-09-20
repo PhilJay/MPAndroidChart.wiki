@@ -16,9 +16,9 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [8. Formatting Values (ValueFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface)
 
-[9. Formatting Values (YAxisValueFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/The-YAxisValueFormatter-interface)
+[9. Formatting Values (XAxisValueFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/The-XAxisValueFormatter-interface)
 
-[10. Formatting Values (XAxisValueFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/The-XAxisValueFormatter-interface)
+[10. Formatting Values (YAxisValueFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/The-YAxisValueFormatter-interface)
 
 [11. Specific chart settings](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings)
 
