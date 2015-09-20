@@ -16,30 +16,32 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 [8. Formatting Values (ValueFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface)
 
-[9. Formatting Values (XValueFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/The-XValueFormatter-interface)
+[9. Formatting Values(YAxisValueFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/The-YAxisValueFormatter-interface)
 
-[10. Specific chart settings](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings)
+[10. Formatting Values (XAxisValueFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/The-XValueFormatter-interface)
 
-[11. Legend](https://github.com/PhilJay/MPAndroidChart/wiki/Legend)
+[11. Specific chart settings](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings)
 
-[12. Dynamic & Realtime Data](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamic-&-Realtime-Data)
+[12. Legend](https://github.com/PhilJay/MPAndroidChart/wiki/Legend)
 
-[13. Modifying the Viewport](https://github.com/PhilJay/MPAndroidChart/wiki/Modifying-the-Viewport)
+[13. Dynamic & Realtime Data](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamic-&-Realtime-Data)
 
-[14. Animations](https://github.com/PhilJay/MPAndroidChart/wiki/Animations)
+[14. Modifying the Viewport](https://github.com/PhilJay/MPAndroidChart/wiki/Modifying-the-Viewport)
 
-[15. MarkerView (Popup-View)](https://github.com/PhilJay/MPAndroidChart/wiki/MarkerView)
+[15. Animations](https://github.com/PhilJay/MPAndroidChart/wiki/Animations)
 
-[16. The ChartData class](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class)
+[16. MarkerView (Popup-View)](https://github.com/PhilJay/MPAndroidChart/wiki/MarkerView)
 
-[17. ChartData subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/Data-classes-in-detail)
+[17. The ChartData class](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class)
 
-[18. The DataSet class](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class)
+[18. ChartData subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/Data-classes-in-detail)
 
-[19. DataSet subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/DataSet-classes-in-detail)
+[19. The DataSet class](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class)
 
-[20. Customizing the Fill-Line-Position (FillFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/FillFormatter)
+[20. DataSet subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/DataSet-classes-in-detail)
 
-[21. Proguard](https://github.com/PhilJay/MPAndroidChart/wiki/Proguard)
+[21. Customizing the Fill-Line-Position (FillFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/FillFormatter)
 
-[21. Miscellaneous (more useful stuff)](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
+[22. Proguard](https://github.com/PhilJay/MPAndroidChart/wiki/Proguard)
+
+[23. Miscellaneous (more useful stuff)](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
