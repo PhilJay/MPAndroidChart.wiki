@@ -26,7 +26,7 @@ xAxis.setValueFormatter(new MyCustomXAxisValueFormatter ());
 ```
 
 **Predefined XAxisValueFormatters**
- - [DefaultXValueFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/formatter/DefaultXAxisAxisValueFormatter.java)
+ - [DefaultXAxisValueFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/formatter/DefaultXAxisValueFormatter.java)
 
 **Example XAxisValueFormatters**
  - [MyCustomXValueFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/custom/MyCustomXAxisValueFormatter.java)
