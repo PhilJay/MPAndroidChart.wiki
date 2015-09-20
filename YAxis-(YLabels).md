@@ -30,9 +30,7 @@ At runtime, use ```public AxisDependency getAxisDependency()``` to determine the
 Customizations that affect the value range of the axis **need to be applied before setting data** for the chart.
 
 **Custom formatting for axis labels**
- - <code>setValueFormatter(ValueFormatter f)</code>: Sets a custom `ValueFormatter` for this axis. This interface allows to format/modify the original label text and instead return a customized text.
-
-More on the `ValueFormatter` [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface/).
+ - <code>setValueFormatter(YAxisValueFormatterf)</code>: Sets a custom `ValueFormatter` for this axis. This interface allows to format/modify the original label text and instead return a customized text. More on the `YAxisValueFormatter` [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-YAxisValueFormatter-interface/).
 
 **Example code**
 ```java
