@@ -27,7 +27,7 @@ or create it in code (and then **add it to a layout**):
 
 **Refreshing**
 - <code>invalidate()</code>: Calling this method on the chart will redraw (refresh) it.
-- <code>notifyDataSetChanged()</code>: Lets the chart know it's underlying data has changed and performs all necessary recalculations (offsets, legend, maxima, minima, ...).
+- <code>notifyDataSetChanged()</code>: Lets the chart know it's underlying data has changed and performs all necessary recalculations (offsets, legend, maxima, minima, ...). This is needed when [adding data dynamically](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamic-&-Realtime-Data).
 
 **Logging**
 - <code>setLogEnabled(boolean enabled)</code>: Setting this to true will activate chart logcat output. Enabling this is bad for performance, keep disabled if not necessary.
