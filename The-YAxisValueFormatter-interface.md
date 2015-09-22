@@ -1,3 +1,5 @@
+Available since [v2.1.4](https://github.com/PhilJay/MPAndroidChart/releases)
+
 The `YAxisValueFormatter` interface can be used to create custom-made formatter classes that allow to format the labels of the `YAxis` in a specific way before drawing them.
 
 For using the `YAxisValueFormatter`, simply create a new class and let it implement the interface and return whatever you want to be displayed from the `getFormattedValue(...)` method.
