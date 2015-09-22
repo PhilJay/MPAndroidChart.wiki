@@ -4,9 +4,6 @@ In chapter [1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/G
 
  - <code>setAutoScaleMinMaxEnabled(boolean enabled)</code>: Flag that indicates if auto scaling on the y axis is enabled. If enabled the y axis automatically adjusts to the min and max y values of the current x axis range whenever the viewport changes. This is especially interesting for charts displaying financial data. Default: false
 
-**LineChart**
- - <code>setFillFormatter(FillFormatter formatter)</code>: Sets a `FillFormatter` for the `LineChart` that allows to customize where the fill-line of filled DataSets is drawn.
-
 **BarChart**
  - <code>setDrawValueAboveBar(boolean enabled)</code>: If set to true, all values are drawn above their bars, instead of below their top.
  - <code>setDrawBarShadow(boolean enabled)</code>: If set to true, a grey area is drawn behind each bar that indicates the maximum value. Enabling his will reduce performance by about 40%.
