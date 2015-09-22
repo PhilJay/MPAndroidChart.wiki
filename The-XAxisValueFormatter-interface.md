@@ -1,3 +1,5 @@
+Available since [v2.1.4](https://github.com/PhilJay/MPAndroidChart/releases)
+
 The `XAxisValueFormatter` interface can be used to create custom-made formatter classes that allow to **dynamically adjust x-values** before drawing them to the screen.
 
 For using the `XValueFormatter`, simply create a new class and let it implement the interface and return whatever you want to be displayed as a `XAxis` label from the `getXValue(...)` method.
