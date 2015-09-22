@@ -12,7 +12,7 @@ public class YourCustomMarkerView extends MarkerView { ...
 **Custom implementation**
 
 Below you can find an example of what a custom-implementation of the `MarkerView` could look like. Important is that you implement the following methods:
- - <code>refreshContent(Entry e, int dataSetIndex)</code>: This method gets called everytime the `MarkerView` is redrawn, and gives you the chance to update the content it displays (e.g. set the text for a `TextView`, ...).
+ - <code>refreshContent(Entry e, Highlight highlight)</code>: This method gets called everytime the `MarkerView` is redrawn, and gives you the chance to update the content it displays (e.g. set the text for a `TextView`, ...). It provides the currently highlighted `Entry` and corresponding `Highlight` object for further information.
  - <code>getXOffset()</code>: Here, you should return the offset to the position on the x-axis where the marker is drawn. By default, the marker will be drawn with it's top left edge at the position of the entry.
  - <code>getYOffset()</code>: Here, you should return the offset to the position on the y-axis where the marker is drawn. By default, the marker will be drawn with it's top left edge at the position of the entry.
 
@@ -30,7 +30,7 @@ public class CustomMarkerView extends MarkerView {
     // callbacks everytime the MarkerView is redrawn, can be used to update the
     // content (user-interface)
     @Override
-    public void refreshContent(Entry e, int dataSetIndex) {
+    public void refreshContent(Entry e, Highlight highlight) {
         tvContent.setText("" + e.getVal()); // set the entry-value as the display text
     }
 
