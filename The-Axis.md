@@ -1,4 +1,4 @@
-This wiki page focuses on the `AxisBase` class, the baseclass of both `XAxis` ([XAxis](https://github.com/PhilJay/MPAndroidChart/wiki/XAxis-%28XLabels%29)) and `YAxis` ([YAxis](https://github.com/PhilJay/MPAndroidChart/wiki/YAxis-%28YLabels%29)).
+This wiki page focuses on the `AxisBase` class, the baseclass of both `XAxis` ([XAxis](https://github.com/PhilJay/MPAndroidChart/wiki/XAxis-%28XLabels%29)) and `YAxis` ([YAxis](https://github.com/PhilJay/MPAndroidChart/wiki/YAxis-%28YLabels%29)). Introduced in v2.0.0
 
 The following methods mentioned below **can be applied to both axes**.
 
