@@ -12,6 +12,8 @@ Class `ChartData` (and all subclasses):
 In addition to that, there are also methods for **removing data dynamically**.
 
 Class `DataSet` (and all subclasses):
+ - `public boolean removeFirst()`: Removes the first Entry (at index 0) of this DataSet from the entries array. Returns true if successful, false if not.
+ - `public boolean removeLast()`: Removes the last Entry (at index size-1) of this DataSet from the entries array. Returns true if successful, false if not.
  - `public boolean removeEntry(Entry e)`: Removes the given `Entry` object from the `DataSet`. Returns true if successful.
  - `public boolean removeEntry(int xIndex)`: Removes the `Entry` at the given x-index from the `DataSet`. Returns true if successful.
 
