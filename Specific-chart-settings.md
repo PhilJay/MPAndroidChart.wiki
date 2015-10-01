@@ -19,3 +19,7 @@ In chapter [1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/G
  - <code>setTransparentCircleRadius(float percent)</code>: Sets the radius of the transparent circle that is drawn next to the hole in the piechart in percent of the maximum radius (max = the radius of the whole chart), default 55% -> means 5% larger than the center-hole by default
  - <code>setTransparentCircleColor(int color)</code>: Sets the color of the transparent circle.
  - <code>setTransparentCircleAlpha(int alpha)</code>: Sets the amount of transparency (0-255) the transparent circle should have.
+
+**RadarChart**
+
+ - <code>setSkipWebLineCount(int count)</code>: Allows to skip web lines coming from the center of the chart. Especially useful if there are a lot of lines.
