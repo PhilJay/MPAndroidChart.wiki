@@ -6,7 +6,7 @@ All other subclasses of `DataSet` not mentioned here do not provide any specific
 
 **Line-, Bar-, Scatter-, Candle- & RadarDataSet**
  - <code>setDrawHighlightIndicators(boolean enabled)</code>: Enables / disables both vertical and horizontal highlight indicator lines. Call `setDrawVerticalHighlightIndicator(...)` and `setDrawHorizontalHighlightIndicator(...)` for individual configuration.
-- <code>setHighlightLineWidth(float width)</code>: Sets the width of the highlight lines (crosshairs) in dp.
+ - <code>setHighlightLineWidth(float width)</code>: Sets the width of the highlight lines (crosshairs) in dp.
 
 **Line- & RadarDataSet** (methods only for `LineDataSet` and `RadarDataSet`)
  - <code>setFillColor(int color)</code>: Sets the color that is used for filling the line surface.
