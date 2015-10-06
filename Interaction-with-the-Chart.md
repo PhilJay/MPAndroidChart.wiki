@@ -10,6 +10,7 @@ This library allows you to fully customize the possible touch (and gesture) inte
  - <code>setDoubleTapToZoomEnabled(boolean enabled)</code>: Set this to false to disallow zooming the chart via double-tap on it.
  - <code>setHighlightEnabled(boolean enabled)</code>: If set to true, highlighting/selecting values via touch is possible for all underlying `DataSets`.
  - <code>setHighlightPerDragEnabled(boolean enabled)</code>: Set this to true to allow highlighting per dragging over the chart surface when it is fully zoomed out. Default: true
+ - <code>setDrawHighlightIndicators(boolean enabled)</code>: Enables / disables both vertical and horizontal highlight indicators.
 
 **Chart fling / deceleration**
  - <code>setDragDecelerationEnabled(boolean enabled)</code>: If set to true, chart continues to scroll after touch up. Default: true.
