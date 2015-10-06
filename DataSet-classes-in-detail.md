@@ -3,6 +3,7 @@ All other subclasses of `DataSet` not mentioned here do not provide any specific
 
 **Line-, Bar-, Scatter-, Bubble- & CandleDataSet** (below mentioned methods can be used for any of the mentioned `DataSet` classes)
  - <code>setHighLightColor(int color)</code>: Sets the color that is used for drawing the highlight indicators. Don't forget to resolve the color using `getResources().getColor(...)` or `Color.rgb(...)` (or simply `Color.BLACK`).
+ - <code>setDrawHighlightIndicators(boolean enabled)</code>: Enables / disables both vertical and horizontal highlight indicators. Call `setDrawVerticalHighlightIndicator(...)` and `setDrawHorizontalHighlightIndicator(...)` for individual configuration.
 
 **Line- & RadarDataSet** (methods only for `LineDataSet` and `RadarDataSet`)
  - <code>setFillColor(int color)</code>: Sets the color that is used for filling the line surface.
