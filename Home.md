@@ -51,5 +51,5 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 ### Other Information
 
- - [Projects using this library (references)]()
- - [Performance]
+ - [Projects using this library (references)](https://github.com/PhilJay/MPAndroidChart/wiki/References)
+ - [Performance]()
