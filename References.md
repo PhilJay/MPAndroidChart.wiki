@@ -2,7 +2,7 @@
 
 This is a list of some of the projects that are **using this library** which were kind enough to share that information.
 
-### References
+### Project list 
 
 - Blood Pressure Companion
 https://play.google.com/store/apps/details?id=de.medando.bloodpressurecompanion
