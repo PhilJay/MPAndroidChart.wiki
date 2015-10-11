@@ -1,5 +1,8 @@
 Welcome to the Documentation of the **MPAndroidChart** library. 
 
+### JavaDoc
+- Have a look at it [**here**](https://jitpack.io/com/github/PhilJay/MPAndroidChart/v2.1.5/javadoc/)
+
 ### Documentation Chapters
 
 - [1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/Getting-Started)
