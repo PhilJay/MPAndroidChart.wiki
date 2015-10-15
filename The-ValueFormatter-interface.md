@@ -1,4 +1,4 @@
-Available since [v1.6.2](https://github.com/PhilJay/MPAndroidChart/releases) changed (improved) in [v2.1.4](https://github.com/PhilJay/MPAndroidChart/releases)
+Available since [v1.6.2](https://github.com/PhilJay/MPAndroidChart/releases) - changed (improved) in [v2.1.4](https://github.com/PhilJay/MPAndroidChart/releases)
 
 The `ValueFormatter` interface can be used to create custom-made formatter classes that allow to format values within the chart (from `DataSets`) in a specific way before drawing them.
 
