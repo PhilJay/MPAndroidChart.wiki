@@ -15,7 +15,7 @@ public class MyYAxisValueFormatter implements YAxisValueFormatter {
     }
     
     @Override
-    public String  String getFormattedValue(float value, YAxis yAxis) {
+    public String getFormattedValue(float value, YAxis yAxis) {
         // write your logic here
         // access the YAxis object to get more information
         return mFormat.format(value) + " $"; // e.g. append a dollar-sign
