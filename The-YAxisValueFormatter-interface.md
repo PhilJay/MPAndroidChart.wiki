@@ -6,7 +6,7 @@ For using the `YAxisValueFormatter`, simply create a new class and let it implem
 
 **Example of a custom formatter**
 ```java
-public class MyYAxisValueFormatter implements YAxisValueFormatter{
+public class MyYAxisValueFormatter implements YAxisValueFormatter {
 
     private DecimalFormat mFormat;
     
@@ -31,7 +31,7 @@ YAxis leftAxis = chart.getAxisLeft();
 leftAxis.setValueFormatter(new MyYAxisValueFormatter());
 ```
 
-**Predefined custom Formatters**
+**Predefined custom formatters**
 
  - [LargeValueFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/formatter/LargeValueFormatter.java): Can be used for formatting large values > "1.000". It will turn values like "1.000" into "1k", "1.000.000" will be "1m" (million), "1.000.000.000" will be "1b" (billion) and values like one trillion will be e.g. "1t". It does not support numbers with decimal digits like "1.000,5".
  - [PercentFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/formatter/PercentFormatter.java): Used for displaying a "%" sign after each value with 1 decimal digit. Especially useful for the `PieChart`.
