@@ -8,7 +8,6 @@ This library allows you to fully customize the possible touch (and gesture) inte
  - <code>setScaleYEnabled(boolean enabled)</code>:  Enables/disables scaling on the y-axis.
  - <code>setPinchZoom(boolean enabled)</code>: If set to true, pinch-zooming is enabled. If disabled, x- and y-axis can be zoomed separately.
  - <code>setDoubleTapToZoomEnabled(boolean enabled)</code>: Set this to false to disallow zooming the chart via double-tap on it.
- - <code>setHighlightEnabled(boolean enabled)</code>: If set to true, highlighting/selecting values via touch is possible for all underlying `DataSets`.
  - <code>setHighlightPerDragEnabled(boolean enabled)</code>: Set this to true to allow highlighting per dragging over the chart surface when it is fully zoomed out. Default: true
 
 **Chart fling / deceleration**
