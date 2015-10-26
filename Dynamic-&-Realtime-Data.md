@@ -1,3 +1,5 @@
+Available since [v1.6.3](https://github.com/PhilJay/MPAndroidChart/releases) - constantly improved.
+
 For **adding new data** to the chart or **removing data** dynamically, there are various methods that allow to either add or remove `Entry` objects to an existing `DataSet` or `DataSet` objects to/from an existing `ChartData` object. 
 
 **Possibilities of adding / removing data dynamically**
