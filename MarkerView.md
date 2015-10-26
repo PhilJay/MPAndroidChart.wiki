@@ -11,7 +11,7 @@ public class YourCustomMarkerView extends MarkerView { ...
 
 **Custom implementation**
 
-Below you can find an example of what a custom-implementation of the `MarkerView` could look like. Important is that you implement the following methods:
+Below you can find an example of what a custom-implementation of the `MarkerView` could look like. Important is that you implement the following methods inherited from the abstract `MarkerView` class:
  - <code>refreshContent(Entry e, Highlight highlight)</code>: This method gets called everytime the `MarkerView` is redrawn, and gives you the chance to update the content it displays (e.g. set the text for a `TextView`, ...). It provides the currently highlighted `Entry` and corresponding `Highlight` object for further information.
  - <code>getXOffset(float xpos)</code>: Here, you should return the offset to the position on the x-axis where the marker is drawn. By default, the marker will be drawn with it's top left edge at the position of the entry. The `xpos` parameter represents the default drawing position of the marker.
  - <code>getYOffset(float ypos)</code>: Here, you should return the offset to the position on the y-axis where the marker is drawn. By default, the marker will be drawn with it's top left edge at the position of the entry. The `ypos` parameter represents the default drawing position of the marker.
