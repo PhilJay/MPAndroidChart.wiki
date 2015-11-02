@@ -53,3 +53,6 @@ https://play.google.com/store/apps/details?id=com.tphoneix.avi.myapplication
 
 - Live Tracking
 https://play.google.com/store/apps/details?id=com.aorbegozo005.livetrack
+
+- Glucosio
+https://play.google.com/store/apps/details?id=org.glucosio.android
