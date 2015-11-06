@@ -49,7 +49,7 @@ public class CustomMarkerView extends MarkerView {
     }
 }
 ```
-After setting up the custom marker class, create a layout in .xml that will represent your marker. The layout in this example only consists of a `RelativeLayout` with a background image containing a `TextView`. Of course, you can create any layout you want here.
+After setting up the custom marker class, create a layout in .xml that will represent your marker. The layout in this example only consists of a `RelativeLayout` with a background image containing a `TextView`. Of course, **you can create any layout you want** here.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
