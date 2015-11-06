@@ -80,7 +80,7 @@ After setting up the custom marker class, create a layout in .xml that will repr
 Finally, after you have created your own `MarkerView`, set it to the chart. When creating your `MarkerView`, make sure that you provide the layout resource that you created in .xml.
 
 ```java
-CustomMarkerView mv = new CustomMarkerView (Context, R.layout.custom_marker_view_layout);
+CustomMarkerView mv = new CustomMarkerView(Context, R.layout.custom_marker_view_layout);
 
 // set the marker to the chart
 chart.setMarkerView(mv);
