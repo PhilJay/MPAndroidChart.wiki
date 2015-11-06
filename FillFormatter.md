@@ -27,4 +27,4 @@ And then set the custom-formatter to your `LineDataSet`:
 lineDataSet.setFillFormatter(new MyCustomFillFormatter());
 ```
 
-Here is the default implementation (logic) of the [DefaultFillFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/utils/DefaultFillFormatter.java).
+Here is the default implementation (logic) of the [DefaultFillFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/formatter/DefaultFillFormatter.java).
