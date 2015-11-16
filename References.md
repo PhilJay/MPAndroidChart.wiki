@@ -59,3 +59,6 @@ https://play.google.com/store/apps/details?id=org.glucosio.android
 
 - Smoking Log
 https://play.google.com/store/apps/details?id=com.ccswe.SmokingLog
+
+- Monito - Expense Manager
+https://play.google.com/store/apps/details?id=com.monito
