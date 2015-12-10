@@ -65,3 +65,6 @@ https://play.google.com/store/apps/details?id=com.monito
 
 - QuickFx
 https://play.google.com/store/apps/details?id=com.bauerapps.quickfunctions
+
+- Trackendar
+https://play.google.com/store/apps/details?id=com.sickmartian.calendartracker
