@@ -27,6 +27,7 @@ Legend legend = chart.getLegend();
  - <code>setXEntrySpace(float space)</code>: Sets the space between the legend-entries on the horizontal axis.
  - <code>setYEntrySpace(float space)</code>: Sets the space between the legend-entries on the vertical axis.
  - <code>setFormToTextSpace(float space)</code>: Sets the space between the legend-label and the corresponding legend-form.
+ - <code>setWordWrapEnabled(boolean enabled)</code>: Should the legend word wrap? / this is currently supported only for BelowChartLeft, BelowChartRight, BelowChartCenter. / you may want to set maxSizePercent when word wrapping, to set the point where the text wraps.
 
 **Setting custom labels & colors**
  - <code>setCustom(int[] colors, String[] labels)</code>: Sets a custom legend's labels and colors arrays. The colors count should match the labels count. Each color is for the form drawn at the same index. A null label will start a group. A (-2) color will avoid drawing a form This will disable the feature that automatically calculates the legend labels and colors from the datasets. Call `resetCustom()` to re-enable automatic calculation (and then `notifyDataSetChanged()` is needed to auto-calculate the legend again)
