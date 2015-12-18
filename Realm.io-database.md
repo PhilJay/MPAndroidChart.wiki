@@ -29,6 +29,8 @@ class Score extends RealmObject {
 }
 ```
 
+- Now, the first thing we want to do is plot _totalscore_ and _playername_ in a `LineChart`.
+
 
 
 
