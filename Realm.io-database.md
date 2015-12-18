@@ -6,7 +6,7 @@ This short tutorial will show how to directly plot data stored in realm.io mobil
 For general documentation regarding realm.io, how to use the database, how to read or write objects, please visit their [official documentation](https://realm.io/docs/java/latest/). The tutorial scenario looks as follows:
 
 ### Data Class
-We have a data class `Score`, extending `RealmObject` which stores the _totalscore_ of an imaginary game as well as a _scoreNr_ that will represent a simple incrementing counter and a _playername_.
+We have a data class `Score`, extending `RealmObject` (required) which stores the _totalscore_ of an imaginary game as well as a _scoreNr_ that will represent a simple incrementing counter and a _playername_.
 
 ```java
 public class Score extends RealmObject {
@@ -25,7 +25,7 @@ public class Score extends RealmObject {
         this.totalScore = totalScore;
     }
 
-    // all getters and setters...
+    // all getters and setters (required for realm) ...
 }
 ```
 
