@@ -17,7 +17,7 @@ public class Score extends RealmObject {
 
     private String playerName;
 
-    public Score() { }
+    public Score() { } // no arguments constructor required for realm
 
     public Score(float totalScore, int scoreNr, String playerName) {
         this.scoreNr = scoreNr;
