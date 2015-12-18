@@ -45,9 +45,8 @@ Now, the first thing we want to do is plot _totalscore_ and _playername_ in a `L
 
 ```java
 // get the data from realm (of course more complex queries are possible here)
-
+RealmResults<Score> result = realm.allObjects(Score.class);
 ```
-
 
 
 
