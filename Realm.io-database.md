@@ -30,7 +30,7 @@ public class Score extends RealmObject {
 }
 ```
 
-### The realm object
+### The Realm object
 In order to be able to access the data stored in realm database, we need our realm database object:
 
 ```java
@@ -95,6 +95,7 @@ barChart.setData(data);
 barChart.invalidate(); // refresh
 ```
 
+### The Result
 The plotted result should look somewhat like this (of course, styling can vary):
 ![alt tag](https://raw.github.com/PhilJay/MPChart/master/screenshots/realm_wiki.png)
 
