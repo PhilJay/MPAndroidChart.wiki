@@ -43,11 +43,9 @@ Realm realm = Realm.getDefaultInstance();
 
 In this tutorial, we assume our database-data looks like this:
 
-| Object        | playerName           | totalScore  | subScore1  | subScore2  | scoreNr  |
-| ------------- |:-------------:| -----:| -----:| -----:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+| class        | playerName    | totalScore  | subScore1  | subScore2  | scoreNr  |
+| ------------ |:-------------:| -----------:| ----------:| ----------:| --------:|
+| Score        | right-aligned | 100         | 40         | 60         | 0        |
 
 
 For detailed information on how to set up your realm object, please have a look [here](https://realm.io/docs/java/latest/#realms).
