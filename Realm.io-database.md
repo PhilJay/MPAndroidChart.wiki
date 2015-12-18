@@ -22,6 +22,7 @@ class Score extends RealmObject {
         this.subScore1 = subScore1;
         this.subScore2 = subScore2;
         this.playerName = playerName;
+        this.totalScore = subScore1 + subScore2;
     }
 
     // all getters and setters...
