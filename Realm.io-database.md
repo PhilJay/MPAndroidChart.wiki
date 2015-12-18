@@ -30,8 +30,8 @@ class Score extends RealmObject {
 }
 ```
 
-### Plotting data in a LineChart
-Now, the first thing we want to do is plot _totalscore_ and _playername_ in a `LineChart` directly from realm. Therefore, we need our realm database object:
+### The realm object
+In order to be able to access the data stored in realm database, we need our realm database object:
 
 ```java
 Realm realm = Realm.getDefaultInstance();
@@ -39,6 +39,8 @@ Realm realm = Realm.getDefaultInstance();
 
 For detailed information on how to set up your realm object, please have a look [here](https://realm.io/docs/java/latest/#realms).
 
+### Plotting data in a LineChart
+Now, the first thing we want to do is plot _totalscore_ and _playername_ in a `LineChart` directly from realm.
 
 
 
