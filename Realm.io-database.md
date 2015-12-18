@@ -45,8 +45,11 @@ In this tutorial, we assume our database-data looks like this:
 
 | class        | playerName    | totalScore  | subScore1  | subScore2  | scoreNr  |
 | ------------ |:-------------:| -----------:| ----------:| ----------:| --------:|
-| Score        | right-aligned | 100         | 40         | 60         | 0        |
-
+| Score        | Peter         | 100         | 40         | 60         | 0        |
+| Score        | Lisa          | 100         | 40         | 60         | 0        |
+| Score        | Dennis        | 100         | 40         | 60         | 0        |
+| Score        | Luke          | 100         | 40         | 60         | 0        |
+| Score        | Sarah         | 100         | 40         | 60         | 0        |
 
 For detailed information on how to set up your realm object, please have a look [here](https://realm.io/docs/java/latest/#realms).
 
