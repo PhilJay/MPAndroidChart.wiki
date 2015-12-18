@@ -37,6 +37,8 @@ In order to be able to access the data stored in realm database, we need our rea
 Realm realm = Realm.getDefaultInstance();
 ```
 
+For detailed information on how to set up your realm object, please have a look [here](https://realm.io/docs/java/latest/#realms).
+
 In this tutorial, we assume our database-data looks like this:
 
 | class            | playerName       | totalScore     |   scoreNr     |
@@ -47,10 +49,27 @@ In this tutorial, we assume our database-data looks like this:
 | Score        | Luke          | 70          | 3          |
 | Score        | Sarah         | 80          | 4          |
 
-For detailed information on how to set up your realm object, please have a look [here](https://realm.io/docs/java/latest/#realms).
+The code to store data like this into the realm database:
+
+```java
+realm.beginTransaction();
+
+Score score1 = new Score(100f, 0, "Peter");
+realm.copyToRealm(score1);
+Score score2 = new Score(110f, 1, "Lisa");
+realm.copyToRealm(score2);
+Score score3 = new Score(130f, 2, "Dennis");
+realm.copyToRealm(score3);
+Score score4 = new Score(70f, 3, "Luke");
+realm.copyToRealm(score4);
+Score score5 = new Score(80f, 4, "Sarah");
+realm.copyToRealm(score5);
+
+realm.commitTransaction();
+```
 
 ### Plotting Realm data
-Now, what we want to do is plot all _totalscore_ and _playername_ values in a `BarChart` directly from realm. In order to do that, we need our `realm-object` as well as a `RealmResults` `List` of our data object `Score`.
+Now, what we want to do is plot all _totalscore_ and _playername_ values shown above in a `BarChart` directly from realm. In order to do that, we need our `realm-object` as well as a `RealmResults` `List` of our data object `Score`.
 
 ```java
 // get the data from realm (of course more complex queries are possible here)
