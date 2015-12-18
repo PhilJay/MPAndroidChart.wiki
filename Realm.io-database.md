@@ -46,10 +46,10 @@ In this tutorial, we assume our database-data looks like this:
 | class        | playerName    | totalScore  | subScore1  | subScore2  | scoreNr  |
 | ------------ |:-------------:| -----------:| ----------:| ----------:| --------:|
 | Score        | Peter         | 100         | 40         | 60         | 0        |
-| Score        | Lisa          | 100         | 40         | 60         | 0        |
-| Score        | Dennis        | 100         | 40         | 60         | 0        |
-| Score        | Luke          | 100         | 40         | 60         | 0        |
-| Score        | Sarah         | 100         | 40         | 60         | 0        |
+| Score        | Lisa          | 110         | 30         | 80         | 1        |
+| Score        | Dennis        | 130         | 70         | 60         | 2        |
+| Score        | Luke          | 70          | 60         | 10         | 3        |
+| Score        | Sarah         | 80          | 30         | 50         | 4        |
 
 For detailed information on how to set up your realm object, please have a look [here](https://realm.io/docs/java/latest/#realms).
 
