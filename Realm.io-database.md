@@ -43,6 +43,11 @@ Realm realm = Realm.getDefaultInstance();
 
 In this tutorial, we assume our database-data looks like this:
 
+| Tables        | Are           | Cool  |
+| ------------- |:-------------:| -----:|
+| col 3 is      | right-aligned | $1600 |
+| col 2 is      | centered      |   $12 |
+| zebra stripes | are neat      |    $1 |
 
 
 For detailed information on how to set up your realm object, please have a look [here](https://realm.io/docs/java/latest/#realms).
