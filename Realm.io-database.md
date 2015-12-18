@@ -40,8 +40,8 @@ Realm realm = Realm.getDefaultInstance();
 
 In this tutorial, we assume our database-data looks like this:
 
-| class        | playerName    | totalScore  |   scoreNr  |
-| :----------: | -------------:| -----------:| ----------:|
+| class            | playerName       | totalScore     |   scoreNr     |
+| :--------------: | ----------------:| --------------:| -------------:|
 | Score        | Peter         | 100         | 0          |
 | Score        | Lisa          | 110         | 1          |
 | Score        | Dennis        | 130         | 2          |
