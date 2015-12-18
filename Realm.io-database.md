@@ -50,7 +50,7 @@ In this tutorial, we assume our database-data looks like this:
 For detailed information on how to set up your realm object, please have a look [here](https://realm.io/docs/java/latest/#realms).
 
 ### Plotting Realm data
-Now, what we want to do is plot all _totalscore_ and _playername_ vallues in a `BarChart` directly from realm. In order to do that, we need our `realm-object` as well as a `RealmResults` `List` of our data object `Score`.
+Now, what we want to do is plot all _totalscore_ and _playername_ values in a `BarChart` directly from realm. In order to do that, we need our `realm-object` as well as a `RealmResults` `List` of our data object `Score`.
 
 ```java
 // get the data from realm (of course more complex queries are possible here)
