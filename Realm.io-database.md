@@ -43,8 +43,8 @@ Realm realm = Realm.getDefaultInstance();
 
 In this tutorial, we assume our database-data looks like this:
 
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
+| Object        | playerName           | totalScore  | subScore1  | subScore2  | scoreNr  |
+| ------------- |:-------------:| -----:| -----:| -----:| -----:|
 | col 3 is      | right-aligned | $1600 |
 | col 2 is      | centered      |   $12 |
 | zebra stripes | are neat      |    $1 |
