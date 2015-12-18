@@ -67,11 +67,11 @@ public RealmBarDataSet(RealmResults<T> results, String yValuesField, String xInd
 As the parameter `results` we will provide our `result` list we just queried from realm. The `String` `yValuesField` will be the name of the member variable of the `Score` class that should represent the y-value plotted in the chart. In our case, we want to plot the _totalscore_, so we will provide `"totalScore"` as the parameter. For the `xIndexField` parameter we want to provide the name of the member variable that should be used as an xIndex. In this case, we will provide `"scoreNr"` as a parameter. The final `DataSet` should look like this:
 
 ```java
-RealmLineDataSet<Score> dataSet = new RealmBarDataSet<Score>(results, "totalScore", "scoreNr");
+RealmBarDataSet<Score> dataSet = new RealmBarDataSet<Score>(results, "totalScore", "scoreNr");
 // apply additional styling...
 ```
 
-After creating the `DataSet`, we need to add it to a `BarData` object. The class `LineData` also offers a specific constructor for realm related data that looks like this:
+After creating the `DataSet`, we need to add it to a `BarData` object. The class `BarData` also offers a specific constructor for realm related data that looks like this:
 
 ```java
 public BarData(RealmResults<T> results, String xValuesField, List<IBarDataSet> dataSets) { ...
