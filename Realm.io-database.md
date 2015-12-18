@@ -96,6 +96,6 @@ barChart.invalidate(); // refresh
 ```
 
 The plotted result should look somewhat like this (of course, styling can vary):
+![alt tag](https://raw.github.com/PhilJay/MPChart/master/screenshots/realm_wiki.png)
 
-
-Potting data with all other chart forms works quite similar. An exception are stacked-bars, which require a special object (`RealmList`) to represent the `float[]` array where the individual stack-values are stored.
+Potting data with all other chart types works quite similar. An exception are stacked-bars, which require a special object (`RealmList`) to represent the `float[]` array in which the individual stack-values are stored.
