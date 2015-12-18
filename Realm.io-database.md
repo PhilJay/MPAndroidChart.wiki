@@ -61,9 +61,31 @@ After the query completed, we need to setup our `RealmLineDataSet`. The construc
 public RealmLineDataSet(RealmResults<T> results, String yValuesField, String xIndexField) { ...
 ```
 
-As the parameter `RealmResults<T>` we will provide our `result` list we just queried from realm. The `String` `yValuesField` will be the name of the member variable of the `Score` class that should represent the y-value plotted in the chart. In our case, we want to plot the _totalscore_, so we will provide `"totalScore"` as the parameter. For the `xIndexField` parameter we want to provide the name of the member variable that should be used as an xIndex. In this case, we will provide `"scoreNr"` as a parameter.
+As the parameter `RealmResults<T>` we will provide our `result` list we just queried from realm. The `String` `yValuesField` will be the name of the member variable of the `Score` class that should represent the y-value plotted in the chart. In our case, we want to plot the _totalscore_, so we will provide `"totalScore"` as the parameter. For the `xIndexField` parameter we want to provide the name of the member variable that should be used as an xIndex. In this case, we will provide `"scoreNr"` as a parameter. The final `DataSet` should look like this:
 
 ```java
-RealmLineDataSet<Score> set = new RealmLineDataSet<Score>(results, "totalScore", "scoreNr");
+RealmLineDataSet<Score> dataSet = new RealmLineDataSet<Score>(results, "totalScore", "scoreNr");
 // apply additional styling...
 ```
+
+After creating the `DataSet`, we need to add it to a `LineData` object:
+
+```java
+ArrayList<ILineDataSet> dataSets = new ArrayList<ILineDataSet>();
+dataSets.add(set); // add the dataset
+
+// create a data object with the dataset list
+LineData data = new LineData(result, "xValue", dataSets);
+// additional data styling...
+```
+
+Last but not least, we add the `LineData` object to our `LineChart` and refresh it:
+
+```java
+// set data
+lineChart.setData(data);
+lineChart.invalidate(); // refresh
+```
+
+The plotted result should look somewhat like this (of course, styling can vary):
+
