@@ -6,7 +6,8 @@ For general documentation regarding realm.io, please visit their [official docum
 
 This short tutorial will show how to directly plot data stored in realm.io mobile database with MPAndroidChart. The tutorial scenario goes as follows:
 
-- We have a data class `Score`, extending `RealmObject` which stores the _totalscore_ of an imaginary game as well as 2 _subscores_ that make up the total score and a _playername_.
+# Data Class
+We have a data class `Score`, extending `RealmObject` which stores the _totalscore_ of an imaginary game as well as 2 _subscores_ that make up the total score and a _playername_.
 
 ```java
 class Score extends RealmObject {
@@ -29,7 +30,8 @@ class Score extends RealmObject {
 }
 ```
 
-- Now, the first thing we want to do is plot _totalscore_ and _playername_ in a `LineChart`.
+# Plotting data in a LineChart
+Now, the first thing we want to do is plot _totalscore_ and _playername_ in a `LineChart`.
 
 
 
