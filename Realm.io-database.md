@@ -120,5 +120,8 @@ The plotted result should look somewhat like this (of course, styling can vary):
 Potting data with all other chart types works quite similar. An exception are stacked-bars, which require a special object (`RealmList`) to represent the `float[]` array in which the individual stack-values are stored.
 
 ### Links
- - Code related to this wiki entry: [RealmWikiExample](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/realm/RealmWikiExample.java).
- - [All realm related example code](https://github.com/PhilJay/MPAndroidChart/tree/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/realm).
+ - Code related to this wiki entry: [RealmWikiExample](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/realm/RealmWikiExample.java)
+ - [All realm related example code](https://github.com/PhilJay/MPAndroidChart/tree/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/realm)
+ - Realm.io [website](https://realm.io/)
+ - Realm.io [Java documentation](https://realm.io/docs/java/latest/)
+ - Realm.io [Swift documentation](https://realm.io/docs/swift/latest/)
