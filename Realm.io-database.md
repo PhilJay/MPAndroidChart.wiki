@@ -89,10 +89,10 @@ RealmBarDataSet<Score> dataSet = new RealmBarDataSet<Score>(results, "totalScore
 // apply additional styling...
 ```
 
-After creating the `DataSet`, we need to add it to a `BarData` object. The class `BarData` also offers a specific constructor for realm related data that looks like this:
+After creating the `DataSet`, we need to add it to a `RealmBarData` object. The class `RealmBarData` also offers a specific constructor for realm related data that looks like this:
 
 ```java
-public BarData(RealmResults<T> results, String xValuesField, List<IBarDataSet> dataSets) { ...
+public RealmBarData(RealmResults<T> results, String xValuesField, List<IBarDataSet> dataSets) { ...
 ```
 Again, as the parameter `results` we will provide our `results` list we just queried from realm. The parameter `xValuesField` should be the name of the member variable of the `Score` class that should be used as the x-value (value plotted alongside the x-axis). In our case, we want the name of the player plotted below each score, so we choose `"playerName"` as the parameter. The result should look something like this: 
 
@@ -101,11 +101,11 @@ ArrayList<IBarDataSet> dataSets = new ArrayList<IBarDataSet>();
 dataSets.add(set); // add the dataset
 
 // create a data object with the dataset list
-BarData data = new BarData(results, "playerName", dataSets);
+RealmBarData data = new RealmBarData(results, "playerName", dataSets);
 // additional data styling...
 ```
 
-Last but not least, we add the `BarData` object to our `BarChart` and refresh it:
+Last but not least, we add the `RealmBarData` object to our `BarChart` and refresh it:
 
 ```java
 // set data
