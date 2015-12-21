@@ -121,8 +121,10 @@ barChart.invalidate(); // refresh
 ```
 
 ### The Result
-The plotted result should look somewhat like this (of course, styling can vary):
+The plotted result should look somewhat like this:
 ![alt tag](https://raw.github.com/PhilJay/MPChart/master/screenshots/realm_wiki.png)
+
+Of course chart appearance & data styling depends on your individual settings. All realm-created charts can be styled just the same way as charts fed with data from other data sources.
 
 Potting data with all other chart types works quite similar. An exception are stacked-bars, which require a special object (`RealmList`) to represent the `float[]` array in which the individual stack-values are stored.
 
