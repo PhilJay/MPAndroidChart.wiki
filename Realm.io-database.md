@@ -56,7 +56,7 @@ In this tutorial, we assume our database-data looks like this:
 | Score        | Luke          | 70          | 3          |
 | Score        | Sarah         | 80          | 4          |
 
-The code to store data like this into the realm database:
+The code to store the previously mentioned `Score` objects in the local realm-database looks like this:
 
 ```java
 realm.beginTransaction();
