@@ -37,14 +37,14 @@ public class Score extends RealmObject {
 ```
 
 ### The Realm object
-In order to be able to access the data stored in realm database, we need our realm database object:
+In order to be able to access the data stored in realm database, we need a realm database instance:
 
 ```java
 // get realm instance
 Realm realm = Realm.getDefaultInstance();
 ```
 
-For detailed information on how to set up your realm object, please have a look [here](https://realm.io/docs/java/latest/#realms).
+For detailed information on how to set up your realm instance, please have a look [here](https://realm.io/docs/java/latest/#realms).
 
 In this tutorial, we assume our database-data looks like this:
 
@@ -56,7 +56,7 @@ In this tutorial, we assume our database-data looks like this:
 | Score        | Luke          | 70          | 3          |
 | Score        | Sarah         | 80          | 4          |
 
-The code to store the previously mentioned `Score` objects in the local realm-database looks like this:
+The code to store the previously mentioned `Score` objects in the local realm-database can for example look like this:
 
 ```java
 realm.beginTransaction();
