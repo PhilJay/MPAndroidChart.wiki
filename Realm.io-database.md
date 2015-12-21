@@ -36,6 +36,8 @@ public class Score extends RealmObject {
 }
 ```
 
+Make sure your data class provides a **no arguments constructor** (in addition to any other constructors you might have) as well as all required getter and setter methods. This is required for Realm to work.
+
 ### The Realm object
 In order to be able to access the data stored in realm database, we need a realm database instance:
 
