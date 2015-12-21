@@ -105,7 +105,7 @@ Again, as the parameter `results` we will provide our `results` list we just que
 
 ```java
 ArrayList<IBarDataSet> dataSetList = new ArrayList<IBarDataSet>();
-dataSets.add(dataSet); // add the dataset
+dataSetList.add(dataSet); // add the dataset
 
 // create a data object with the dataset list
 RealmBarData data = new RealmBarData(results, "playerName", dataSetList);
