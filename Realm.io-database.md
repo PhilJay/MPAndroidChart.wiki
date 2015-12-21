@@ -3,7 +3,14 @@ Since [v2.2.0](https://github.com/PhilJay/MPAndroidChart/releases) MPAndroidChar
 ## Tutorial
 
 This short tutorial will show how to directly plot data stored in realm.io mobile database with MPAndroidChart. 
-For general documentation regarding realm.io, how to use the database, how to read or write objects, please visit their [official documentation](https://realm.io/docs/java/latest/). The tutorial scenario looks as follows:
+For general documentation regarding realm.io, how to use the database, how to read or write objects, please visit their [official documentation](https://realm.io/docs/java/latest/). 
+
+In order to plot data with Realm, you need to add the following dependencies to your project:
+
+ - [MPAndroidChart gradle dependency](https://github.com/PhilJay/MPAndroidChart#usage)
+ - [Realm.io gradle dependency](https://realm.io/docs/java/latest/#getting-started)
+
+The actual tutorial scenario looks as follows:
 
 ### Data Class
 We have a data class `Score`, extending `RealmObject` (required) which stores the _totalscore_ of an imaginary game as well as a _scoreNr_ that will represent a simple incrementing counter and a _playername_.
