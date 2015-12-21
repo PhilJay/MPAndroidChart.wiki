@@ -48,7 +48,7 @@ For detailed information on how to set up your realm instance, please have a loo
 
 In this tutorial, we assume our database-data looks like this:
 
-| class            | playerName       | totalScore (y-value)    |   scoreNr (x-value)    |
+| class            | playerName       | totalScore (y-value)    |   scoreNr (x-index)    |
 | :--------------: | ----------------:| --------------:| -------------:|
 | Score        | Peter         | 100         | 0          |
 | Score        | Lisa          | 110         | 1          |
