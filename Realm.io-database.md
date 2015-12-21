@@ -44,9 +44,7 @@ In order to be able to access the data stored in realm database, we need a realm
 Realm realm = Realm.getDefaultInstance();
 ```
 
-For detailed information on how to set up your realm instance, please have a look [here](https://realm.io/docs/java/latest/#realms).
-
-In this tutorial, we assume our database-data looks like this:
+For detailed information on how to set up your realm instance (with `RealmConfiguration`), please have a look [here](https://realm.io/docs/java/latest/#realms). In this tutorial, we assume our realm database-data looks like this:
 
 | class            | playerName       | totalScore (y-value)    |   scoreNr (x-index)    |
 | :--------------: | ----------------:| --------------:| -------------:|
