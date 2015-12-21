@@ -104,11 +104,11 @@ public RealmBarData(RealmResults<T> results, String xValuesField, List<IBarDataS
 Again, as the parameter `results` we will provide our `results` list we just queried from realm. The parameter `xValuesField` should be the name of the member variable of the `Score` class that should be used as the x-value (value plotted alongside the x-axis). In our case, we want the name of the player plotted below each score, so we choose `"playerName"` as the parameter. The result should look something like this: 
 
 ```java
-ArrayList<IBarDataSet> myDataSets = new ArrayList<IBarDataSet>();
+ArrayList<IBarDataSet> dataSetList = new ArrayList<IBarDataSet>();
 dataSets.add(dataSet); // add the dataset
 
 // create a data object with the dataset list
-RealmBarData data = new RealmBarData(results, "playerName", myDataSets);
+RealmBarData data = new RealmBarData(results, "playerName", dataSetList);
 // additional data styling...
 ```
 
