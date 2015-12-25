@@ -128,6 +128,10 @@ Of course chart appearance & data styling depends on your individual settings. A
 
 Potting data with all other chart types works quite similar. An exception are stacked-bars, which require a special object (`RealmList`) to represent the `float[]` array in which the individual stack-values are stored.
 
+### Troubleshooting
+
+Content yet to come.
+
 ### Links
  - Code related to this wiki entry: [RealmWikiExample](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/realm/RealmWikiExample.java)
  - [All realm related example code](https://github.com/PhilJay/MPAndroidChart/tree/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/realm)
