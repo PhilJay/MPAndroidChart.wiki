@@ -130,7 +130,11 @@ Potting data with all other chart types works quite similar. An exception are st
 
 ### Troubleshooting
 
-Content yet to come.
+Common `Exceptions` & issues:
+
+- `java.lang.IllegalArgumentException: Illegal Argument: Field not found: fieldname`. In case your app is throwing this `Exception` it means that the fieldnames you provided as a parameter for your `RealmDataSet` or `RealmData` object do not match the fieldnames in your data class. Also be aware that these parameters are **case sensitive**.
+
+- Your data does not show up. In case your data does not show up in the chart despite you setup everything correctly, it's often small details you have missed that cause this issue. Don't forget to call `invalidate()` on your chart object to refresh it after setting the data.
 
 ### Links
  - Code related to this wiki entry: [RealmWikiExample](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/realm/RealmWikiExample.java)
