@@ -89,7 +89,7 @@ After the query completed, we need to setup our `RealmBarDataSet`. The construct
 public RealmBarDataSet(RealmResults<T> results, String yValuesField, String xIndexField) { ...
 ```
 
-As the parameter `results` we will provide our `results` list we just queried from realm. The `String` `yValuesField` will be the name of the member variable of the `Score` class that should represent the y-value plotted in the chart. In our case, we want to plot the _totalscore_, so we will provide `"totalScore"` as the parameter. For the `xIndexField` parameter we want to provide the name of the member variable that should be used as an xIndex. In this case, we will provide `"scoreNr"` as a parameter. The final `DataSet` should look like this:
+As the parameter `results` we will provide our `results` list we just queried from realm. The `String` `yValuesField` will be the name of the member variable of the `Score` class that should represent the y-value plotted in the chart. In our case, we want to plot the _totalscore_, so we will provide `"totalScore"` as the parameter. For the `xIndexField` parameter we want to provide the name of the member variable that should be used as an xIndex. In this case, we will provide `"scoreNr"` as a parameter. Please be aware that these parameters are case sensitive. The final `DataSet` should look like this:
 
 ```java
 RealmBarDataSet<Score> dataSet = new RealmBarDataSet<Score>(results, "totalScore", "scoreNr");
