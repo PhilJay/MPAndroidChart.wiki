@@ -23,8 +23,9 @@ This library allows you to fully customize the possible touch (and gesture) inte
 Highlighting values programmatically will **not generate a callback** to the `OnChartValueSelectedListener`.
 
 **Custom highlighter**
+
 All user input in the form of highlight gestures is internally processed by the default `ChartHighlighter` class. It is possible to replace the default highligher with a custom implementation using the below method:
- - <code>setHighlighter(ChartHighlighter highlighter)</code>: 
+ - <code>setHighlighter(ChartHighlighter highlighter)</code>: Sets a custom highligher object for the chart that handles / processes all highlight touch events performed on the chart-view. Your custom highlighter object needs to extend the `ChartHighlighter` class.
 
 **Selection callbacks**
 
