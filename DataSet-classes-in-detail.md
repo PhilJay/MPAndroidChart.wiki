@@ -17,7 +17,7 @@ All other subclasses of `DataSet` not mentioned here do not provide any specific
 Below mentioned methods are only applicable for the specifically mentioned `DataSet` subclass.
 
 **LineDataSet** (class `LineDataSet`)
- - <code>setCircleSize(float size)</code>: Sets the size (radius) of the circle shaped value indicators, default size = 4f
+ - <code>setCircleRadius(float size)</code>: Sets the size (radius) of the circle shaped value indicators, default size = 4f
  - <code>setDrawCircles(boolean enabled)</code>: Set this to true to enable the drawing of circle indicators for this `LineDataSet`, default true
  - <code>setDrawCubic(boolean enabled)</code>: If set to true, the linechart lines are drawn in cubic-style instead of linear. This has a **negative effect on performance**! Default: false
  - <code>setCubicIntensity(float intensity)</code>: Sets the intensity for cubic lines (if enabled). Max = 1f = very cubic, Min = 0.05f = low cubic effect, Default: 0.2f
