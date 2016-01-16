@@ -41,9 +41,9 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 - [18. ChartData subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/Data-classes-in-detail)
 
-- [19. The DataSet class](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class)
+- [19. The DataSet class (general DataSet styling)](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class)
 
-- [20. DataSet subclasses](https://github.com/PhilJay/MPAndroidChart/wiki/DataSet-classes-in-detail)
+- [20. DataSet subclasses (specific DataSet styling)](https://github.com/PhilJay/MPAndroidChart/wiki/DataSet-classes-in-detail)
 
 - [21. Customizing the Fill-Line-Position (FillFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/FillFormatter)
 
