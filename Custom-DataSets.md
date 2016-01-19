@@ -4,6 +4,6 @@ Since [v2.2.0](https://github.com/PhilJay/MPAndroidChart/releases), MPAndroidCha
 - Create your own custom class (e.g. `CustomDataSet`)
 - Let it `extend` `BaseDataSet<? extends Entry>`
 - Let it implement the `DataSet` interface of your choice (e.g. `IBarDataSet`)
-- Implement all required methods
+- Implement all (by you) required methods and let them return your values of choice
 
 **Example**
