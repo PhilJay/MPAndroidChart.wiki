@@ -7,3 +7,13 @@ Since [v2.2.0](https://github.com/PhilJay/MPAndroidChart/releases), MPAndroidCha
 - Implement all (by you) required methods and let them return your values of choice
 
 **Example**
+
+Creating a custom `BarDataSet` to be used in a `BarChart`.
+
+````java
+public class CustomBarDataSet extends BaseDataSet<BarEntry> implements IBarDataSet {
+    // implement all by the extended class and interface required methods
+}
+````
+
+After creating the `CustomBarDataSet` it can be used in any `BarChart` just like a normal `BarDataSet`.
