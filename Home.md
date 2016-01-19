@@ -51,7 +51,9 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 
 - [23. Realm.io mobile database](https://github.com/PhilJay/MPAndroidChart/wiki/Realm.io-database-integration)
 
-- [24. Miscellaneous (more useful stuff)](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
+- [24. Creating your own (custom) DataSets](https://github.com/PhilJay/MPAndroidChart/wiki/Custom-DataSets)
+
+- [25. Miscellaneous (more useful stuff)](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
 
 
 ### Other Information
