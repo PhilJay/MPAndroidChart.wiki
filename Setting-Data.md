@@ -4,11 +4,11 @@ If you want to add values (data) to the chart, it has to be done via the
 ```java
     public void setData(ChartData data) { ... }
 ```
-method. The baseclass <code>ChartData</code> ([ChartData](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class)) class encapsulates all data and information that is needed for the chart during rendering. For each type of chart, a different subclass of `ChartData` (e.g. `LineData`) exists that should be used for setting data for the chart. In the constructor, you can hand over an <code>ArrayList<? extends DataSet></code> as the values to display, and an additional <code>ArrayList</code> of <code>String</code> that will describe the labels on the x-axis. Example with the class `LineData` (extends `ChartData`), which is used for adding data to a `LineChart`:
+method. The baseclass <code>ChartData</code> ([ChartData](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class)) class encapsulates all data and information that is needed for the chart during rendering. For each type of chart, a different subclass of `ChartData` (e.g. `LineData`) exists that should be used for setting data for the chart. In the constructor, you can hand over an <code>ArrayList<? extends IDataSet></code> as the values to display, and an additional <code>ArrayList</code> of <code>String</code> that will describe the labels on the x-axis. Example with the class `LineData` (extends `ChartData`), which is used for adding data to a `LineChart`:
 
 ```java
     // this is just one of many constructors
-    public LineData(ArrayList<String> xVals, ArrayList<LineDataSet> sets) { ... }
+    public LineData(ArrayList<String> xVals, ArrayList<ILineDataSet> sets) { ... }
 ```
 
 So, what is a <code>DataSet</code> and why do you need it? That is actually pretty simple. One <code>DataSet</code> object represents a group of entries (datatype <code>Entry</code>) inside the chart that belong together. It is designed to **logically separate different groups of values in the chart**. For each type of chart, a differnt object that extends `DataSet` (e.g. `LineDataSet`) exists that allows specific styling. 
