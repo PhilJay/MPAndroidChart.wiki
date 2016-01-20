@@ -61,10 +61,12 @@ Now that we have our lists of <code>Entry</code> objects, the <code>LineDataSet<
     setComp2.setAxisDependency(AxisDependency.LEFT);
 ```
 By calling `setAxisDependency(...)`, the axis the `DataSet` should be plotted against is specified.
-Last but not least, we create a list of <code>DataSets</code> and a list of x-axis entries and build our <code>ChartData</code> object:
+Last but not least, we create a list of <code>IDataSets</code> and a list of x-axis entries and build our <code>ChartData</code> object:
 
 ```java
-    ArrayList<LineDataSet> dataSets = new ArrayList<LineDataSet>();
+
+    // use the interface ILineDataSet
+    ArrayList<ILineDataSet> dataSets = new ArrayList<ILineDataSet>();
     dataSets.add(setComp1);
     dataSets.add(setComp2);
     
