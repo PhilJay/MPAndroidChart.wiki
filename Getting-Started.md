@@ -26,7 +26,7 @@ or create it in code (and then **add it to a layout**):
 ```   
 
 **Refreshing**
-- <code>invalidate()</code>: Calling this method on the chart will **refresh** (redraw) it.
+- <code>invalidate()</code>: Calling this method on the chart will **refresh** (redraw) it. This is needed in order to make changes performed on the chart take effect.
 - <code>notifyDataSetChanged()</code>: Lets the chart know it's underlying data has changed and performs all necessary recalculations (offsets, legend, maxima, minima, ...). This is needed especially when [adding data dynamically](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamic-&-Realtime-Data).
 
 **Logging**
