@@ -26,3 +26,5 @@ The following mentioned methods are implemented in the `ChartData` class and can
 
 **Highlighting**
  - <code>setHighlightEnabled(boolean enabled)</code>: Set this to true to allow highlighting via touch for this `ChartData` object and all underlying `DataSets`.
+ - <code>setDrawVerticalHighlightIndicator(boolean enabled)</code>: Enables / disables the vertical highlight-indicator-line. If disabled, the indicator is not drawn.
+ - <code>setDrawHorizontalHighlightIndicator(boolean enabled)</code>: Enables / disables the horizontal highlight-indicator-line. If disabled, the indicator is not drawn.
