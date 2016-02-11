@@ -9,10 +9,10 @@ The axis classes allow specific styling and consist (can consist) of the followi
  - `LimitLines`, that allow to present special infomation, like borders or constraints
 
 **Control which parts (of the axis) should be drawn**
- - <code>setEnabled(boolean enabled)</code>: Sets the axis enabled or disabled. If disabled, no part of the axis will be drawn.
+ - <code>setEnabled(boolean enabled)</code>: Sets the axis enabled or disabled. If disabled, no part of the axis will be drawn regardless of any other settings.
+ - <code>setDrawLabels(boolean enabled)</code>: Set this to true to enable drawing the labels of the axis.
  - <code>setDrawAxisLine(boolean enabled)</code>: Set this to true if the line alongside the axis (axis-line) should be drawn or not.
  - <code>setDrawGridLines(boolean enabled)</code>:  Set this to true to enable drawing the grid lines for the axis.
- - <code>setDrawLabels(boolean enabled)</code>: Set this to true to enable drawing the labels of the axis.
 
 **Styling / modifying the axis**
  - <code>setTextColor(int color)</code>: Sets the color of the axis labels.
