@@ -10,6 +10,7 @@ The following mentioned methods are implemented in the `DataSet` class and can t
 
 **Styling data**
  - <code>setValueTextColor(int color)</code>: Sets the color of the value-text (color in which the value-labels are drawn) for this `DataSet` object.
+ - <code>setValueTextColors(List<Integer> colors)</code>: Sets a list of colors to be used as value colors.
  - <code>setValueTextSize(float size)</code>: Sets the size (in dp) of the value-text for this `DataSet` object.
  - <code>setValueTypeface(Typeface tf)</code>: Sets the `Typeface` for all value-labels for this `DataSet` object.
  - <code>setValueFormatter(ValueFormatter f)</code>: Sets a custom `ValueFormatter` for this `DataSet` object, more on the `ValueFormatter` [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface).
