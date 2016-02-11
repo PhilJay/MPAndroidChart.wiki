@@ -20,6 +20,8 @@ If all values in your whole data object (not data-set) should e.g. have the same
 
 **Highlighting**
  - <code>setHighlightEnabled(boolean enabled)</code>: Set this to true to allow highlighting via touch for this specific `DataSet`.
+ - <code>setDrawVerticalHighlightIndicator(boolean enabled)</code>: Enables / disables the vertical highlight-indicator-line. If disabled, the indicator is not drawn.
+ - <code>setDrawHorizontalHighlightIndicator(boolean enabled)</code>: Enables / disables the horizontal highlight-indicator-line. If disabled, the indicator is not drawn.
 
 **Getters / Convenience**
  - <code>contains(Entry entry)</code>: Checks if this `DataSet` object contains the specified `Entry`. Returns true if so, false if not. NOTE: Performance is pretty bad on this one, do not over-use in performance critical situations.
