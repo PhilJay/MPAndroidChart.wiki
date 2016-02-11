@@ -32,7 +32,30 @@ Customizations that affect the value range of the axis **need to be applied befo
 **Custom formatting for axis labels**
  - <code>setValueFormatter(YAxisValueFormatterf)</code>: Sets a custom `ValueFormatter` for this axis. This interface allows to format/modify the original label text and instead return a customized text. More on the `YAxisValueFormatter` [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-YAxisValueFormatter-interface/).
 
-**Example code**
+**The zero line**
+
+Besides the grid-lines, that originate horizontally alongside each value on the `YAxis`, there is the so called zeroline, which is drawn at the zero (0) value on the axis, and is similar to the grid-lines but can be configured separately. 
+
+ - <code>setDrawZeroLine(boolean enabled)</code>: Enables / disables drawing the zero-line.
+ - <code>setZeroLineWidth(float width)</code>: Sets the line-width of the zero line.
+ - <code>setZeroLineColor(int color)</code>: Sets the color the zero-line should have.
+
+Zero-line example code:
+````java
+YAxis left = mChart.getAxisLeft();
+left.setDrawLabels(false); // no axis labels
+left.setStartAtZero(false);
+left.setDrawAxisLine(false); // no axis line
+left.setDrawGridLines(false); // no grid lines
+left.setDrawZeroLine(true); // draw a zero line
+mChart.getAxisRight().setEnabled(false); // no right axis
+````
+
+The above code will result in a zero-line like shown in the image below. No axis values are drawn, no grid lines or axis lines are drawn, just a zero line.
+
+<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/zero_line_example_barchart.png" width="600">
+
+**More xample code**
 ```java
 YAxis yAxis = mChart.getAxisLeft();
 yAxis.setTypeface(...); // set a different font
