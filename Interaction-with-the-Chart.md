@@ -20,7 +20,7 @@ This library allows you to fully customize the possible touch (and gesture) inte
  - <code>highlightValue(int xIndex, int dataSetIndex)</code>: Highlights the value at the given x-index in the given DataSet. Provide -1 as the x-index or dataSetIndex to undo all highlighting.
  - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
 
-Highlighting values programmatically will **not generate a callback** to the `OnChartValueSelectedListener`.
+Highlighting values programmatically will **not generate a callback** to the `OnChartValueSelectedListener`. Enabling and disabling highlighting can be done via [ChartData](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class) or [DataSet](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class) object.
 
 **Custom highlighter**
 
