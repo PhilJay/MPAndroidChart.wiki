@@ -55,7 +55,7 @@ The above code will result in a zero-line like shown in the image below. No axis
 
 <img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/zero_line_example_barchart.png" width="600">
 
-**More xample code**
+**More example code**
 ```java
 YAxis yAxis = mChart.getAxisLeft();
 yAxis.setTypeface(...); // set a different font
