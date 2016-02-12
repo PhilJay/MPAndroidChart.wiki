@@ -19,7 +19,7 @@ At runtime, use ```public AxisDependency getAxisDependency()``` to determine the
  - <code>resetAxisMaxValue()</code>: Call this to undo a previously set maximum value. By doing this, you will again allow the axis to automatically calculate it's maximum.
  - <code>setAxisMinValue(float min)</code>: Set a custom minimum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
  - <code>resetAxisMinValue()</code>: Call this to undo a previously set minimum value. By doing this, you will again allow the axis to automatically calculate it's minimum.
- - <code>setStartAtZero(boolean enabled)</code>: _Deprecated _ - Use `setAxisMinValue(...)` or `setAxisMaxValue(...)` instead.
+ - <code>setStartAtZero(boolean enabled)</code>: _Deprecated_ - Use `setAxisMinValue(...)` or `setAxisMaxValue(...)` instead.
  - <code>setInverted(boolean enabled)</code>: If set to true, this axis will be inverted which means the highest value will be on the bottom, the lowest value on top.
  - <code>setSpaceTop(float percent)</code>: Sets the top spacing (in percent of the total axis-range) of the highest value in the chart in comparison to the highest value on the axis. 
  - <code>setSpaceBottom(float percent)</code>: Sets the bottom spacing (in percent of the total axis-range) of the lowest value in the chart in comparison to the lowest value on the axis. 
