@@ -16,4 +16,4 @@ public class CustomBarDataSet extends BaseDataSet<BarEntry> implements IBarDataS
 }
 ````
 
-After creating the `CustomBarDataSet` it can be used in any `BarChart` just like a normal `BarDataSet`.
+After creating the `CustomBarDataSet` and implementing all methods required by the interface it can be used in any `BarChart` just like a normal `BarDataSet`.
