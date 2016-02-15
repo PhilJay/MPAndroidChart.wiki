@@ -53,5 +53,5 @@ Below mentioned methods are only applicable for the specifically mentioned `Data
 Information concerning `CandleDataSet` colors: The usual `setColors(...)`, `setColor(...)`, ... methods can still be used for coloring the chart all at once. If specific colors (for body, shadow, ...) are needed, use the above mentioned methods.
 
 **PieDataSet** (class `PieDataSet`)
- - <code>setSliceSpace(float degrees)</code>: Sets the space that is left out between the piechart-slices, default: 0° --> no space, maximum 45, minimum 0 (no space)
+ - <code>setSliceSpace(float degrees)</code>: Sets the space that is left out between the piechart-slices in dp, default: 0 --> no space, maximum 20, minimum 0 (no space)
  - <code>setSelectionShift(float shift)</code>: Sets the distance the highlighted piechart-slice of this DataSet is "shifted" away from the center of the chart, default 12f
