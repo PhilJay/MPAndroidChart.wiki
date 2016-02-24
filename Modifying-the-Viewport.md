@@ -17,7 +17,7 @@ This library has various methods for modifying the viewport (what is visible on 
  - <code>moveViewTo(float xValue, float yValue, AxisDependency axis)</code>: This will move the left side of the current viewport to the specified x-value on the x-axis, and center the viewport to the specified y-value on the provided y-axis (makes sense in combination with `setVisibleXRange(...)` and `setVisibleYRange(...)`.
  - <code>centerViewTo(float xValue, float yValue, AxisDependency axis)</code>: This will move the center of the current viewport to the specified x-value and y-value (makes sense in combination with `setVisibleXRange(...)` and `setVisibleYRange(...)`.
 
-**Moving the view with animations**
+**Moving the view with animations** (since release [v2.2.3](https://github.com/PhilJay/MPAndroidChart/releases))
 - <code>moveViewToAnimated(float xValue, float yValue, AxisDependency axis, long duration)</code>: This will move the left side of the current viewport to the specified x-value on the x-axis, and center the viewport to the specified y-value on the provided y-axis in an animated way.
 - <code>centerViewToAnimated(float xValue, float yValue, AxisDependency axis, long duration)</code>: This will move the center of the current viewport to the specified x-value and y-value (according to axis) in an animated way.
 
@@ -29,7 +29,7 @@ _Note_: All `moveViewTo(...)` methods will **automatically** `invalidate()` (ref
 - <code>zoom(float scaleX, float scaleY, float x, float y)</code>: Zooms in or out by the given scale factor. x and y are the coordinates (in pixels) of the zoom center. Remember that a scale of 1f = no zoom.
 - <code>zoom(float scaleX, float scaleY, float xValue, float yValue, AxisDependency axis)</code>: Zooms in or out by the given scale factor. xValue and yValue are the actual data values (not pixels) of the zoom center. Remember that a scale of 1f = no zoom.
 
-**Zooming with animations**
+**Zooming with animations** (since release [v2.2.3](https://github.com/PhilJay/MPAndroidChart/releases))
 - <code>zoomAndCenterAnimated(float scaleX, float scaleY, float xValue, float yValue, AxisDependency axis, long duration)</code>: Zooms by the specified scale factor to the specified values on the specified axis in an animated way.
 
 **Full example**
