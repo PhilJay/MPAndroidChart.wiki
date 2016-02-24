@@ -48,7 +48,7 @@ Realm realm = Realm.getDefaultInstance();
 
 For detailed information on how to set up your realm instance (with `RealmConfiguration`), please have a look [here](https://realm.io/docs/java/latest/#realms). In this tutorial, we assume our realm database-data looks like this:
 
-| class            | playerName       | totalScore (y-value)    |   scoreNr (x-index)    |
+| class            | playerName (x-value)      | totalScore (y-value)    |   scoreNr (x-index)    |
 | :--------------: | ----------------:| --------------:| -------------:|
 | Score        | Peter         | 100         | 0          |
 | Score        | Lisa          | 110         | 1          |
