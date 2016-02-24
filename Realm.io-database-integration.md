@@ -138,6 +138,8 @@ Common `Exceptions` & issues:
 
 - `java.lang.IllegalStateException: Changing Realm data can only be done from inside a transaction`. This `Exception` means that you tried to store data in realm.io database outside of a so called "transaction". You always need to call `realm.beginTransaction()` beforehand and `realm.commitTransaction()` after you store data in realm with methods like `realm.copyToRealm(...)`.
 
+- `java.lang.IllegalArgumentException: Illegal Argument: ColumnType invalid`. This `Exception` means that the data type of a variable in your data class does not correspond with the from the library expected data type. Beware that y-values need to be of type `float`, x-indices of type `int` and x-values of type `String`.
+
 ### Links
  - Code related to this wiki entry: [RealmWikiExample](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/realm/RealmWikiExample.java)
  - [All realm related example code](https://github.com/PhilJay/MPAndroidChart/tree/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/realm)
