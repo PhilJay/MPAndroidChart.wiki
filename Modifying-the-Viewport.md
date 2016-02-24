@@ -30,7 +30,7 @@ _Note_: All `moveViewTo(...)` methods will **automatically** `invalidate()` (ref
 - <code>zoom(float scaleX, float scaleY, float xValue, float yValue, AxisDependency axis)</code>: Zooms in or out by the given scale factor. xValue and yValue are the actual data values (not pixels) of the zoom center. Remember that a scale of 1f = no zoom.
 
 **Zooming with animations** (since release [v2.2.3](https://github.com/PhilJay/MPAndroidChart/releases))
-- <code>zoomAndCenterAnimated(float scaleX, float scaleY, float xValue, float yValue, AxisDependency axis, long duration)</code>: Zooms by the specified scale factor to the specified values on the specified axis in an animated way.
+- <code>zoomAndCenterAnimated(float scaleX, float scaleY, float xValue, float yValue, AxisDependency axis, long duration)</code>: Zooms by the specified scale factor and centers the viewport to the specified values on the specified axis in an animated way.
 
 **Full example**
 ```java
