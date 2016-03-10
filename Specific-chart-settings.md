@@ -3,6 +3,7 @@ In chapter [1. Getting Started](https://github.com/PhilJay/MPAndroidChart/wiki/G
 **Line-, Bar-, Scatter-, Candle- & BubbleChart**
 
  - <code>setAutoScaleMinMaxEnabled(boolean enabled)</code>: Flag that indicates if auto scaling on the y axis is enabled. If enabled the y axis automatically adjusts to the min and max y values of the current x axis range whenever the viewport changes. This is especially interesting for charts displaying financial data. Default: false
+ <code>setKeepPositionOnRotation(boolean enabled)</code>: Sets wether the chart should keep its position (zoom / scroll) after orientation change.
 
 **BarChart**
  - <code>setDrawValueAboveBar(boolean enabled)</code>: If set to true, all values are drawn above their bars, instead of below their top.
