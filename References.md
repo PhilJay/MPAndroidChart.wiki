@@ -74,3 +74,6 @@ https://play.google.com/store/apps/details?id=capital.scalable.droid
 
 - CPU Spy Reloaded
 https://play.google.com/store/apps/details?id=com.vibhinna.cpuspyfree&hl=en
+
+- Stock Ticker
+https://play.google.com/store/apps/details?id=com.github.premnirmal.tickerwidget
