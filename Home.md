@@ -4,7 +4,7 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 If you want to contribute to this project, please review the [guidelines of contribution](https://github.com/PhilJay/MPAndroidChart/blob/master/CONTRIBUTING.md) before doing so. Thank you.
 
 ### JavaDoc
-- Have a look at it [**here**](https://jitpack.io/com/github/PhilJay/MPAndroidChart/v2.2.3/javadoc/)
+It exists! You can have a look at it [**here**](https://jitpack.io/com/github/PhilJay/MPAndroidChart/v2.2.3/javadoc/).
 
 ### Documentation Chapters
 
