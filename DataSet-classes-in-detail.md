@@ -12,7 +12,7 @@ All other subclasses of `DataSet` not mentioned here do not provide any specific
  - <code>setFillColor(int color)</code>: Sets the color that is used for filling the line surface.
  - <code>setFillAlpha(int alpha)</code>: Sets the alpha value (transparency) that is used for filling the line surface (0-255), default: 85, 255 = fully opaque, 0 = fully transparent
  - <code>setFillDrawable(Drawable d)</code>: Sets a `Drawable` that should cover the fill-area. This also allows to use gradients.
- - <code>setDrawFilled(boolean filled)</code>: Set to true if the DataSet should be drawn filled (surface, area), and not just as a line, disabling this will give great performance boost! default: false
+ - <code>setDrawFilled(boolean filled)</code>: Set to true if the DataSet should be drawn filled (surface, area), and not just as a line, disabling this will give a performance boost. Please note that this method uses the `canvas.clipPath(...)` method for drawing the filled area. For devices with API level < 18, hardware acceleration of the chart should be turned off - see [here](http://stackoverflow.com/a/30354461/1590502). Default: false
  - <code>setLineWidth(float width)</code>: Set the line width for this DataSet (min = 0.2f, max = 10f); default 1f NOTE: thinner line == better performance, thicker line == worse performance
 
 Below mentioned methods are only applicable for the specifically mentioned `DataSet` subclass.
