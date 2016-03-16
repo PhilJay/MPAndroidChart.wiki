@@ -64,3 +64,4 @@ It exists! You can have a look at it [**here**](https://jitpack.io/com/github/Ph
  - [Projects using this library (references)](https://github.com/PhilJay/MPAndroidChart/wiki/References)
 
  - [Performance](https://github.com/PhilJay/MPAndroidChart/wiki/Performance)
+
