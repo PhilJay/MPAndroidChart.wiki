@@ -18,4 +18,5 @@ ViewPortHandler handler = chart.getViewPortHandler();
 **Chart dimensions**
 
  - `getContentRect()`: Returns the current content area as a `RectF` object.
- `// and many more ...`
+
+More methods can be found in the [JavaDocs](https://github.com/PhilJay/MPAndroidChart/wiki#javadoc) or via studying the API.
