@@ -4,7 +4,7 @@ Unlike modifying the view-port via the `Chart` class, as described [here](https:
 
 **Getting an instance**
 
-An instance of the `ViewPortHandler` can be acquired the following way:
+An instance of the `ViewPortHandler` can be acquired the following way only:
 
 ```java
 ViewPortHandler handler = chart.getViewPortHandler();
