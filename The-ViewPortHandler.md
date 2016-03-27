@@ -7,3 +7,5 @@ An instance of the `ViewPortHandler` can be acquired the following way:
 ```java
 ViewPortHandler handler = chart.getViewPortHandler();
 ```
+
+**Properties**
