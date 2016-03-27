@@ -43,9 +43,9 @@ Besides the grid-lines, that originate horizontally alongside each value on the 
 
 Zero-line example code:
 ````java
+// data has AxisDependency.LEFT
 YAxis left = mChart.getAxisLeft();
 left.setDrawLabels(false); // no axis labels
-left.setStartAtZero(false);
 left.setDrawAxisLine(false); // no axis line
 left.setDrawGridLines(false); // no grid lines
 left.setDrawZeroLine(true); // draw a zero line
@@ -64,7 +64,7 @@ yAxis.setTextSize(12f); // set the textsize
 yAxis.setAxisMaxValue(100f); // the axis maximum is 100
 yAxis.setTextColor(Color.BLACK);
 yAxis.setValueFormatter(new MyValueFormatter());
-yAxis.setLabelCount(6, false);
+yAxis.setLabelCount(6, true); // force 6 labels
 //... and more
 
 ```
