@@ -1,5 +1,7 @@
 The `ViewPortHandler` class is responsible for handling the view-port of the chart. This means it's responsible for what is visible in the chart-view, it's current state in terms of translation and zoom / scale level, the size of the chart and it's drawing area and current offsets. The `ViewPortHandler` allows to directly access all the above mentioned properties and modify them.
 
+Unlike modifying the view-port via the `Chart` class, as described [here](https://github.com/PhilJay/MPAndroidChart/wiki/Modifying-the-Viewport), modifying the `ViewPortHandler` directly is not a completely safe way of changing what is visible.
+
 **Getting an instance**
 
 An instance of the `ViewPortHandler` can be acquired the following way:
