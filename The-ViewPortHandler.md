@@ -9,3 +9,8 @@ ViewPortHandler handler = chart.getViewPortHandler();
 ```
 
 **Properties**
+
+ - `getScaleX()`: Returns the current scale / zoom level on the x-axis.
+ - `getScaleY()`: Returns the current scale / zoom level on the y-axis.
+ - `getTranslationX()`: Returns the current translation (movement) on the x-axis.
+ - `getTranslationY()`: Returns the current translation (movement) on the y-axis.
