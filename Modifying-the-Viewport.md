@@ -1,5 +1,7 @@
 This library has various methods for modifying the viewport (what is visible on the chart, aim of the view). Please note that these methods are **only available** for the `LineChart`, `BarChart`, `ScatterChart` and `CandleStickChart`.
 
+The methods mentioned below are provided by the `Chart` class. Another way to modify the viewport is to directly access it (without the in-between safety provided by the chart) via the [ViewPortHandler](https://github.com/PhilJay/MPAndroidChart/wiki/The-ViewPortHandler). This is only recommended for advanced users who are familiar with the API.
+
 > Please note that **all methods modifying the viewport** need to be called on the `Chart` **after setting data**.
 
 **Restraining what's visible**
