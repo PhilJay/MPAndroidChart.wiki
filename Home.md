@@ -48,15 +48,17 @@ It exists! You can have a look at it [**here**](https://jitpack.io/com/github/Ph
 
 - [20. DataSet subclasses (specific DataSet styling)](https://github.com/PhilJay/MPAndroidChart/wiki/DataSet-classes-in-detail)
 
-- [21. Customizing the Fill-Line-Position (FillFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/FillFormatter)
+- [21. The ViewPortHandler](https://github.com/PhilJay/MPAndroidChart/wiki/The-ViewPortHandler)
 
-- [22. Proguard](https://github.com/PhilJay/MPAndroidChart/wiki/Proguard)
+- [22. Customizing the Fill-Line-Position (FillFormatter)](https://github.com/PhilJay/MPAndroidChart/wiki/FillFormatter)
 
-- [23. Realm.io mobile database](https://github.com/PhilJay/MPAndroidChart/wiki/Realm.io-database-integration)
+- [23. Proguard](https://github.com/PhilJay/MPAndroidChart/wiki/Proguard)
 
-- [24. Creating your own (custom) DataSets](https://github.com/PhilJay/MPAndroidChart/wiki/Custom-DataSets)
+- [24. Realm.io mobile database](https://github.com/PhilJay/MPAndroidChart/wiki/Realm.io-database-integration)
 
-- [25. Miscellaneous (more useful stuff)](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
+- [25. Creating your own (custom) DataSets](https://github.com/PhilJay/MPAndroidChart/wiki/Custom-DataSets)
+
+- [26. Miscellaneous (more useful stuff)](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
 
 
 ### Other Information
