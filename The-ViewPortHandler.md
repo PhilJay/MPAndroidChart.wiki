@@ -15,8 +15,10 @@ ViewPortHandler handler = chart.getViewPortHandler();
  - `getTransX()`: Returns the current translation (movement) on the x-axis.
  - `getTransY()`: Returns the current translation (movement) on the y-axis.
 
-**Chart dimensions**
+**Chart dimensions & content**
 
+ - `getChartWidth()`: Returns the width of the chart.
+ - `getChartHeight()`: Returns the height of the chart.
  - `getContentRect()`: Returns the current content area as a `RectF` object.
 
 More methods can be found in the [JavaDocs](https://github.com/PhilJay/MPAndroidChart/wiki#javadoc) or via studying the API.
