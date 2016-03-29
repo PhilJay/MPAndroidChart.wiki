@@ -77,3 +77,6 @@ https://play.google.com/store/apps/details?id=com.vibhinna.cpuspyfree&hl=en
 
 - Stock Ticker
 https://play.google.com/store/apps/details?id=com.github.premnirmal.tickerwidget
+
+- Loan Calculator
+https://play.google.com/store/apps/details?id=de.salihoglu.fatih.myapplication
