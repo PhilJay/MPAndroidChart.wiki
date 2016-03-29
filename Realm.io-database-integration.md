@@ -10,6 +10,8 @@ In order to plot data with Realm, you need to **add the following dependencies**
  - [MPAndroidChart gradle dependency](https://github.com/PhilJay/MPAndroidChart#usage)
  - [Realm.io gradle dependency](https://realm.io/docs/java/latest/#getting-started)
 
+The gradle dependency to `Realm.io` is only required if you want to use the realm specific features of this library. If only basic chart features are used that do not require interaction with realm database, the dependency is not needed.
+
 The actual tutorial scenario looks as follows:
 
 ### Data Class
