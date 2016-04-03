@@ -14,9 +14,9 @@ It exists! You can have a look at it [**here**](https://jitpack.io/com/github/Ph
 
 - [3. The Axis (AxisBase)](https://github.com/PhilJay/MPAndroidChart/wiki/The-Axis)
 
-- [4. XAxis (XLabels)](https://github.com/PhilJay/MPAndroidChart/wiki/XAxis-(XLabels))
+- [4. XAxis](https://github.com/PhilJay/MPAndroidChart/wiki/XAxis)
 
-- [5. YAxis (YLabels)](https://github.com/PhilJay/MPAndroidChart/wiki/YAxis-(YLabels))
+- [5. YAxis](https://github.com/PhilJay/MPAndroidChart/wiki/YAxis)
 
 - [6. Setting Data](https://github.com/PhilJay/MPAndroidChart/wiki/Setting-Data)
 
