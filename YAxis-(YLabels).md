@@ -26,7 +26,8 @@ At runtime, use ```public AxisDependency getAxisDependency()``` to determine the
  - <code>setShowOnlyMinMax(boolean enabled)</code>: If enabled, this axis will only show it's minimum and maximum value. This will ignore/override the defined label-count (if not forced).
  - <code>setLabelCount(int count, boolean force)</code>: Sets the number of labels for the y-axis. Be aware that this number is not fixed (if force == false) and can only be approximated. If force is enabled (true), then the exact specified label-count is drawn - this can lead to uneven numbers on the axis.
  - <code>setPosition(YAxisLabelPosition pos)</code>: Sets the position where the axis-labels should be drawn. Either INSIDE_CHART or OUTSIDE_CHART.
- - <code>setGranularity(float gran)</code>: Sets the minimum interval between the y-axis values. This can be used to avoid value duplicating when zooming in to a point where the number of decimals set for the axis no longer allow to distinguish between two axis values.
+ - <code>setGranularity(float gran)</code>: Sets the minimum interval between the y-axis values. This can be used to avoid value duplicating when zooming in to a point where the number of decimals set for the axis no longer allow to distinguish between two axis values. 
+ - <code>setGranularityEnabled(boolean enabled)</code>: Enables the granularity feature that limits the interval of the y-axis when zooming in. Default: false
 
 Customizations that affect the value range of the axis **need to be applied before setting data** for the chart.
 
