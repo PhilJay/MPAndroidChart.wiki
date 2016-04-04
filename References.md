@@ -80,3 +80,6 @@ https://play.google.com/store/apps/details?id=com.github.premnirmal.tickerwidget
 
 - Loan Calculator
 https://play.google.com/store/apps/details?id=de.salihoglu.fatih.myapplication
+
+- Nutritional Values
+https://play.google.com/store/apps/details?id=virtual37.balanceddiet
