@@ -2,7 +2,7 @@ Available since [v1.6.3](https://github.com/PhilJay/MPAndroidChart/releases) - c
 
 For **adding new data** to the chart or **removing data** dynamically, there are various methods that allow to either add or remove `Entry` objects to an existing `DataSet` or `DataSet` objects to/from an existing `ChartData` object. 
 
-**Possibilities of adding / removing data dynamically**
+**Possibilities of adding / removing data dynamically**:
 
 Class `DataSet` (and all subclasses):
  - `addEntry(Entry e)`: Adds the given `Entry` object to the `DataSet`.
@@ -11,7 +11,7 @@ Class `ChartData` (and all subclasses):
  - `addEntry(Entry e, int dataSetIndex)`: Adds the given `Entry` to the `DataSet` at the specified dataset index.
  - `addDataSet(DataSet d)`: Adds the given `DataSet` object to the `ChartData` object.
 
-In addition to that, there are also methods for **removing data dynamically**.
+In addition to that, there are also methods for **removing data dynamically**:
 
 Class `DataSet` (and all subclasses):
  - `public boolean removeFirst()`: Removes the first Entry (at index 0) of this DataSet from the entries array. Returns true if successful, false if not.
