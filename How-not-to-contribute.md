@@ -12,6 +12,9 @@ A collection of **negative examples** regarding contribution & issues. If your c
  - [#1309](https://github.com/PhilJay/MPAndroidChart/issues/1309)
  - [#1264](https://github.com/PhilJay/MPAndroidChart/issues/1264)
  - [#1124](https://github.com/PhilJay/MPAndroidChart/issues/1124)
+ - [#874](https://github.com/PhilJay/MPAndroidChart/issues/874)
+ - [#670](https://github.com/PhilJay/MPAndroidChart/issues/670)
+ - [#667](https://github.com/PhilJay/MPAndroidChart/issues/667)
+ - [#649](https://github.com/PhilJay/MPAndroidChart/issues/649)
 
  
-
