@@ -1,4 +1,6 @@
-Since [v2.2.0](https://github.com/PhilJay/MPAndroidChart/releases) MPAndroidChart supports plotting data coming directly from the [Realm.io mobile database](https://realm.io/).
+Since [v2.2.0](https://github.com/PhilJay/MPAndroidChart/releases) MPAndroidChart supports plotting data coming directly from the [Realm.io mobile database](https://realm.io/). 
+
+Since [v3.0.0](), the [Realm.io](http://realm.io) related code has been moved to a separate repository [MPAndroidChart-Realm](https://github.com/PhilJay/MPAndroidChart-Realm).
 
 ## Tutorial
 
