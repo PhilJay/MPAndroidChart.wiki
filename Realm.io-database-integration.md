@@ -1,6 +1,6 @@
 Since [v2.2.0](https://github.com/PhilJay/MPAndroidChart/releases) MPAndroidChart supports plotting data coming directly from the [Realm.io mobile database](https://realm.io/). 
 
-Since [v3.0.0](), the [Realm.io](http://realm.io) related code has been moved to a separate repository [MPAndroidChart-Realm](https://github.com/PhilJay/MPAndroidChart-Realm).
+Since [v3.0.0](https://github.com/PhilJay/MPAndroidChart/releases), the [Realm.io](http://realm.io) related code has been moved to a separate repository [MPAndroidChart-Realm](https://github.com/PhilJay/MPAndroidChart-Realm).
 
 ## Tutorial
 
@@ -9,7 +9,7 @@ For general documentation regarding realm.io, how to use the database, how to re
 
 In order to plot data with Realm, you need to **add the following dependencies** to your project:
 
- - [MPAndroidChart gradle dependency](https://github.com/PhilJay/MPAndroidChart#usage)
+ - [MPAndroidChart-Realm gradle dependency](https://github.com/PhilJay/MPAndroidChart-Realm)
  - [Realm.io gradle dependency](https://realm.io/docs/java/latest/#getting-started)
 
 The gradle dependency to `Realm.io` is only required if you want to use the realm specific features of this library. If only basic chart features are used that do not require interaction with realm database, the dependency is not needed.
