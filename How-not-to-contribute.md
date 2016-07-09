@@ -22,5 +22,5 @@ Summed up, the following reasons will cause your issue to be closed:
  - Not providing information about the library version, android version and device used
  - Not providing sufficient information allowing to solve the problem -> "it doesn't work" is not sufficient
  - Questions that can be solved using the example project or the documentation
- - Not providing code examples or some other form of problem description (screenshot, video, ...)
+ - Not providing code examples or some other form of problem description (screenshot, video)
  - Using a language other than English (preferred) or German
