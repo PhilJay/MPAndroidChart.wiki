@@ -1,4 +1,14 @@
-A collection of **negative examples** regarding contribution & issues. If your created issue is similar in terms of content to one of the issues listed below, do not expect an answer.
+This page focuses on negative examples related to contribution.The following reasons may cause your issue to be closed without answer:
+
+ - Not providing information about the library version, android version and device used
+ - Not providing sufficient information allowing to solve the problem -> "it doesn't work" is not sufficient, "I'm not able to" is also not sufficient
+ - Questions that can be solved using the example project or the [documentation](https://github.com/PhilJay/MPAndroidChart/wiki)
+ - Not providing code examples or some other form of problem description (screenshot, video)
+ - Using a language other than English (preferred) or German
+
+Please understand that maintaining a large repository like this requires a lot of time, and **issues not properly worded cannot be addressed** for that reason. 
+
+Below you can find a collection of **negative examples** regarding contribution & issues. If your created issue is similar in terms of content to one of the issues listed below, do not expect an answer.
 
  - [#1918](https://github.com/PhilJay/MPAndroidChart/issues/1918)
  - [#1913](https://github.com/PhilJay/MPAndroidChart/issues/1913)
@@ -16,11 +26,3 @@ A collection of **negative examples** regarding contribution & issues. If your c
  - [#670](https://github.com/PhilJay/MPAndroidChart/issues/670)
  - [#667](https://github.com/PhilJay/MPAndroidChart/issues/667)
  - [#649](https://github.com/PhilJay/MPAndroidChart/issues/649)
-
-Summed up, the following reasons will cause your issue to be closed:
-
- - Not providing information about the library version, android version and device used
- - Not providing sufficient information allowing to solve the problem -> "it doesn't work" is not sufficient
- - Questions that can be solved using the example project or the [documentation](https://github.com/PhilJay/MPAndroidChart/wiki)
- - Not providing code examples or some other form of problem description (screenshot, video)
- - Using a language other than English (preferred) or German
