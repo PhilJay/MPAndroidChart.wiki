@@ -1,4 +1,4 @@
-This page focuses on negative examples related to contribution.The following reasons may cause your issue to be closed without answer:
+This page focuses on negative examples related to contribution. The following reasons may cause your issue to be closed without answer:
 
  - Not providing information about the library version, android version and device used
  - Not providing sufficient information allowing to solve the problem -> "it doesn't work" is not sufficient, "I'm not able to" is also not sufficient
