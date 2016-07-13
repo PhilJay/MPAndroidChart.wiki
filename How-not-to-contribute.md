@@ -2,7 +2,7 @@ This page focuses on negative examples related to contribution. The following re
 
  - Not providing information about the library version, Android version and device used
  - Not providing sufficient information allowing to solve the problem -> "it doesn't work" is not sufficient, "I'm not able to" is also not sufficient
- - Questions & issues that can be solved using the example project or the [documentation](https://github.com/PhilJay/MPAndroidChart/wiki)
+ - Questions & issues that can be solved using the [example project](https://github.com/PhilJay/MPAndroidChart/tree/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample) or the [documentation](https://github.com/PhilJay/MPAndroidChart/wiki)
  - Not providing code examples or some other form of problem description (screenshot, video)
  - Using a language other than English (preferred) or German (if necessary)
  - Excessive creation (spam) of new issues & creation of duplicate issues
