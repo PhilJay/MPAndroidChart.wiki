@@ -3,7 +3,7 @@ Welcome to the Documentation of the **MPAndroidChart** library.
 ### Contributing & Issues
 If you want to contribute to this project, please review the [guidelines of contribution](https://github.com/PhilJay/MPAndroidChart/blob/master/CONTRIBUTING.md) before doing so. Before creating new issues, please study the [questions & issues](https://github.com/PhilJay/MPAndroidChart#questions--issues) section, thank you. Your contribution is very much appreciated.
 
-You can also check the ["how not to contribute"](https://github.com/PhilJay/MPAndroidChart/wiki/How-not-to-contribute) section containing some negative examples.
+You can also have a look at the ["how not to contribute"](https://github.com/PhilJay/MPAndroidChart/wiki/How-not-to-contribute) section containing some negative examples regarding contribution that should be avoided.
 
 ### JavaDoc
 It exists! You can have a look at it [here](https://jitpack.io/com/github/PhilJay/MPAndroidChart/v2.2.5/javadoc/).
