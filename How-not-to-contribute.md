@@ -7,6 +7,7 @@ This page focuses on negative examples related to contribution. The following re
  - Not providing code examples where the issue occurs or some other form of problem description (screenshot, video)
  - Using a language other than English (preferred) or German (if necessary)
  - Excessive creation (spam) of new issues & creation of duplicate issues
+ - Improper formatting of issues (no / poor code formatting, no line breaks, ...)
  - Opening issues not directly related to this repository / library
 
 Please understand that maintaining a large repository like this requires a lot of time, and **issues not properly worded cannot be addressed** for that reason. 
