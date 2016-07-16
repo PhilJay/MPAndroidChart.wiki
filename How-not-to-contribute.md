@@ -14,6 +14,7 @@ Please understand that maintaining a large repository like this requires a lot o
 
 Below you can find a collection of **negative examples** regarding contribution & issues. If your created issue is similar in terms of content to one of the issues listed below, do not expect an answer.
 
+ - [#2024](https://github.com/PhilJay/MPAndroidChart/issues/2024)
  - [#1997](https://github.com/PhilJay/MPAndroidChart/issues/1997)
  - [#1918](https://github.com/PhilJay/MPAndroidChart/issues/1918)
  - [#1913](https://github.com/PhilJay/MPAndroidChart/issues/1913)
