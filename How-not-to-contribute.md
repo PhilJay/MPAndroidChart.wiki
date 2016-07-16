@@ -10,7 +10,7 @@ This page focuses on negative examples related to contribution. The following re
  - Improper formatting of issues (no / poor code formatting, no line breaks, ...)
  - Opening issues not directly related to this repository / library
 
-Please understand that maintaining a large repository like this requires a lot of time, and **issues not properly worded cannot be addressed** for that reason. 
+Please understand that maintaining a large repository like this requires a lot of time, and **issues not properly worded cannot be addressed** for that reason. Make sure the issue you are opening does not conform to any of the above mentioned points. Thank you.
 
 Below you can find a collection of **negative examples** regarding contribution & issues. If your created issue is similar in terms of content to one of the issues listed below, do not expect an answer.
 
