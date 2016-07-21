@@ -86,3 +86,6 @@ https://play.google.com/store/apps/details?id=virtual37.balanceddiet
 
 - Easy Hours Timesheet Timecard
 https://play.google.com/store/apps/details?id=com.thirtyxi.handsfreetime
+
+- Nutrio
+https://play.google.com/store/apps/details?id=com.neologiclabs.android.nutritionreference.billable
