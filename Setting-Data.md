@@ -90,6 +90,7 @@ If we want to add more descriptive values to the x-axis (instead of numbers rang
 final String[] quarters = new String[] { "Q1", "Q2", "Q3", "Q4" };
 
 AxisValueFormatter formatter = new AxisValueFormatter() {
+
     @Override
     public String getFormattedValue(float value, AxisBase axis) {
         return quarters[(int) value];
