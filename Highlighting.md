@@ -52,3 +52,8 @@ Simply let your class that should receive the callbacks implement this interface
 ```java
 chart.setOnChartValueSelectedListener(this);
 ```
+
+###The Highlight class
+
+The `Highlight` class represents all data associated with a highlighted `Entry`, such as the highlighted `Entry` object itself, it's position on the drawing surface, ...
+
