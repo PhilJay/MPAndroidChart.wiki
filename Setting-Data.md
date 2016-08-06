@@ -81,3 +81,26 @@ Last but not least, we create a list of <code>IDataSets</code> and build our <co
 ```
 
 After calling `invalidate()` the chart is **refreshed** and the provided data is drawn.
+
+If we want to add more descriptive values to the x-axis (instead of numbers ranging from 0 to 3 for the different quarters), we can do so by using the `AxisValueFormatter` interface. This interface allows custom styling of values drawn on the `XAxis`. In this example, the formatter could look like this:
+
+```java
+
+// the labels that should be drawn on the XAxis
+final String[] quarters = new String[] { "Q1", "Q2", "Q3", "Q4" };
+
+AxisValueFormatter formatter = new AxisValueFormatter() {
+    @Override
+    public String getFormattedValue(float value, AxisBase axis) {
+        return quarters[(int) value];
+    }
+
+    // we don't draw numbers, so no decimal digits needed
+    @Override
+    public int getDecimalDigits() {  return 0; }
+};
+
+XAxis xAxis = mLineChart.getXAxis();
+xAxis.setValueFormatter(formatter);
+```
+
