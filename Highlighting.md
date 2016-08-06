@@ -65,7 +65,8 @@ These constructors can be used to create a `Highlight` object which allows to pe
 
 ```java
 
-Highlight highlight = new Highlight(50f, 0); // highlight the entry and x-position 50 in the first (0) DataSet
+// highlight the entry and x-position 50 in the first (0) DataSet
+Highlight highlight = new Highlight(50f, 0); 
 
 chart.highlightValue(highlight, false); // highlight this value, don't call listener
 ```
