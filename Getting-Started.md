@@ -31,6 +31,40 @@ or create it in code (and then **add it to a layout**):
     rl.add(chart); // add the programmatically created chart
 ```   
 
+**Adding data**
+
+After you have an instance of your chart, you can create data and add it to the chart. This example uses the `LineChart`, for which the `Entry` class represents a single entry in the chart with x- and y-coordinate.
+
+To add data to your chart, wrap each data object you have into an `Entry` object, like below:
+
+```java
+
+YourData[] dataObjects = ...;
+
+List<Entry> entries = new ArrayList<Entry>();
+
+for (YourData data : dataObjects) {
+    entries.add(new Entry(data.getX(), data.getY()); // turn your data into Entry objects
+}
+```
+
+As a next step, you need to add the `List<Entry>` you created to a `LineDataSet` object. `DataSet` objects hold data which belongs together, and allow individual styling of that data:
+
+```java
+
+LineDataSet dataSet = new LineDataSet(entries, "Label"); // add entries to dataset
+dataSet.setValueTextColor(...); // styling, ...
+```
+
+As a last step, you need to add the `LineDataSet` object (or objects) you created to a `LineData` object. This object holds all data that is represented by a `Chart` instance and allows further styling. After creating the data object, you can set it to the chart and refresh it:
+
+```java
+
+LineData lineData = new LineData(dataSet);
+chart.setData(lineData);
+chart.invalidate(); // refresh
+```
+
 **Refreshing**
 - <code>invalidate()</code>: Calling this method on the chart will **refresh** (redraw) it. This is needed in order to make changes performed on the chart take effect.
 - <code>notifyDataSetChanged()</code>: Lets the chart know it's underlying data has changed and performs all necessary recalculations (offsets, legend, maxima, minima, ...). This is needed especially when [adding data dynamically](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamic-&-Realtime-Data).
@@ -56,4 +90,6 @@ Here are some general styling methods you can directly use on the chart:
  - <code>setBorderWidth(float width)</code>: Sets the width of the chart border lines in dp.
  - <code>setMaxVisibleValueCount(int count)</code>: Sets the number of maximum visible drawn value-labels on the chart. This only takes affect when `setDrawValues()` is enabled.
 
-For more **specific styling & settings** for individual chart types, please have a look at the [specific chart settings](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings) wiki page.
+**Styling**
+
+For information about settings & styling of the chart surface and data, visit the [general styling]() section. For more specific styling & settings for individual chart types, please have a look at the [specific chart settings](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings) wiki page.
