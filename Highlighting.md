@@ -17,7 +17,7 @@ In addition to that, highlighting can be configured for individual `DataSet` obj
 ###Highlighting programmatically
 
  - <code>highlightValue(float x, int dataSetIndex, boolean callListener)</code>: Highlights the value at the given x-position in the given DataSet. Provide -1 as the dataSetIndex to undo all highlighting. The boolean flag determines wether the selection listener should be called or not.
- - <code>highlightValue(highlightValue(Highlight high, boolean callListener))</code>: Highlights the value represented by the provided `Highlight` object. Provide null to undo all highlighting. The boolean flag determines wether the selection listener should be called or not.
+ - <code>highlightValue(Highlight high, boolean callListener)</code>: Highlights the value represented by the provided `Highlight` object. Provide null to undo all highlighting. The boolean flag determines wether the selection listener should be called or not.
  - <code>highlightValues(Highlight[] highs)</code>: Highlights the values represented by the given `Highlight[]` array. Provide null or an empty array to undo all highlighting.
  - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
 
@@ -56,4 +56,23 @@ chart.setOnChartValueSelectedListener(this);
 
 ###The Highlight class
 
-The `Highlight` class represents all data associated with a highlighted `Entry`, such as the highlighted `Entry` object itself, the `DataSet` it belongs to, it's position on the drawing surface, ...
+The `Highlight` class represents all data associated with a highlighted `Entry`, such as the highlighted `Entry` object itself, the `DataSet` it belongs to, it's position on the drawing surface and more. It can be used to get information about an already highlighted `Entry`, or used to provide information to the `Chart` for an `Entry` to be highlighted. Regarding that purpose, the `Highlight` class provides two constructors:
+
+```java 
+
+ /** constructor for standard highlight */
+ public Highlight(float x, int dataSetIndex) { ... }
+
+ /** constructor for stacked BarEntry highlight */
+ public Highlight(float x, int dataSetIndex, int stackIndex) { ... }
+
+```
+
+These constructors can be used to create a `Highlight` object which allows to perform highlighting programmatically:
+
+```java
+
+Highlight highlight = new Highlight(50f, 0); // highlight the entry and x-position 50 in the first (0) DataSet
+
+chart.highlightValue(highlight, false); // highlight this value, don't call listener
+```
