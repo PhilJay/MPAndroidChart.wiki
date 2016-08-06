@@ -30,7 +30,7 @@ public class MyYAxisValueFormatter implements AxisValueFormatter {
 The example below shows how to plot values from a `String[]` array to the axis:
 
 ```java
-public class MyYAxisValueFormatter implements AxisValueFormatter {
+public class MyXAxisValueFormatter implements AxisValueFormatter {
 
     private String[] mValues;
 
