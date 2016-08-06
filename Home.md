@@ -32,7 +32,7 @@ It exists! You can have a look at it [here](https://jitpack.io/com/github/PhilJa
 
 - [11. General Settings & Styling](https://github.com/PhilJay/MPAndroidChart/wiki/General-Chart-Settings-&-Styling)
 
-- [12. Specific Settings & Styling](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings)
+- [12. Specific Settings & Styling](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-Chart-Settings-&-Styling)
 
 - [13. Legend](https://github.com/PhilJay/MPAndroidChart/wiki/Legend)
 
