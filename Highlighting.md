@@ -17,7 +17,7 @@ In addition to that, highlighting can be configured for individual `DataSet` obj
 ###Highlighting programmatically
 
  - <code>highlightValue(float x, int dataSetIndex, boolean callListener)</code>: Highlights the value at the given x-position in the given DataSet. Provide -1 as the dataSetIndex to undo all highlighting. The boolean flag determines wether the selection listener should be called or not.
-- <code>highlightValue(highlightValue(Highlight high, boolean callListener))</code>: Highlights the value represented by the provided `Highlight` object. Provide null to undo all highlighting. The boolean flag determines wether the selection listener should be called or not.
+ - <code>highlightValue(highlightValue(Highlight high, boolean callListener))</code>: Highlights the value represented by the provided `Highlight` object. Provide null to undo all highlighting. The boolean flag determines wether the selection listener should be called or not.
  - <code>highlightValues(Highlight[] highs)</code>: Highlights the values represented by the given `Highlight[]` array. Provide null or an empty array to undo all highlighting.
  - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
 
