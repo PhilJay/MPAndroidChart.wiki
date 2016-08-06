@@ -1,5 +1,7 @@
 Introduced in release [v3.0.0](https://github.com/PhilJay/MPAndroidChart/releases), this interface allows the custom styling of both `XAxis` and `YAxis` values before drawing.
 
+###Creating a Formatter
+
 All that needs to be done to custom-format values on the axis is to create a class that implements the `AxisValueFormatter` interface, as shown below. This formatter is used to format the values of an axis to 1 decimal digit always.
 
 ```java
@@ -47,6 +49,8 @@ public class MyYAxisValueFormatter implements AxisValueFormatter {
     public int getDecimalDigits() { return 0; }
 }
 ```
+
+###Setting the Formatter
 
 After the creation of the formatter, simply set it to your axis of choice:
 
