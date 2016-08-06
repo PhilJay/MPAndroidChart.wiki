@@ -33,7 +33,7 @@ or create it in code (and then **add it to a layout**):
 
 **Adding data**
 
-After you have an instance of your chart, you can create data and add it to the chart. This example uses the `LineChart`, for which the `Entry` class represents a single entry in the chart with x- and y-coordinate.
+After you have an instance of your chart, you can create data and add it to the chart. This example uses the `LineChart`, for which the `Entry` class represents a single entry in the chart with x- and y-coordinate. Other chart types, such as `BarChart` use other classes (e.g. `BarEntry`) for that purpose.
 
 To add data to your chart, wrap each data object you have into an `Entry` object, like below:
 
