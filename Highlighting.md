@@ -4,6 +4,7 @@ This section focuses on the topic of highlighting entries in the chart, both via
 
  - <code>setHighlightPerDragEnabled(boolean enabled)</code>: Set this to true on your `Chart` to allow highlighting per dragging over the chart surface when it is fully zoomed out. Default: true
  - <code>setHighlightPerTapEnabled(boolean enabled)</code>: Set this to false on your `Chart` to prevent values from being highlighted by tap gesture. Values can still be highlighted via drag or programmatically. Default: true
+ - <code>setMaxHighlightDistance(float distanceDp)</code>: Sets the maximum highlight distance in dp. Taps on the chart further away from an entry than that distance will not trigger a highlight. Default: 500dp
 
 In addition to that, highlighting can be configured for individual `DataSet` objects:
 
