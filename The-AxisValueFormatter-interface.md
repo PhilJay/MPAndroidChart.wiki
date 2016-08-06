@@ -59,8 +59,10 @@ After the creation of the formatter, simply set it to your axis of choice:
 YAxis left = chart.getAxisLeft();
 left.setValueFormatter(new MyYAxisValueFormatter());
 
+String[] values = new String[] { ... };
+
 XAxis xAxis = chart.getXAxis();
-xAxis.setValueFormatter(new MyXAxisValueFormatter());
+xAxis.setValueFormatter(new MyXAxisValueFormatter(values));
 ```
 
 Instead of the default values ranging from axis minimum value to axis maximum value, the axis will now plot the data specified by the formatter.
