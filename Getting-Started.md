@@ -1,4 +1,10 @@
-**Setup**
+This chapter covers the basic setup for using this library.
+
+**Add dependency**
+
+As a first step, add a dependency to this library to your project. How to to that is described in the [#Usage](https://github.com/PhilJay/MPAndroidChart#usage) section of this repository.
+
+**Creating the View**
 
 For using a <code>LineChart, BarChart, ScatterChart, CandleStickChart, PieChart, BubbleChart or RadarChart </code>, define it in .xml:
 ```xml
