@@ -68,4 +68,4 @@ chart.invalidate(); // refresh
 
 ###Styling
 
-For information about settings & styling of the chart surface and data, visit the [general settings & styling](https://github.com/PhilJay/MPAndroidChart/wiki/General-Chart-Settings-&-Styling) section. For more specific styling & settings for individual chart types, please have a look at the [specific settings & styling](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings) wiki page.
+For information about settings & styling of the chart surface and data, visit the [general settings & styling](https://github.com/PhilJay/MPAndroidChart/wiki/General-Chart-Settings-&-Styling) section. Regarding more specific styling & settings for individual chart types, please have a look at the [specific settings & styling](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings) wiki page.
