@@ -48,7 +48,7 @@ for (YourData data : dataObjects) {
 }
 ```
 
-As a next step, you need to add the `List<Entry>` you created to a `LineDataSet` object. `DataSet` objects hold data which belongs together, and allow individual styling of that data:
+As a next step, you need to add the `List<Entry>` you created to a `LineDataSet` object. `DataSet` objects hold data which belongs together, and allow individual styling of that data. The below used "Label" has only a descriptive purpose and shows up in the `Legend`, if enabled.
 
 ```java
 
