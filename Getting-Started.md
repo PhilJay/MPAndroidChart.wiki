@@ -53,6 +53,7 @@ As a next step, you need to add the `List<Entry>` you created to a `LineDataSet`
 ```java
 
 LineDataSet dataSet = new LineDataSet(entries, "Label"); // add entries to dataset
+dataSet.setColor(...);
 dataSet.setValueTextColor(...); // styling, ...
 ```
 
