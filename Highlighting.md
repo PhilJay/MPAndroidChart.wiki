@@ -21,13 +21,6 @@ In addition to that, highlighting can be configured for individual `DataSet` obj
  - <code>highlightValues(Highlight[] highs)</code>: Highlights the values represented by the given `Highlight[]` array. Provide null or an empty array to undo all highlighting.
  - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
 
-Highlighting values programmatically will **not generate a callback** to the `OnChartValueSelectedListener`. **Enabling and disabling highlighting** can be done via [ChartData](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class) or [DataSet](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class) object.
-
-###Custom highlighter
-
-All user input in the form of highlight gestures is internally processed by the default `ChartHighlighter` class. It is possible to replace the default highligher with a custom implementation using the below method:
- - <code>setHighlighter(ChartHighlighter highlighter)</code>: Sets a custom highligher object for the chart that handles / processes all highlight touch events performed on the chart-view. Your custom highlighter object needs to extend the `ChartHighlighter` class.
-
 ###Selection callbacks
 
 This library provides a number of listeners for callbacks upon interaction. One of them is the `OnChartValueSelectedListener`, for callbacks when highlighting values via touch:
@@ -76,3 +69,8 @@ Highlight highlight = new Highlight(50f, 0); // highlight the entry and x-positi
 
 chart.highlightValue(highlight, false); // highlight this value, don't call listener
 ```
+
+###Custom highlighter
+
+All user input in the form of highlight gestures is internally processed by the default `ChartHighlighter` class. It is possible to replace the default highligher with a custom implementation using the below method:
+ - <code>setHighlighter(ChartHighlighter highlighter)</code>: Sets a custom highligher object for the chart that handles / processes all highlight touch events performed on the chart-view. Your custom highlighter object needs to extend the `ChartHighlighter` class.
