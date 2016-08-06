@@ -1,18 +1,26 @@
 This section focuses on the topic of highlighting entries in the chart, both via tap-gesture and programmatically.
 
-**Highlighting programmatically**
+###Enabling / Disabling highlighting
+
+ - <code>setHighlightPerDragEnabled(boolean enabled)</code>: Set this to true to allow highlighting per dragging over the chart surface when it is fully zoomed out. Default: true
+ - <code>setHighlightPerTapEnabled(boolean enabled)</code>: Set this to false to prevent values from being highlighted by tap gesture. Values can still be highlighted via drag or programmatically. Default: true
+
+In addition to that, highlighting can be enabled / disabled for individual `DataSet` objects.
+
+###Highlighting programmatically
+
  - <code>highlightValues(Highlight[] highs)</code>: Highlights the values at the given indices in the given DataSets. Provide null or an empty array to undo all highlighting.
  - <code>highlightValue(int xIndex, int dataSetIndex)</code>: Highlights the value at the given x-index in the given DataSet. Provide -1 as the x-index or dataSetIndex to undo all highlighting.
  - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
 
 Highlighting values programmatically will **not generate a callback** to the `OnChartValueSelectedListener`. **Enabling and disabling highlighting** can be done via [ChartData](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class) or [DataSet](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class) object.
 
-**Custom highlighter**
+###Custom highlighter
 
 All user input in the form of highlight gestures is internally processed by the default `ChartHighlighter` class. It is possible to replace the default highligher with a custom implementation using the below method:
  - <code>setHighlighter(ChartHighlighter highlighter)</code>: Sets a custom highligher object for the chart that handles / processes all highlight touch events performed on the chart-view. Your custom highlighter object needs to extend the `ChartHighlighter` class.
 
-**Selection callbacks**
+###Selection callbacks
 
 This library provides a number of listeners for callbacks upon interaction. One of them is the `OnChartValueSelectedListener`, for callbacks when highlighting values via touch:
 
