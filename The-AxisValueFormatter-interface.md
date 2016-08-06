@@ -63,6 +63,8 @@ XAxis xAxis = chart.getXAxis();
 xAxis.setValueFormatter(new MyXAxisValueFormatter());
 ```
 
+Instead of the default values ranging from axis minimum value to axis maximum value, the axis will now plot the data specified by the formatter.
+
 ###Legacy Formatters
 
 Prior to release v3.0.0, there were separate formatters for `XAxis` and `YAxis`. The documentation for these formatters can be found here:
