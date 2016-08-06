@@ -34,7 +34,7 @@ public class MyXAxisValueFormatter implements AxisValueFormatter {
 
     private String[] mValues;
 
-    public MyAxisValueFormatter(String[] values) {
+    public MyXAxisValueFormatter(String[] values) {
         this.mValues = values;
     }
 
