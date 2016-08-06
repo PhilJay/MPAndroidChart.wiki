@@ -5,7 +5,13 @@ This section focuses on the topic of highlighting entries in the chart, both via
  - <code>setHighlightPerDragEnabled(boolean enabled)</code>: Set this to true to allow highlighting per dragging over the chart surface when it is fully zoomed out. Default: true
  - <code>setHighlightPerTapEnabled(boolean enabled)</code>: Set this to false to prevent values from being highlighted by tap gesture. Values can still be highlighted via drag or programmatically. Default: true
 
-In addition to that, highlighting can be enabled / disabled for individual `DataSet` objects.
+In addition to that, highlighting can be configured for individual `DataSet` objects:
+
+```java
+  dataSet.setHighlightEnabled(true); // allow highlighting for DataSet
+  dataSet.setHighlightColor(Color.BLACK); // color for highlight indicator
+  // and more...
+```
 
 ###Highlighting programmatically
 
