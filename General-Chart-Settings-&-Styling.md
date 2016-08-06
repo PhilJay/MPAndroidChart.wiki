@@ -1,4 +1,11 @@
-This section focuses on styling and settings of this library applicable for all `Chart` types.
+This section focuses on settings and styling of this library applicable for all `Chart` types.
+
+**Refreshing**
+- <code>invalidate()</code>: Calling this method on the chart will **refresh** (redraw) it. This is needed in order to make changes performed on the chart take effect.
+- <code>notifyDataSetChanged()</code>: Lets the chart know it's underlying data has changed and performs all necessary recalculations (offsets, legend, maxima, minima, ...). This is needed especially when [adding data dynamically](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamic-&-Realtime-Data).
+
+**Logging**
+- <code>setLogEnabled(boolean enabled)</code>: Setting this to true will activate chart logcat output. Enabling this is bad for performance, keep disabled if not necessary.
 
 **General Chart Styling**
 
