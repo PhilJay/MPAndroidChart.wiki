@@ -15,43 +15,8 @@ This library allows you to fully customize the possible touch (and gesture) inte
  - <code>setDragDecelerationEnabled(boolean enabled)</code>: If set to true, chart continues to scroll after touch up. Default: true.
  - <code>setDragDecelerationFrictionCoef(float coef)</code>: Deceleration friction coefficient in [0 ; 1] interval, higher values indicate that speed will decrease slowly, for example if it set to 0, it will stop immediately. 1 is an invalid value, and will be converted to 0.9999 automatically.
 
-**Highlighting programmatically**
- - <code>highlightValues(Highlight[] highs)</code>: Highlights the values at the given indices in the given DataSets. Provide null or an empty array to undo all highlighting.
- - <code>highlightValue(int xIndex, int dataSetIndex)</code>: Highlights the value at the given x-index in the given DataSet. Provide -1 as the x-index or dataSetIndex to undo all highlighting.
- - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
-
-Highlighting values programmatically will **not generate a callback** to the `OnChartValueSelectedListener`. **Enabling and disabling highlighting** can be done via [ChartData](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class) or [DataSet](https://github.com/PhilJay/MPAndroidChart/wiki/The-DataSet-class) object.
-
-**Custom highlighter**
-
-All user input in the form of highlight gestures is internally processed by the default `ChartHighlighter` class. It is possible to replace the default highligher with a custom implementation using the below method:
- - <code>setHighlighter(ChartHighlighter highlighter)</code>: Sets a custom highligher object for the chart that handles / processes all highlight touch events performed on the chart-view. Your custom highlighter object needs to extend the `ChartHighlighter` class.
-
-**Selection callbacks**
-
-This library provides a number of listeners for callbacks upon interaction. One of them is the `OnChartValueSelectedListener`, for callbacks when highlighting values via touch:
-
-```java
-public interface OnChartValueSelectedListener {
-    /**
-    * Called when a value has been selected inside the chart.
-    *
-    * @param e The selected Entry.
-    * @param h The corresponding highlight object that contains information
-    * about the highlighted position
-    */
-    public void onValueSelected(Entry e, Highlight h);
-    /**
-    * Called when nothing has been selected or an "un-select" has been made.
-    */
-    public void onNothingSelected();
-}
-```
-
-Simply let your class that should receive the callbacks implement this interface and set it as a listener to the chart:
-```java
-chart.setOnChartValueSelectedListener(this);
-```
+**Highlighting Values**
+How to allow highlighting entries via tap-gesture and programmatically is described int the [highlightning section]().
 
 **Gesture callbacks**
 
