@@ -5,6 +5,8 @@ If you want to contribute to this project, please review the [guidelines of cont
 
 You can also have a look at the ["how not to contribute"](https://github.com/PhilJay/MPAndroidChart/wiki/How-not-to-contribute) section containing some negative examples regarding contribution that should be avoided.
 
+This [blog post](https://upthemes.com/blog/2014/02/writing-useful-github-issues/) on GitHub contribution may also be of help for creating issues.
+
 ### JavaDoc
 It exists! You can have a look at it [here](https://jitpack.io/com/github/PhilJay/MPAndroidChart/v2.2.5/javadoc/).
 
