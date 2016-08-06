@@ -102,6 +102,7 @@ AxisValueFormatter formatter = new AxisValueFormatter() {
 };
 
 XAxis xAxis = mLineChart.getXAxis();
+xAxis.setGranularity(1f); // minimum axis-step (interval) is 1
 xAxis.setValueFormatter(formatter);
 ```
 
