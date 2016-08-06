@@ -16,7 +16,7 @@ This library allows you to fully customize the possible touch (and gesture) inte
  - <code>setDragDecelerationFrictionCoef(float coef)</code>: Deceleration friction coefficient in [0 ; 1] interval, higher values indicate that speed will decrease slowly, for example if it set to 0, it will stop immediately. 1 is an invalid value, and will be converted to 0.9999 automatically.
 
 **Highlighting Values**
-How to allow highlighting entries via tap-gesture and programmatically is described int the [highlightning section]().
+How to allow highlighting entries via tap-gesture and programmatically is described int the [highlightning section](https://github.com/PhilJay/MPAndroidChart/wiki/Highlighting).
 
 **Gesture callbacks**
 
