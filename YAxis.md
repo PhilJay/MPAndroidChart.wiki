@@ -47,6 +47,7 @@ yAxis.setTextSize(12f); // set the textsize
 yAxis.setAxisMaxValue(100f); // the axis maximum is 100
 yAxis.setTextColor(Color.BLACK);
 yAxis.setValueFormatter(new MyValueFormatter());
+yAxis.setGranularity(1f); // interval 1
 yAxis.setLabelCount(6, true); // force 6 labels
 //... and more
 
