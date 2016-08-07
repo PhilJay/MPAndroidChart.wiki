@@ -194,13 +194,12 @@ The first parameter of the constructor is used for the actual "value" that shoul
 
 ```java
 
-YourData[] dataObjects = ...;
-
 List<PieEntry> entries = new ArrayList<>();
 
-for(YourData data : dataObjects) {
-    entries.add(new PieEntry(data.getValue(), data.getLabel()));
-}
+entries.add(new PieEntry(18.5f, "Green"));
+entries.add(new PieEntry(26.7f, "Yellow"));
+entries.add(new PieEntry(24f, "Red"));
+entries.add(new PieEntry(30.8f, "Blue"));
 
 PieDataSet set = new PieDataSet(entries, "Election Results");
 PieData data = new PieData(set);
@@ -208,6 +207,8 @@ pieChart.setData(data);
 pieChart.invalidate(); // refresh
 ```
 
+When adding some additional styling, the resulting `PieChart` with the data used above could look similar to this:
 
+<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/piechart_wiki.png" width="450">
 
 #RadarChart
