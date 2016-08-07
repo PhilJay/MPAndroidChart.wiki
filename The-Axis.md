@@ -14,7 +14,7 @@ The axis classes allow specific styling and consist (can consist) of the followi
  - <code>setDrawAxisLine(boolean enabled)</code>: Set this to true if the line alongside the axis (axis-line) should be drawn or not.
  - <code>setDrawGridLines(boolean enabled)</code>:  Set this to true to enable drawing the grid lines for the axis.
 
-###Customizing the axis values
+###Customizing the axis range (min / max)
  - <code>setAxisMaxValue(float max)</code>: Set a custom maximum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
  - <code>resetAxisMaxValue()</code>: Call this to undo a previously set maximum value. By doing this, you will again allow the axis to automatically calculate it's maximum.
  - <code>setAxisMinValue(float min)</code>: Set a custom minimum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
