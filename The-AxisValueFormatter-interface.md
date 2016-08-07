@@ -12,7 +12,7 @@ public class MyYAxisValueFormatter implements AxisValueFormatter {
     public MyAxisValueFormatter() {
 
         // format values to 1 decimal digit
-        mFormat = new DecimalFormat("###,###,###,##0.0");
+        mFormat = new DecimalFormat("###,###,##0.0");
     }
 
     @Override
