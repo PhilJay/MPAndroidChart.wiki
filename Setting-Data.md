@@ -198,7 +198,7 @@ List<PieEntry> entries = new ArrayList<>();
 
 entries.add(new PieEntry(18.5f, "Green"));
 entries.add(new PieEntry(26.7f, "Yellow"));
-entries.add(new PieEntry(24f, "Red"));
+entries.add(new PieEntry(24.0f, "Red"));
 entries.add(new PieEntry(30.8f, "Blue"));
 
 PieDataSet set = new PieDataSet(entries, "Election Results");
@@ -209,6 +209,6 @@ pieChart.invalidate(); // refresh
 
 When adding some additional styling, the resulting `PieChart` with the data used above could look similar to this:
 
-<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/piechart_wiki.png" width="380">
+<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/piechart_wiki.png" width="350">
 
 #RadarChart
