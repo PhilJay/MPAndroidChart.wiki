@@ -156,7 +156,7 @@ In the code snippet above, the `BarDataSet` objects are added to a `BarChart`. T
 public void groupBars(float fromX, float groupSpace, float barSpace) { ... }
 ```
 
-The `fromX` parameter determines where on the `XAxis` the grouped bars should start, the `groupSpace` determines the space left in between each group of bars, and the `barSpace` determines the space between individual bars of a group.
+The `fromX` parameter determines where on the `XAxis` the grouped bars should start, the `groupSpace` determines the space left in between each group of bars, and the `barSpace` determines the space between individual bars of a group. Based on these parameters, the `groupBars(...)` method alters the position of each bar on the `XAxis` towards a grouped appearance, preserving the order of the individual `BarEntry` objects.
 
 #Stacked BarChart
 
