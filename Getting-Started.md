@@ -44,7 +44,9 @@ YourData[] dataObjects = ...;
 List<Entry> entries = new ArrayList<Entry>();
 
 for (YourData data : dataObjects) {
-    entries.add(new Entry(data.getX(), data.getY()); // turn your data into Entry objects
+
+    // turn your data into Entry objects
+    entries.add(new Entry(data.getValueX(), data.getValueY())); 
 }
 ```
 
