@@ -158,6 +158,8 @@ public void groupBars(float fromX, float groupSpace, float barSpace) { ... }
 
 The `fromX` parameter determines where on the `XAxis` the grouped bars should start, the `groupSpace` determines the space left in between each group of bars, and the `barSpace` determines the space between individual bars of a group. Based on these parameters, the `groupBars(...)` method alters the position of each bar on the `XAxis` towards a grouped appearance, preserving the order of the individual `BarEntry` objects.
 
+The "interval" (occupied space) each group has on the `XAxis` is also defined by the `groupSpace` and `barSpace` parameters, and the `barWidth`.
+
 Of course a grouped `BarChart` can also be achieved without the use of the `groupBars(...)` method, by simply positioning the individual bars correctly on the `XAxis` manually.
 
 #Stacked BarChart
