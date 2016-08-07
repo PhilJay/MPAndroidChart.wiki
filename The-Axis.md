@@ -39,6 +39,9 @@ The axis classes allow specific styling and consist (can consist) of the followi
  - <code>setAxisLineWidth(float width)</code>: Sets the width of the axis-line of this axis.
  - <code>enableGridDashedLine(float lineLength, float spaceLength, float phase)</code>: Enables the grid line to be drawn in dashed mode, e.g. like this "- - - - - -". "lineLength" controls the length of the line pieces, "spaceLength" controls the space between the lines, "phase" controls the starting point.
 
+###Formatting axis values
+
+For formatting axis values, you can use the `AxisValueFormatter` interface, which is explained [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-AxisValueFormatter-interface).
 
 ###Limit Lines
 
