@@ -1,4 +1,4 @@
-This section focuses on the topic of highlighting entries in the chart, both via tap-gesture and programmatically.
+This section focuses on the topic of highlighting entries in the chart, both via tap-gesture and programmatically based on release [v3.0.0](https://github.com/PhilJay/MPAndroidChart/releases).
 
 ###Enabling / Disabling highlighting
 
