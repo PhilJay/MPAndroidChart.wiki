@@ -6,12 +6,12 @@ The `abstract` `MakerView` class can be extended by any user-created class in or
 public class YourCustomMarkerView extends MarkerView { ...
 ```
 
-**Setting / getting the marker**
+###Setting / getting the marker
  - <code>setMarkerView(MarkerView mv)</code>: Sets a `MarkerView` for the chart that will be displayed where values are selected.
  - <code>getMarkerView()</code>: Returns the `MarkerView` that has been set for the chart, or null.
 
 
-**Custom implementation**
+###Creating a MarkerView
 
 Below you can find an example of what a custom-implementation of the `MarkerView` could look like. Important is that you implement the following methods inherited from the abstract `MarkerView` class:
  - <code>refreshContent(Entry e, Highlight highlight)</code>: This method gets called everytime the `MarkerView` is redrawn, and gives you the chance to update the content it displays (e.g. set the text for a `TextView`, ...). It provides the currently highlighted `Entry` and corresponding `Highlight` object for further information.
