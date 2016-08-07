@@ -69,7 +69,12 @@ Instead of the default values ranging from axis minimum value to axis maximum va
 
 ###Predefined Formatters
 
+ - [LargeValueFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/formatter/LargeValueFormatter.java): Can be used for formatting large values > "1.000". It will turn values like "1.000" into "1k", "1.000.000" will be "1m" (million), "1.000.000.000" will be "1b" (billion) and values like one trillion will be e.g. "1t". It does not support numbers with decimal digits like "1.000,5".
+ - [PercentFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/com/github/mikephil/charting/formatter/PercentFormatter.java): Used for displaying a "%" sign after each value with 1 decimal digit. Especially useful for the `PieChart`. 50 -> 50.0 %
 
+###Example Formatters
+
+ - [DayAxisValueFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/custom/DayAxisValueFormatter.java): This formatter converts the provided value to plot into a date `String`, altering the string depending on scale.
 
 ###Legacy Formatters
 
