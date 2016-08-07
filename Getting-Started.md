@@ -66,6 +66,8 @@ chart.setData(lineData);
 chart.invalidate(); // refresh
 ```
 
+Please consider the example above a very basic setup. For a more detailed explanation please refer to the [setting data](https://github.com/PhilJay/MPAndroidChart/wiki/Setting-Data) section, which explains how to add data to a `Chart` based on an example.
+
 ###Styling
 
 For information about settings & styling of the chart surface and data, visit the [general settings & styling](https://github.com/PhilJay/MPAndroidChart/wiki/General-Chart-Settings-&-Styling) section. Regarding more specific styling & settings for individual chart types, please have a look at the [specific settings & styling](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings) wiki page.
