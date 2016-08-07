@@ -162,7 +162,7 @@ The "interval" (occupied space) each group has on the `XAxis` is also defined by
 
 The result should look somewhat like this:
 
-<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/grouped_barchart_wiki.png" width="600">
+<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/grouped_barchart_wiki.png" width="700">
 
 Of course a grouped `BarChart` can also be achieved without the use of the `groupBars(...)` method, by simply positioning the individual bars correctly on the `XAxis` manually.
 
