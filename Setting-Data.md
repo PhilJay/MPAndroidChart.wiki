@@ -209,6 +209,6 @@ pieChart.invalidate(); // refresh
 
 When adding some additional styling, the resulting `PieChart` with the data used above could look similar to this:
 
-<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/piechart_wiki.png" width="450">
+<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/piechart_wiki.png" width="380">
 
 #RadarChart
