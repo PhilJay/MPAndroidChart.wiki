@@ -184,4 +184,30 @@ This `BarEntry` has consists of a stack of three values, having a "height" of "1
 
 #PieChart
 
+Unlike other chart types, the `PieChart` takes data in form of `PieEntry` objects. The constructor for these objects looks as follows:
+
+```java
+public PieEntry(float value, String label) { ... }
+```
+
+The first parameter of the constructor is used for the actual "value" that should be drawn as a pie-slice in the `PieChart`. The second `String` parameter called "label" is used to provide additional description of the slice. Consider the following example `PieChart` setup:
+
+```java
+
+YourData[] dataObjects = ...;
+
+List<PieEntry> entries = new ArrayList<>();
+
+for(YourData data : dataObjects) {
+    entries.add(new PieEntry(data.getValue(), data.getLabel()));
+}
+
+PieDataSet set = new PieDataSet(entries, "Election Results");
+PieData data = new PieData(set);
+pieChart.setData(data);
+pieChart.invalidate(); // refresh
+```
+
+
+
 #RadarChart
