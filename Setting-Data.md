@@ -112,6 +112,8 @@ Setting data for normal `BarChart`, `ScatterChart`, `BubbleChart` and `CandleSti
 
 #Grouped BarChart
 
+Since release [v3.0.0](), MPAndroidChart supports drawing bars explicitly grouped (in this case the library will handle the x-position), or user defined, which means that the user can place the bars anywhere he wants by altering the x-position of the bar.
+
 #Stacked BarChart
 
 #PieChart
