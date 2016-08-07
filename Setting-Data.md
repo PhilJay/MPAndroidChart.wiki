@@ -164,6 +164,20 @@ Of course a grouped `BarChart` can also be achieved without the use of the `grou
 
 #Stacked BarChart
 
+The stacked `BarChart` setup is completely similar to normal `BarChart`, with the exception being the way the individual `BarEntry` objects are created. In case of stacked bars, a different constructor for the `BarEntry` needs to be used:
+
+```java
+public BarEntry(float x, float [] yValues) { ... }
+```
+
+This constructor allows to provide multiple `yValues`, which represent the values of the "stack" of each bar. Consider the following example object:
+
+```java
+BarEntry stackedEntry = new BarEntry(0f, new float[] { 10, 20, 30 });
+```
+
+This `BarEntry` has consists of a stack of three values, having a "height" of "10", "20" and "30". 
+
 #PieChart
 
 #RadarChart
