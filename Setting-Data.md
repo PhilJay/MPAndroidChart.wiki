@@ -112,7 +112,51 @@ Setting data for normal `BarChart`, `ScatterChart`, `BubbleChart` and `CandleSti
 
 #Grouped BarChart
 
-Since release [v3.0.0](), MPAndroidChart supports drawing bars explicitly grouped (in this case the library will handle the x-position), or user defined, which means that the user can place the bars anywhere he wants by altering the x-position of the bar.
+Since release [v3.0.0](https://github.com/PhilJay/MPAndroidChart/releases), MPAndroidChart supports drawing bars explicitly grouped (in this case the library will handle the x-position), or user defined, which means that the user can place the bars anywhere he wants by altering the x-position of the bar.
+
+This section will focus on explicit grouped `BarChart`, which means that the library will handle the x-positions of the bars. Consider the following example setup:
+
+```java
+
+YourData[] group1 = ...;
+YourData[] group2 = ...;
+
+List<BarEntry> entriesGroup1 = new ArrayList<>();
+List<BarEntry> entriesGroup2 = new ArrayList<>();
+
+// fill the lists
+for(int i = 0; i < group1.length; i++) {
+    entriesGroup1.add(new BarEntry(i, group1.getValue()));
+    entriesGroup2.add(new BarEntry(i, group2.getValue()));
+}
+
+BarDataSet set1 = new BarDataSet(entriesGroup1, "Group 1");
+BarDataSet set2 = new BarDataSet(entriesGroup2, "Group 2");
+```
+
+In this example case, we will have two groups of bars, each represented by an individual `BarDataSet`. In case of explicit (library handled) groups, the actual x-position of the entries does not matter. Grouping is performed based on the position of the `BarEntry` in the entries `List`.
+
+```java
+
+float groupSpace = 0.06f;
+float barSpace = 0.02f; // x2 dataset
+float barWidth = 0.45f; // x2 dataset
+// (0.02 + 0.45) * 2 + 0.06 = 1.00 -> interval per "group"
+
+BarData data = new BarData(set1, set2);
+data.setBarWidth(barWidth); // set the width of each bar
+barChart.setData(data);
+barChart.groupBars(0f, groupSpace, barSpace); // perform the "explicit" grouping
+barChart.invalidate(); // refresh
+```
+
+In the code snippet above, the `BarDataSet` objects are added to a `BarChart`. The `groupBars(...)` method performs the grouping of the two `BarDataSet` objects. The method takes the following parameters:
+
+```java
+public void groupBars(float fromX, float groupSpace, float barSpace) { ... }
+```
+
+The `fromX` parameter determines where on the `XAxis` the grouped bars should start, the `groupSpace` determines the space left in between each group of bars, and the `barSpace` determines the space between individual bars of a group.
 
 #Stacked BarChart
 
