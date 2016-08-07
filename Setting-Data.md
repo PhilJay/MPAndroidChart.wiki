@@ -160,6 +160,10 @@ The `fromX` parameter determines where on the `XAxis` the grouped bars should st
 
 The "interval" (occupied space) each group has on the `XAxis` is also defined by the `groupSpace` and `barSpace` parameters, and the `barWidth`.
 
+The result should look somewhat like this:
+
+<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/grouped_barchart_wiki.png" width="600">
+
 Of course a grouped `BarChart` can also be achieved without the use of the `groupBars(...)` method, by simply positioning the individual bars correctly on the `XAxis` manually.
 
 #Stacked BarChart
