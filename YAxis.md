@@ -14,21 +14,6 @@ YAxis yAxis = radarChart.getYAxis(); // this method radarchart only
 
 At runtime, use ```public AxisDependency getAxisDependency()``` to determine the side of the chart this axis represents.
 
-**Customizing the axis values**
- - <code>setAxisMaxValue(float max)</code>: Set a custom maximum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
- - <code>resetAxisMaxValue()</code>: Call this to undo a previously set maximum value. By doing this, you will again allow the axis to automatically calculate it's maximum.
- - <code>setAxisMinValue(float min)</code>: Set a custom minimum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
- - <code>resetAxisMinValue()</code>: Call this to undo a previously set minimum value. By doing this, you will again allow the axis to automatically calculate it's minimum.
- - <code>setStartAtZero(boolean enabled)</code>: _Deprecated_ - Use `setAxisMinValue(...)` or `setAxisMaxValue(...)` instead.
- - <code>setInverted(boolean enabled)</code>: If set to true, this axis will be inverted which means the highest value will be on the bottom, the lowest value on top.
- - <code>setSpaceTop(float percent)</code>: Sets the top spacing (in percent of the total axis-range) of the highest value in the chart in comparison to the highest value on the axis. 
- - <code>setSpaceBottom(float percent)</code>: Sets the bottom spacing (in percent of the total axis-range) of the lowest value in the chart in comparison to the lowest value on the axis. 
- - <code>setShowOnlyMinMax(boolean enabled)</code>: If enabled, this axis will only show it's minimum and maximum value. This will ignore/override the defined label-count (if not forced).
- - <code>setLabelCount(int count, boolean force)</code>: Sets the number of labels for the y-axis. Be aware that this number is not fixed (if force == false) and can only be approximated. If force is enabled (true), then the exact specified label-count is drawn - this can lead to uneven numbers on the axis.
- - <code>setPosition(YAxisLabelPosition pos)</code>: Sets the position where the axis-labels should be drawn. Either INSIDE_CHART or OUTSIDE_CHART.
- - <code>setGranularity(float gran)</code>: Sets the minimum interval between the y-axis values. This can be used to avoid value duplicating when zooming in to a point where the number of decimals set for the axis no longer allow to distinguish between two axis values. 
- - <code>setGranularityEnabled(boolean enabled)</code>: Enables the granularity feature that limits the interval of the y-axis when zooming in. Default: false
-
 Customizations that affect the value range of the axis **need to be applied before setting data** for the chart.
 
 **Custom formatting for axis labels**
