@@ -47,15 +47,15 @@ At first, create the lists of type <code>Entry</code> that will hold your values
 Then, fill the lists with <code>Entry</code> objects. Make sure the entry objects contain the correct indices to the x-axis. (of course, a loop can be used here, in that case, the counter variable of the loop could be the index on the x-axis).
 
 ```java
-    Entry c1e1 = new Entry(0f, 100.000f); // 0 == quarter 1
+    Entry c1e1 = new Entry(0f, 100000f); // 0 == quarter 1
     valsComp1.add(c1e1);
-    Entry c1e2 = new Entry(1f, 50.000f); // 1 == quarter 2 ...
+    Entry c1e2 = new Entry(1f, 140000f); // 1 == quarter 2 ...
     valsComp1.add(c1e2);
     // and so on ...
     
-    Entry c2e1 = new Entry(0f, 120.000f); // 0 == quarter 1
+    Entry c2e1 = new Entry(0f, 130000f); // 0 == quarter 1
     valsComp2.add(c2e1);
-    Entry c2e2 = new Entry(1f, 110.000f); // 1 == quarter 2 ...
+    Entry c2e2 = new Entry(1f, 105000f); // 1 == quarter 2 ...
     valsComp2.add(c2e2);
     //...
 ```
@@ -107,6 +107,10 @@ XAxis xAxis = mLineChart.getXAxis();
 xAxis.setGranularity(1f); // minimum axis-step (interval) is 1
 xAxis.setValueFormatter(formatter);
 ```
+
+If additional styling is applied, the `LineChart` resulting from this example should look similar to the one below:
+
+<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/linechart_wiki.png" width="700">
 
 Setting data for normal `BarChart`, `ScatterChart`, `BubbleChart` and `CandleStickChart` works similar to the `LineChart`. A special case is the `BarChart` with multiple (grouped) bars, which will be explained below.
 
