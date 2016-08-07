@@ -146,7 +146,7 @@ float barWidth = 0.45f; // x2 dataset
 BarData data = new BarData(set1, set2);
 data.setBarWidth(barWidth); // set the width of each bar
 barChart.setData(data);
-barChart.groupBars(0f, groupSpace, barSpace); // perform the "explicit" grouping
+barChart.groupBars(1980f, groupSpace, barSpace); // perform the "explicit" grouping
 barChart.invalidate(); // refresh
 ```
 
@@ -156,7 +156,7 @@ In the code snippet above, the `BarDataSet` objects are added to a `BarChart`. T
 public void groupBars(float fromX, float groupSpace, float barSpace) { ... }
 ```
 
-The `fromX` parameter determines where on the `XAxis` the grouped bars should start, the `groupSpace` determines the space left in between each group of bars, and the `barSpace` determines the space between individual bars of a group. Based on these parameters, the `groupBars(...)` method alters the position of each bar on the `XAxis` towards a grouped appearance, preserving the order of the individual `BarEntry` objects.
+The `fromX` parameter determines where on the `XAxis` the grouped bars should start (in this case "1980"), the `groupSpace` determines the space left in between each group of bars, and the `barSpace` determines the space between individual bars of a group. Based on these parameters, the `groupBars(...)` method alters the position of each bar on the `XAxis` towards a grouped appearance, preserving the order of the individual `BarEntry` objects.
 
 The "interval" (occupied space) each group has on the `XAxis` is also defined by the `groupSpace` and `barSpace` parameters, and the `barWidth`.
 
