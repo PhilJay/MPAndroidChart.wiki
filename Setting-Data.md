@@ -1,5 +1,7 @@
 
-This chapter covers the topic of setting data to a `LineChart`.
+This chapter covers the topic of setting data to various kinds of `Charts`.
+
+#LineChart
 
 If you want to add values (data) to the chart, it has to be done via the 
 
@@ -106,3 +108,12 @@ xAxis.setGranularity(1f); // minimum axis-step (interval) is 1
 xAxis.setValueFormatter(formatter);
 ```
 
+Setting data for normal `BarChart`, `ScatterChart`, `BubbleChart` and `CandleStickChart` works similar to the `LineChart`. A special case is the `BarChart` with multiple (grouped) bars, which will be explained below.
+
+#Grouped BarChart
+
+#Stacked BarChart
+
+#PieChart
+
+#RadarChart
