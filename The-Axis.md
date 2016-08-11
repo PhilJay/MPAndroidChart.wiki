@@ -15,10 +15,10 @@ The axis classes allow specific styling and consist (can consist) of the followi
  - <code>setDrawGridLines(boolean enabled)</code>:  Set this to true to enable drawing the grid lines for the axis.
 
 ###Customizing the axis range (min / max)
- - <code>setAxisMaxValue(float max)</code>: Set a custom maximum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
- - <code>resetAxisMaxValue()</code>: Call this to undo a previously set maximum value. By doing this, you will again allow the axis to automatically calculate it's maximum.
- - <code>setAxisMinValue(float min)</code>: Set a custom minimum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
- - <code>resetAxisMinValue()</code>: Call this to undo a previously set minimum value. By doing this, you will again allow the axis to automatically calculate it's minimum.
+ - <code>setAxisMaximum(float max)</code>: Set a custom maximum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
+ - <code>resetAxisMaximum()</code>: Call this to undo a previously set maximum value. By doing this, you will again allow the axis to automatically calculate it's maximum.
+ - <code>setAxisMinimum(float min)</code>: Set a custom minimum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
+ - <code>resetAxisMinimum()</code>: Call this to undo a previously set minimum value. By doing this, you will again allow the axis to automatically calculate it's minimum.
  - <code>setStartAtZero(boolean enabled)</code>: _Deprecated_ - Use `setAxisMinValue(...)` or `setAxisMaxValue(...)` instead.
  - <code>setInverted(boolean enabled)</code>: If set to true, this axis will be inverted which means the highest value will be on the bottom, the lowest value on top.
  - <code>setSpaceTop(float percent)</code>: Sets the top spacing (in percent of the total axis-range) of the highest value in the chart in comparison to the highest value on the axis. 
