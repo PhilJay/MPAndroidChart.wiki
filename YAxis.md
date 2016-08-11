@@ -43,8 +43,9 @@ The above code will result in a zero-line like shown in the image below. No axis
 ```java
 YAxis yAxis = mChart.getAxisLeft();
 yAxis.setTypeface(...); // set a different font
-yAxis.setTextSize(12f); // set the textsize
-yAxis.setAxisMaxValue(100f); // the axis maximum is 100
+yAxis.setTextSize(12f); // set the text size
+yAxis.setAxisMinimum(0f); // start at zero
+yAxis.setAxisMaximum(100f); // the axis maximum is 100
 yAxis.setTextColor(Color.BLACK);
 yAxis.setValueFormatter(new MyValueFormatter());
 yAxis.setGranularity(1f); // interval 1
