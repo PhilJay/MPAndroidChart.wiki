@@ -114,6 +114,9 @@ If additional styling is applied, the `LineChart` resulting from this example sh
 
 Setting data for normal `BarChart`, `ScatterChart`, `BubbleChart` and `CandleStickChart` works similar to the `LineChart`. A special case is the `BarChart` with multiple (grouped) bars, which will be explained below.
 
+#BarChart
+
+
 #Grouped BarChart
 
 Since release [v3.0.0](https://github.com/PhilJay/MPAndroidChart/releases), MPAndroidChart supports drawing bars explicitly grouped (in this case the library will handle the x-position), or user defined, which means that the user can place the bars anywhere he wants by altering the x-position of the bar.
