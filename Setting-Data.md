@@ -144,7 +144,7 @@ chart.setFitBars(true); // make the x-axis fit exactly all bars
 chart.invalidate(); // refresh
 ```
 
-In the above snippet, a `BarData` object was created. When the `BarEntry` objects for the chart were created, we left a space of "1f" on the x-axis between (the centres) of each bar. By setting the bar-width to 0.8f, we effectively create a space of 0.2f between each bar. The `setFitBars(true)` call will tell the chart to adjust it's range of x-axis values to exactly fit all bars, and no bars are cut off.
+In the above snippet, a `BarData` object was created. When the `BarEntry` objects for the chart were created, we left a space of "1f" on the x-axis between (the centres) of each bar. By setting the bar-width to 0.8f, we effectively create a space of 0.2f between each bar. The `setFitBars(true)` call will tell the chart to adjust it's range of x-axis values to exactly fit all bars, and no bars are cut off on the sides.
 
 After creating the `BarData` object, we set it to the chart and refresh. The result should look close to the one shown below:
 
