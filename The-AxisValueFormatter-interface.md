@@ -2,10 +2,10 @@ Introduced in release [v3.0.0](https://github.com/PhilJay/MPAndroidChart/release
 
 ###Creating a Formatter
 
-All that needs to be done to custom-format values on the axis is to create a class that implements the `AxisValueFormatter` interface, as shown below. This formatter is used to format the values of an axis to 1 decimal digit always.
+All that needs to be done to custom-format values on the axis is to create a class that implements the `IAxisValueFormatter` interface, as shown below. This formatter is used to format the values of an axis to 1 decimal digit always.
 
 ```java
-public class MyYAxisValueFormatter implements AxisValueFormatter {
+public class MyYAxisValueFormatter implements IAxisValueFormatter {
 
     private DecimalFormat mFormat;
 
@@ -30,7 +30,7 @@ public class MyYAxisValueFormatter implements AxisValueFormatter {
 The example below shows how to plot values from a `String[]` array to the axis:
 
 ```java
-public class MyXAxisValueFormatter implements AxisValueFormatter {
+public class MyXAxisValueFormatter implements IAxisValueFormatter {
 
     private String[] mValues;
 
