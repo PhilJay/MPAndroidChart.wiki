@@ -116,6 +116,39 @@ Setting data for normal `BarChart`, `ScatterChart`, `BubbleChart` and `CandleSti
 
 #BarChart
 
+The way data can be set for a `BarChart` is very similar to the `LineChart`. The major difference are the data objects that need to be used for setting the data (e.g. `BarEntry` instead of `Entry`). In addition to that, the `BarChart` has different styling options. 
+
+Consider the following example of filling a `BarChart` with data:
+
+```java
+
+List<BarEntry> entries = new ArrayList<>();
+entries.add(new BarEntry(0f, 30f));
+entries.add(new BarEntry(1f, 80f));
+entries.add(new BarEntry(2f, 60f));
+entries.add(new BarEntry(3f, 50f)); // gap of 2f
+entries.add(new BarEntry(5f, 70f));
+entries.add(new BarEntry(6f, 60f));
+
+BarDataSet set = new BarDataSet(entries, "BarDataSet");
+```
+
+In the above example, five `BarEntry` objects were created and added to a `BarDataSet`. Notice that there is a gap of "2" on the x-position between the fourth and fifth entry. In this example, this gap is used to explain how the positioning of bars in the `BarChart` works. The screenshot in the end of this tutorial will show the resulting `BarChart` for the given data. As a next step, a `BarData` object needs to be created:
+
+```java
+
+BarData data = new BarData(set);
+data.setBarWidth(0.8f); // set custom bar width
+chart.setData(data);
+chart.setFitBars(true); // make the x-axis fit exactly all bars
+chart.invalidate(); // refresh
+```
+
+In the above snippet, a `BarData` object was created. When the `BarEntry` objects for the chart were created, we left a space of "1f" on the x-axis between (the centres) of each bar. By setting the bar-width to 0.8f, we effectively create a space of 0.2f between each bar. The `setFitBars(true)` call will tell the chart to adjust it's range of x-axis values to exactly fit all bars, and no bars are cut off.
+
+After creating the `BarData` object, we set it to the chart and refresh. The result should look close to the one shown below:
+
+<img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/normal_barchart_wiki.png" width="700">
 
 #Grouped BarChart
 
