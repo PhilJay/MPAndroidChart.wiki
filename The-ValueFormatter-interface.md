@@ -1,12 +1,12 @@
 Available since [v1.6.2](https://github.com/PhilJay/MPAndroidChart/releases) - changed (improved) in [v2.1.4](https://github.com/PhilJay/MPAndroidChart/releases)
 
-The `ValueFormatter` interface can be used to create custom-made formatter classes that allow to format values within the chart (from `DataSets`) in a specific way before drawing them.
+The `IValueFormatter` interface can be used to create custom-made formatter classes that allow to format values within the chart (from `DataSets`) in a specific way before drawing them.
 
-For using the `ValueFormatter`, simply create a new class and let it implement the interface and return whatever you want to be displayed from the `getFormattedValue(...)` method.
+For using the `IValueFormatter`, simply create a new class and let it implement the interface and return whatever you want to be displayed from the `getFormattedValue(...)` method.
 
 ###Creating a Formatter
 ```java
-public class MyValueFormatter implements ValueFormatter {
+public class MyValueFormatter implements IValueFormatter {
 
     private DecimalFormat mFormat;
     
