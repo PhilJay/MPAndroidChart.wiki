@@ -41,7 +41,7 @@ The axis classes allow specific styling and consist (can consist) of the followi
 
 ###Formatting axis values
 
-For formatting axis values, you can use the `AxisValueFormatter` interface, which is explained [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-AxisValueFormatter-interface).
+For formatting axis values, you can use the `IAxisValueFormatter` interface, which is explained [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-AxisValueFormatter-interface). You can use the `axis.setValueFormatter(IAxisValueFormatter formatter)` method to set your custom formatter to the axis.
 
 ###Limit Lines
 
