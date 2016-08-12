@@ -50,16 +50,6 @@ public class MyXAxisValueFormatter implements IAxisValueFormatter {
 }
 ```
 
-###Restricting Intervals
-
-In case you are using a formatter based on array indices (like above), it makes sense to restrict the minimum interval of your axis to "1":
-
-```java
-axis.setGranularity(1f); // restrict interval to 1 (minimum)
-```
-
-This will prevent the formatter from drawing duplicate axis labels (caused by axis intervals < 1). As soon as the "zoom level" of the chart is high enough, it will stop recalculating smaller intervals.
-
 ###Setting the Formatter
 
 After the creation of the formatter, simply set it to your axis of choice:
@@ -76,6 +66,16 @@ xAxis.setValueFormatter(new MyXAxisValueFormatter(values));
 ```
 
 Instead of the default values ranging from axis minimum value to axis maximum value, the axis will now plot the data specified by the formatter.
+
+###Restricting Intervals
+
+In case you are using a formatter based on array indices (like above), it makes sense to restrict the minimum interval of your axis to "1":
+
+```java
+axis.setGranularity(1f); // restrict interval to 1 (minimum)
+```
+
+This will prevent the formatter from drawing duplicate axis labels (caused by axis intervals < 1). As soon as the "zoom level" of the chart is high enough, it will stop recalculating smaller intervals.
 
 ###Predefined Formatters
 
