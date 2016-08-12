@@ -89,3 +89,6 @@ https://play.google.com/store/apps/details?id=com.thirtyxi.handsfreetime
 
 - Nutrio
 https://play.google.com/store/apps/details?id=com.neologiclabs.android.nutritionreference.billable
+
+- Live Dota
+https://play.google.com/store/apps/details?id=com.teamtol.livedota&hl=en
