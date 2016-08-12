@@ -55,10 +55,10 @@ public class MyXAxisValueFormatter implements IAxisValueFormatter {
 In case you are using a formatter based on array indices (like above), it makes sense to restrict the minimum interval of your axis to "1":
 
 ```java
-axis.setGranularity(1f);
+axis.setGranularity(1f); // restrict interval to 1 (minimum)
 ```
 
-This will prevent the formatter from drawing duplicate axis labels (caused by axis intervals < 1).
+This will prevent the formatter from drawing duplicate axis labels (caused by axis intervals < 1). As soon as the "zoom level" of the chart is high enough, it will stop recalculating smaller intervals.
 
 ###Setting the Formatter
 
