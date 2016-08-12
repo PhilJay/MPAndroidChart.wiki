@@ -50,6 +50,16 @@ public class MyXAxisValueFormatter implements IAxisValueFormatter {
 }
 ```
 
+###Restricting Intervals
+
+In case you are using a formatter based on array indices (like above), it makes sense to restrict the minimum interval of your axis to "1":
+
+```java
+axis.setGranularity(1f);
+```
+
+This will prevent the formatter from drawing duplicate axis labels (caused by axis intervals < 1).
+
 ###Setting the Formatter
 
 After the creation of the formatter, simply set it to your axis of choice:
