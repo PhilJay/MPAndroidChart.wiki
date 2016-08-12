@@ -248,6 +248,8 @@ pieChart.setData(data);
 pieChart.invalidate(); // refresh
 ```
 
+The `PieEntry` objects to not hold a value for the x-position because the order of the `PieEntry` objects displayed in the chart is determined by their order in the `entries` list.
+
 When adding some additional styling, the resulting `PieChart` with the data used above could look similar to this:
 
 <img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/piechart_wiki.png" width="350">
