@@ -255,3 +255,5 @@ When adding some additional styling, the resulting `PieChart` with the data used
 <img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/piechart_wiki.png" width="350">
 
 #RadarChart
+
+#CombinedChart
