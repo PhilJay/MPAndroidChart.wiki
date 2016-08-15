@@ -13,7 +13,9 @@ This page focuses on negative examples related to contribution. The following re
 Please understand that maintaining a large repository like this requires a lot of time, and **issues not properly worded cannot be addressed** for that reason. Make sure the issue you are opening does not conform to any of the above mentioned points. Thank you.
 
 Below you can find a collection of **negative examples** regarding contribution & issues. If your created issue is similar in terms of content to one of the issues listed below, do not expect an answer.
-
+ 
+ - [#2151](https://github.com/PhilJay/MPAndroidChart/issues/2151)
+ - [#2150](https://github.com/PhilJay/MPAndroidChart/issues/2150)
  - [#2024](https://github.com/PhilJay/MPAndroidChart/issues/2024)
  - [#1997](https://github.com/PhilJay/MPAndroidChart/issues/1997)
  - [#1918](https://github.com/PhilJay/MPAndroidChart/issues/1918)
