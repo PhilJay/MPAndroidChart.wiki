@@ -1,4 +1,4 @@
-The `XAxis` is a subclass of [AxisBase](https://github.com/PhilJay/MPAndroidChart/wiki/The-Axis).
+The `XAxis` is a subclass of [AxisBase](https://github.com/PhilJay/MPAndroidChart/wiki/The-Axis) from which it inherits a number of styling and convenience methods.
 
 The `XAxis` class (in versions prior to 2.0.0 `XLabels` called), is the **data and information container for everything related to the the horizontal axis**. Each Line-, Bar-, Scatter-, CandleStick- and RadarChart has an `XAxis` object.
 
