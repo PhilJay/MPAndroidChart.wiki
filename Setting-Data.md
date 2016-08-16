@@ -114,6 +114,10 @@ If additional styling is applied, the `LineChart` resulting from this example sh
 
 Setting data for normal `BarChart`, `ScatterChart`, `BubbleChart` and `CandleStickChart` works similar to the `LineChart`. A special case is the `BarChart` with multiple (grouped) bars, which will be explained below.
 
+###The order of entries
+
+Please be aware that this library **does not officially support** drawing `LineChart` data from an `Entry` list not sorted by the x-position of the entries in ascending manner. Adding entries in an unsorted way may result in correct drawing, but may also lead to unexpected behaviour.
+
 #BarChart
 
 The way data can be set for a `BarChart` is very similar to the `LineChart`. The major difference are the data objects that need to be used for setting the data (e.g. `BarEntry` instead of `Entry`). In addition to that, the `BarChart` has different styling options. 
