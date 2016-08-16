@@ -1,10 +1,14 @@
 
 
+### [AppBrain > MPAndroidChart](http://www.appbrain.com/stats/libraries/details/mpandroidchart/mpandroidchart)
+
+This link shows applications using MPAndroidChart according to AppBrain.
+
+### Project list 
+
 This is a list of some of the projects that are **using this library** which were kind enough to share that information.
 
 **Your project is not on the list?** Please send me an e-mail containing a link to the Google PlayStore - I will gladly add your project to the list.
-
-### Project list 
 
 - Blood Pressure Companion
 https://play.google.com/store/apps/details?id=de.medando.bloodpressurecompanion
