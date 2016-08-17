@@ -16,7 +16,7 @@ The following mentioned methods are implemented in the `ChartData` class and can
  - <code>setValueFormatter(ValueFormatter f)</code>: Sets a custom `ValueFormatter` for all `DataSets` this data object contains, more on the `ValueFormatter` [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-ValueFormatter-interface).
  - <code>setDrawValues(boolean enabled)</code>: Enables / disables drawing values (value-text) for all `DataSets` this data object contains.
 
-**Getters / Convenience**
+###Getters / Convenience
  - <code>getDataSetByIndex(int index)</code>: Returns the `DataSet` object at the given index in the data-objects `DataSet` list.
  - <code>contains(Entry entry)</code>: Checks if this data object contains the specified Entry. Returns true if so, false if not. NOTE: Performance is pretty bad on this one, do not over-use in performance critical situations.
  - <code>contains(T dataSet)</code>: Returns true if this data object contains the provided `DataSet`, false if not.
