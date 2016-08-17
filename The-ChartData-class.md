@@ -31,3 +31,5 @@ The following mentioned methods are implemented in the `ChartData` class and can
 
 ###Dynamic Data
 - <code>notifyDataChanged()</code>: Lets the data object know it's underlying data has changed and performs all necessary recalculations.
+
+For ways of adding and removing data from an existing data object, please visit the [dynamic & realtime data](https://github.com/PhilJay/MPAndroidChart/wiki/Dynamic-&-Realtime-Data) section.
