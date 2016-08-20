@@ -30,7 +30,7 @@
 
 - [16. Animations](https://github.com/PhilJay/MPAndroidChart/wiki/Animations)
 
-- [17. MarkerView (Popup-View)](https://github.com/PhilJay/MPAndroidChart/wiki/MarkerView)
+- [17. MarkerView (Popup View)](https://github.com/PhilJay/MPAndroidChart/wiki/IMarkerView-Interface)
 
 - [18. The ChartData class](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class)
 
