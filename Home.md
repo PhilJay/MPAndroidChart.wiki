@@ -44,7 +44,7 @@ It exists! You can have a look at it [here](https://jitpack.io/com/github/PhilJa
 
 - [16. Animations](https://github.com/PhilJay/MPAndroidChart/wiki/Animations)
 
-- [17. MarkerView (Popup View)](https://github.com/PhilJay/MPAndroidChart/wiki/IMarkerView-Interface)
+- [17. MarkerView (Popup View)](https://github.com/PhilJay/MPAndroidChart/wiki/IMarker-Interface)
 
 - [18. The ChartData class](https://github.com/PhilJay/MPAndroidChart/wiki/The-ChartData-class)
 
