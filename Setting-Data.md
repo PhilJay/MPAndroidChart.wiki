@@ -108,6 +108,8 @@ xAxis.setGranularity(1f); // minimum axis-step (interval) is 1
 xAxis.setValueFormatter(formatter);
 ```
 
+Detailed information concerning the `IAxisValueFormatter` interface can be found [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-AxisValueFormatter-interface).
+
 If additional styling is applied, the `LineChart` resulting from this example should look similar to the one below:
 
 <img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/linechart_wiki.png" width="700">
