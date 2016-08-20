@@ -56,7 +56,7 @@ public class YourMarkerView implements IMarker { ... }
 ```
 What you return from the methods provided by the interface depends on your personal requirements. Have a look at the above shown documentation of the methods for better understanding.
 
-I addition to implementing the `IMarker` interface, you can create your own class and extend it by one of the predefined markers mentioned below. The most important thing is then to override the `refreshContent(...)` method to adjust the data drawn by the marker. A simple example could look like this:
+I addition to implementing the `IMarker` interface, you can create your own class and extend it by one of the predefined markers mentioned below. This approach is easier and does not require to implement all methods provided by the `IMarker` interface. Only particular methods can be overridden and customised. The most important thing is then to override the `refreshContent(...)` method to adjust the data drawn by the marker. A simple example could look like this:
 
 ```java
 public class YourMarkerView extends MarkerView {
