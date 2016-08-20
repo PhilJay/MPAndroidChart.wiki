@@ -3,6 +3,24 @@ Since release [v3.0.0](https://github.com/PhilJay/MPAndroidChart/releases), mark
 
 ###Creating a MarkerView
 
+###Getting / Setting the Marker
+
+In order to set your marker to the chart, use the `setMarker(...)` method:
+
+```java
+
+IMarker marker = new YourMarkerView();
+chart.setMarker(marker);
+```
+
+To access an existing marker set to the chart, use the `getMarker()` method:
+
+```java
+IMarker marker = chart.getMarker();
+```
+
+###Predefined Markers
+
 
 ###Legacy MarkerView
 
