@@ -49,6 +49,13 @@ public interface IMarker {
 
 ###Creating a MarkerView
 
+In order to create your custom marker view, you need to create a new class that implements the `IMarker` interface:
+
+```java
+public class YourMarkerView implements IMarker { ... }
+```
+What you return from the methods provided by the interface depends on your personal requirements. Have a look at the above shown documentation of the methods for better understanding.
+
 ###Getting / Setting the Marker
 
 In order to set your marker to the chart, use the `setMarker(...)` method:
