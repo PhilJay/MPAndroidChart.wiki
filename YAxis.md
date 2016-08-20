@@ -16,6 +16,18 @@ At runtime, use ```public AxisDependency getAxisDependency()``` to determine the
 
 Customizations that affect the value range of the axis **need to be applied before setting data** for the chart.
 
+###Axis Dependency
+
+Per default, all data that is added to the chart plots against the left `YAxis` of the chart. If not further specified and enabled, the right `YAxis` is simply scaled similar to the left axis.
+
+If your chart needs to support different axis scales, you can achieve that by setting the axis your data should plot against. This can be done by setting the `AxisDependency` of your `DataSet` object:
+
+```java
+dataSet.setAxisDependency(AxisDependency.RIGHT);
+```
+
+Setting this will change the axis your data is plotted against.
+
 ###The zero line
 
 Besides the grid-lines, that originate horizontally alongside each value on the `YAxis`, there is the so called zeroline, which is drawn at the zero (0) value on the axis, and is similar to the grid-lines but can be configured separately. 
