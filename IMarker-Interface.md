@@ -56,6 +56,39 @@ public class YourMarkerView implements IMarker { ... }
 ```
 What you return from the methods provided by the interface depends on your personal requirements. Have a look at the above shown documentation of the methods for better understanding.
 
+I addition to implementing the `IMarker` interface, you can create your own class and extend it by one of the predefined markers mentioned below. The most important thing is then to override the `refreshContent(...)` method to adjust the data drawn by the marker. A simple example could look like this:
+
+```java
+public class YourMarkerView extends MarkerView {
+
+    private TextView tvContent;
+
+    public MyMarkerView(Context context, int layoutResource) {
+        super(context, layoutResource);
+
+        // find your layout components
+        tvContent = (TextView) findViewById(R.id.tvContent);
+    }
+
+    // callbacks everytime the MarkerView is redrawn, can be used to update the
+    // content (user-interface)
+    @Override
+    public void refreshContent(Entry e, Highlight highlight) {
+
+        tvContent.setText("" + e.getY());
+
+        // this will perform necessary layouting
+        super.refreshContent(e, highlight);
+    }
+
+    @Override
+    public MPPointF getOffset() {
+        // center the marker horizontally and vertically
+        return new MPPointF(-(getWidth() / 2), -getHeight());
+    }
+}
+```
+
 ###Getting / Setting the Marker
 
 In order to set your marker to the chart, use the `setMarker(...)` method:
@@ -74,6 +107,10 @@ IMarker marker = chart.getMarker();
 
 ###Predefined Markers
 
+Besides creating your own custom marker view, this library provides a few predefined markers for easier and faster use. Those markers include:
+
+ - [MarkerView](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/main/java/com/github/mikephil/charting/components/MarkerView.java): The basic marker. Allows to provide a layout resource that is rendered on the chart surface representing the marker. Extend this class and override the `refreshContent(...)` method for adjusting marker data.
+ - [MarkerImage](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/main/java/com/github/mikephil/charting/components/MarkerImage.java): A marker for drawing images. Allows to provide a drawable resource that is rendered on the chart surface representing the marker. Extend this class and override the `refreshContent(...)` method for adjusting marker data.
 
 ###Legacy MarkerView
 
