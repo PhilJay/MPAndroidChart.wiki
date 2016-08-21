@@ -81,10 +81,17 @@ public class YourMarkerView extends MarkerView {
         super.refreshContent(e, highlight);
     }
 
+    private MPPointF mOffset; 
+
     @Override
     public MPPointF getOffset() {
-        // center the marker horizontally and vertically
-        return new MPPointF(-(getWidth() / 2), -getHeight());
+
+        if(mOffset == null) {
+           // center the marker horizontally and vertically
+           mOffset = new MPPointF(-(getWidth() / 2), -getHeight());
+        }
+
+        return mOffset;
     }
 }
 ```
