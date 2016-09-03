@@ -213,6 +213,13 @@ The result should look somewhat like this:
 
 Of course a grouped `BarChart` can also be achieved without the use of the `groupBars(...)` method, by simply positioning the individual bars correctly on the `XAxis` manually.
 
+In order to make sure the labels of the `XAxis` are centered above the groups like in the screenshot above, you can use the `setCenterAxisLabels(...)` method:
+
+```java
+XAxis xAxis = chart.getXAxis();
+xAxis.setCenterAxisLabels(true);
+```
+
 #Stacked BarChart
 
 The stacked `BarChart` setup is completely similar to normal `BarChart`, with the exception being the way the individual `BarEntry` objects are created. In case of stacked bars, a different constructor for the `BarEntry` has to be used:
