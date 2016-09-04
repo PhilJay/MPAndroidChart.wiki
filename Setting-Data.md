@@ -124,7 +124,7 @@ Please be aware that this library **does not officially support** drawing `LineC
 List<Entry> entries = ...;
 Collections.sort(entries, new EntryXComparator());
 ```
-The reason why this is required is that the library uses [binary search algorithms](https://en.wikipedia.org/wiki/Binary_search_algorithm) for better performance only working on sorted lists.
+The reason why this is required is because the library uses [binary search algorithms](https://en.wikipedia.org/wiki/Binary_search_algorithm) for better performance only working on sorted lists.
 
 #BarChart
 
