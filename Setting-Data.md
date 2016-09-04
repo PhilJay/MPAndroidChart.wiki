@@ -118,7 +118,12 @@ Setting data for normal `BarChart`, `ScatterChart`, `BubbleChart` and `CandleSti
 
 ###The order of entries
 
-Please be aware that this library **does not officially support** drawing `LineChart` data from an `Entry` list not sorted by the x-position of the entries in ascending manner. Adding entries in an unsorted way may result in correct drawing, but may also lead to unexpected behaviour.
+Please be aware that this library **does not officially support** drawing `LineChart` data from an `Entry` list not sorted by the x-position of the entries in ascending manner. Adding entries in an unsorted way may result in correct drawing, but may also lead to unexpected behaviour. A `List` of `Entry` objects can be sorted manually or using the `EntryXComparator`:
+
+```java
+List<Entry> entries = ...;
+Collections.sort(entries, new EntryXComparator());
+```
 
 #BarChart
 
