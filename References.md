@@ -99,3 +99,9 @@ https://play.google.com/store/apps/details?id=com.teamtol.livedota&hl=en
 
 - QuickBooks Self-Employed
 https://play.google.com/store/apps/details?id=com.intuit.qbse
+
+- Roll Tracker Dice
+https://play.google.com/store/apps/details?id=com.hellwebstudios.zweber.rolltrackeras
+
+- Graph Maker
+https://play.google.com/store/apps/details?id=selfmademobilesolutions.chartmakerpro
