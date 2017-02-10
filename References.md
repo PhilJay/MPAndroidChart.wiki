@@ -111,3 +111,6 @@ https://play.google.com/store/apps/details?id=de.movadev.timetracker
 
 - Impensa
 https://play.google.com/store/apps/details?id=com.impensa.impensa
+
+- Amaze File Manager
+https://play.google.com/store/apps/details?id=com.amaze.filemanager
