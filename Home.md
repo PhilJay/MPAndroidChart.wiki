@@ -8,7 +8,7 @@ You can also have a look at the ["how not to contribute"](https://github.com/Phi
 This [blog post](https://upthemes.com/blog/2014/02/writing-useful-github-issues/) on GitHub contribution may also be of help for creating issues.
 
 ### JavaDoc
-It exists! You can have a look at it [here](https://jitpack.io/com/github/PhilJay/MPAndroidChart/v3.0.1/javadoc/).
+It exists! You can have a look at it [here](https://jitpack.io/com/github/PhilJay/MPAndroidChart/v3.0.2/javadoc/).
 
 ### Documentation Chapters
 
