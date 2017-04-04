@@ -1,7 +1,7 @@
 
 Since release [v3.0.0](https://github.com/PhilJay/MPAndroidChart/releases), markers (popup views) in the chart are represented by the `IMarker` interface.
 
-###IMarker interface
+### IMarker interface
 
 This interface allows you to create custom marker views displayed at highlighted entries in your chart. The methods provided by the interface look as follows:
 
@@ -96,7 +96,7 @@ public class YourMarkerView extends MarkerView {
 }
 ```
 
-###Getting / Setting the Marker
+### Getting / Setting the Marker
 
 In order to set your marker to the chart, use the `setMarker(...)` method:
 
@@ -119,6 +119,6 @@ Besides creating your own custom marker view, this library provides a few predef
  - [MarkerView](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/main/java/com/github/mikephil/charting/components/MarkerView.java): The basic marker. Allows to provide a layout resource that is rendered on the chart surface representing the marker. Extend this class and override the `refreshContent(...)` method for adjusting marker data.
  - [MarkerImage](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/main/java/com/github/mikephil/charting/components/MarkerImage.java): A marker for drawing images. Allows to provide a drawable resource that is rendered on the chart surface representing the marker. Extend this class and override the `refreshContent(...)` method for adjusting marker data.
 
-###Legacy MarkerView
+### Legacy MarkerView
 
 In versions prior to [v3.0.0](https://github.com/PhilJay/MPAndroidChart/releases), the `MarkerView` class was responsible for drawing markers at highlighted positions in the chart. For detailed information regarding this class, please visit the old [MarkerView wiki page](https://github.com/PhilJay/MPAndroidChart/wiki/MarkerView).
