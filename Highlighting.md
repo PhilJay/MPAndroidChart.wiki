@@ -1,6 +1,6 @@
 This section focuses on the topic of highlighting entries in the chart, both via tap-gesture and programmatically based on release [v3.0.0](https://github.com/PhilJay/MPAndroidChart/releases).
 
-###Enabling / Disabling highlighting
+### Enabling / Disabling highlighting
 
  - <code>setHighlightPerDragEnabled(boolean enabled)</code>: Set this to true on your `Chart` to allow highlighting per dragging over the chart surface when it is fully zoomed out. Default: true
  - <code>setHighlightPerTapEnabled(boolean enabled)</code>: Set this to false on your `Chart` to prevent values from being highlighted by tap gesture. Values can still be highlighted via drag or programmatically. Default: true
@@ -17,7 +17,7 @@ In addition to that, highlighting can be configured for individual `DataSet` obj
   // and more...
 ```
 
-###Highlighting programmatically
+### Highlighting programmatically
 
  - <code>highlightValue(float x, int dataSetIndex, boolean callListener)</code>: Highlights the value at the given x-position in the given DataSet. Provide -1 as the dataSetIndex to undo all highlighting. The boolean flag determines wether the selection listener should be called or not.
  - <code>highlightValue(Highlight high, boolean callListener)</code>: Highlights the value represented by the provided `Highlight` object. Provide null to undo all highlighting. The boolean flag determines wether the selection listener should be called or not.
@@ -50,7 +50,7 @@ Simply let your class that should receive the callbacks implement this interface
 chart.setOnChartValueSelectedListener(this);
 ```
 
-###The Highlight class
+### The Highlight class
 
 The `Highlight` class represents all data associated with a highlighted `Entry`, such as the highlighted `Entry` object itself, the `DataSet` it belongs to, it's position on the drawing surface and more. It can be used to get information about an already highlighted `Entry`, or used to provide information to the `Chart` for an `Entry` to be highlighted. Regarding that purpose, the `Highlight` class provides two constructors:
 
@@ -74,7 +74,7 @@ Highlight highlight = new Highlight(50f, 0);
 chart.highlightValue(highlight, false); // highlight this value, don't call listener
 ```
 
-###Custom highlighter
+### Custom highlighter
 
 All user input in the form of highlight gestures is internally processed by the default `ChartHighlighter` class. It is possible to replace the default highligher with a custom implementation using the below method:
  - <code>setHighlighter(ChartHighlighter highlighter)</code>: Sets a custom highligher object for the chart that handles / processes all highlight touch events performed on the chart-view. Your custom highlighter object needs to extend the `ChartHighlighter` class.
