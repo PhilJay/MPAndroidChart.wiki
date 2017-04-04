@@ -47,7 +47,7 @@ public interface IMarker {
 }
 ```
 
-###Creating a MarkerView
+### Creating a MarkerView
 
 In order to create your custom marker view, you need to create a new class that implements the `IMarker` interface:
 
