@@ -24,7 +24,7 @@ In addition to that, highlighting can be configured for individual `DataSet` obj
  - <code>highlightValues(Highlight[] highs)</code>: Highlights the values represented by the given `Highlight[]` array. Provide null or an empty array to undo all highlighting.
  - <code>getHighlighted()</code>: Returns an `Highlight[]` array that contains information about all highlighted entries, their x-index and dataset-index.
 
-###Selection callbacks
+### Selection callbacks
 
 This library provides a number of listeners for callbacks upon interaction. One of them is the `OnChartValueSelectedListener`, for callbacks when highlighting values via touch:
 
