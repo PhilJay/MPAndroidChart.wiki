@@ -114,3 +114,6 @@ https://play.google.com/store/apps/details?id=com.impensa.impensa
 
 - Amaze File Manager
 https://play.google.com/store/apps/details?id=com.amaze.filemanager
+
+- Cars.com - New & Used Cars
+https://play.google.com/store/apps/details?id=com.cars.android
