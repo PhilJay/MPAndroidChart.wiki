@@ -112,7 +112,7 @@ To access an existing marker set to the chart, use the `getMarker()` method:
 IMarker marker = chart.getMarker();
 ```
 
-###Predefined Markers
+### Predefined Markers
 
 Besides creating your own custom marker view, this library provides a few predefined markers for easier and faster use. Those markers include:
 
