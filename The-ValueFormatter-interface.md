@@ -4,7 +4,7 @@ The `IValueFormatter` interface can be used to create custom-made formatter clas
 
 For using the `IValueFormatter`, simply create a new class and let it implement the interface and return whatever you want to be displayed from the `getFormattedValue(...)` method.
 
-###Creating a Formatter
+### Creating a Formatter
 ```java
 public class MyValueFormatter implements IValueFormatter {
 
@@ -34,7 +34,7 @@ lineDataSet.setValueFormatter(new MyValueFormatter());
 
 ```
 
-###Predefined Formatters
+### Predefined Formatters
 
  - [LargeValueFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/main/java/com/github/mikephil/charting/formatter/LargeValueFormatter.java): Can be used for formatting large values > "1.000". It will turn values like "1.000" into "1k", "1.000.000" will be "1m" (million), "1.000.000.000" will be "1b" (billion) and values like one trillion will be e.g. "1t".
  - [PercentFormatter](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartLib/src/main/java/com/github/mikephil/charting/formatter/PercentFormatter.java): Used for displaying a "%" sign after each value with 1 decimal digit. Especially useful for the `PieChart`. 50 -> 50.0 %
