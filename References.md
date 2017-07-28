@@ -117,3 +117,6 @@ https://play.google.com/store/apps/details?id=thalba.it_quiz&hl=de
 
 - Cars.com - New & Used Cars
 https://play.google.com/store/apps/details?id=com.cars.android
+
+- Sudo Get Fit
+https://play.google.com/store/apps/details?id=com.quadraticlime.sudogetfit
