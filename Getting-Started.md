@@ -1,10 +1,10 @@
 This chapter covers the basic setup for using this library.
 
-###Add dependency
+### Add dependency
 
 As a first step, add a dependency to this library to your project. How to do that is described in the [usage](https://github.com/PhilJay/MPAndroidChart#usage) section of this repository. _Gradle_ is the recommended way of using this library as a dependency.
 
-###Creating the View
+### Creating the View
 
 For using a <code>LineChart, BarChart, ScatterChart, CandleStickChart, PieChart, BubbleChart or RadarChart </code>, define it in .xml:
 ```xml
@@ -31,7 +31,7 @@ or create it in code (and then **add it to a layout**):
     rl.add(chart); // add the programmatically created chart
 ```   
 
-###Adding data
+### Adding data
 
 After you have an instance of your chart, you can create data and add it to the chart. This example uses the `LineChart`, for which the `Entry` class represents a single entry in the chart with x- and y-coordinate. Other chart types, such as `BarChart` use other classes (e.g. `BarEntry`) for that purpose.
 
@@ -70,6 +70,6 @@ chart.invalidate(); // refresh
 
 Please consider the scenario above a very basic setup. For a more detailed explanation please refer to the [setting data](https://github.com/PhilJay/MPAndroidChart/wiki/Setting-Data) section, which explains how to add data to various `Chart` types based on examples.
 
-###Styling
+### Styling
 
 For information about settings & styling of the chart surface and data, visit the [general settings & styling](https://github.com/PhilJay/MPAndroidChart/wiki/General-Chart-Settings-&-Styling) section. Regarding more specific styling & settings for individual chart types, please have a look at the [specific settings & styling](https://github.com/PhilJay/MPAndroidChart/wiki/Specific-chart-settings) wiki page.
