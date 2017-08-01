@@ -8,13 +8,13 @@ The axis classes allow specific styling and consist (can consist) of the followi
  - The "grid-lines", each originating from an axis-label in horizontal direction
  - `LimitLines`, that allow to present special infomation, like borders or constraints
 
-###Control which parts (of the axis) should be drawn
+### Control which parts (of the axis) should be drawn
  - <code>setEnabled(boolean enabled)</code>: Sets the axis enabled or disabled. If disabled, no part of the axis will be drawn regardless of any other settings.
  - <code>setDrawLabels(boolean enabled)</code>: Set this to true to enable drawing the labels of the axis.
  - <code>setDrawAxisLine(boolean enabled)</code>: Set this to true if the line alongside the axis (axis-line) should be drawn or not.
  - <code>setDrawGridLines(boolean enabled)</code>:  Set this to true to enable drawing the grid lines for the axis.
 
-###Customizing the axis range (min / max)
+### Customizing the axis range (min / max)
  - <code>setAxisMaximum(float max)</code>: Set a custom maximum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
  - <code>resetAxisMaximum()</code>: Call this to undo a previously set maximum value. By doing this, you will again allow the axis to automatically calculate it's maximum.
  - <code>setAxisMinimum(float min)</code>: Set a custom minimum value for this axis. If set, this value will not be calculated automatically depending on the provided data. 
@@ -29,7 +29,7 @@ The axis classes allow specific styling and consist (can consist) of the followi
  - <code>setGranularity(float gran)</code>: Sets the minimum interval between the y-axis values. This can be used to avoid value duplicating when zooming in to a point where the number of decimals set for the axis no longer allow to distinguish between two axis values. 
  - <code>setGranularityEnabled(boolean enabled)</code>: Enables the granularity feature that limits the interval of the y-axis when zooming in. Default: false
 
-###Styling / modifying the axis
+### Styling / modifying the axis
  - <code>setTextColor(int color)</code>: Sets the color of the axis labels.
  - <code>setTextSize(float size)</code>: Sets the text-size of the axis labels in dp.
  - <code>setTypeface(Typeface tf)</code>: Sets a custom `Typeface` for the axis labels.
@@ -39,11 +39,11 @@ The axis classes allow specific styling and consist (can consist) of the followi
  - <code>setAxisLineWidth(float width)</code>: Sets the width of the axis-line of this axis.
  - <code>enableGridDashedLine(float lineLength, float spaceLength, float phase)</code>: Enables the grid line to be drawn in dashed mode, e.g. like this "- - - - - -". "lineLength" controls the length of the line pieces, "spaceLength" controls the space between the lines, "phase" controls the starting point.
 
-###Formatting axis values
+### Formatting axis values
 
 For formatting axis values, you can use the `IAxisValueFormatter` interface, which is explained [here](https://github.com/PhilJay/MPAndroidChart/wiki/The-AxisValueFormatter-interface). You can use the `axis.setValueFormatter(IAxisValueFormatter formatter)` method to set your custom formatter to the axis.
 
-###Limit Lines
+### Limit Lines
 
 Both axes support so called `LimitLines` that allow to present special information, like borders or constraints. `LimitLines` added to the `YAxis` are drawn in horizontal direction, and in vertical direction when added to the `XAxis`. This is how you add and remove `LimitLines` from the axis:
 
@@ -56,7 +56,7 @@ Limit lines (class `LimitLine`) are (as the name might indicate) plain and simpl
 
 As an example, your chart might display various blood pressure measurement results the user logged with an application. In order to inform the user that a systolic blood pressure of over 140 mmHg is considered to be a health risk, you could add a `LimitLine` at 140 to provide that information.
 
-###Example Code
+### Example Code
 ```java
 YAxis leftAxis = chart.getAxisLeft();
 
