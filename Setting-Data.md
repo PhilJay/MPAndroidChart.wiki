@@ -1,7 +1,7 @@
 
 This chapter covers the topic of setting data to various kinds of `Charts`.
 
-#LineChart
+# LineChart
 
 If you want to add values (data) to the chart, it has to be done via the 
 
@@ -116,7 +116,7 @@ If additional styling is applied, the `LineChart` resulting from this example sh
 
 Setting data for normal `BarChart`, `ScatterChart`, `BubbleChart` and `CandleStickChart` works similar to the `LineChart`. A special case is the `BarChart` with multiple (grouped) bars, which will be explained below.
 
-###The order of entries
+### The order of entries
 
 Please be aware that this library **does not officially support** drawing `LineChart` data from an `Entry` list not sorted by the x-position of the entries in ascending manner. Adding entries in an unsorted way may result in correct drawing, but may also lead to unexpected behaviour. A `List` of `Entry` objects can be sorted manually or using the `EntryXComparator`:
 
@@ -126,7 +126,7 @@ Collections.sort(entries, new EntryXComparator());
 ```
 The reason why this is required is because the library uses [binary search algorithms](https://en.wikipedia.org/wiki/Binary_search_algorithm) for better performance only working on sorted lists.
 
-#BarChart
+# BarChart
 
 The way data can be set for a `BarChart` is very similar to the `LineChart`. The major difference are the data objects that need to be used for setting the data (e.g. `BarEntry` instead of `Entry`). In addition to that, the `BarChart` has different styling options. 
 
@@ -163,7 +163,7 @@ After creating the `BarData` object, we set it to the chart and refresh. The res
 
 <img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/normal_barchart_wiki.png" width="700">
 
-#Grouped BarChart
+# Grouped BarChart
 
 Since release [v3.0.0](https://github.com/PhilJay/MPAndroidChart/releases), MPAndroidChart supports drawing bars explicitly grouped (in this case the library will handle the x-position), or user defined, which means that the user can place the bars anywhere he wants by altering the x-position of the bar.
 
@@ -226,7 +226,7 @@ XAxis xAxis = chart.getXAxis();
 xAxis.setCenterAxisLabels(true);
 ```
 
-#Stacked BarChart
+# Stacked BarChart
 
 The stacked `BarChart` setup is completely similar to normal `BarChart`, with the exception being the way the individual `BarEntry` objects are created. In case of stacked bars, a different constructor for the `BarEntry` has to be used:
 
@@ -242,7 +242,7 @@ BarEntry stackedEntry = new BarEntry(0f, new float[] { 10, 20, 30 });
 
 This `BarEntry` has consists of a stack of three values, having a "height" of "10", "20" and "30". 
 
-#PieChart
+# PieChart
 
 Unlike other chart types, the `PieChart` takes data in form of `PieEntry` objects. The constructor for these objects looks as follows:
 
@@ -273,6 +273,6 @@ When adding some additional styling, the resulting `PieChart` with the data used
 
 <img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/piechart_wiki.png" width="350">
 
-#RadarChart
+# RadarChart
 
-#CombinedChart
+# CombinedChart
