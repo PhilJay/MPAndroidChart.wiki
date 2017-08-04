@@ -11,11 +11,11 @@ In order to **acquire an instance** of the `XAxis` class, do the following:
 XAxis xAxis = chart.getXAxis();
 ```
 
-###Customizing the axis values
+### Customizing the axis values
  - <code>setLabelRotationAngle(float angle)</code>: Sets the angle for drawing the x-axis labels (in degrees).
  - <code>setPosition(XAxisPosition pos)</code>: Sets the position where the `XAxis` should appear. Choose between TOP, BOTTOM, BOTH_SIDED, TOP_INSIDE or BOTTOM_INSIDE.
 
-###Example Code
+### Example Code
 ```java
 XAxis xAxis = chart.getXAxis();
 xAxis.setPosition(XAxisPosition.BOTTOM);
