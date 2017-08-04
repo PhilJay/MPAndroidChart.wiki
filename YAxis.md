@@ -16,7 +16,7 @@ At runtime, use ```public AxisDependency getAxisDependency()``` to determine the
 
 Customizations that affect the value range of the axis **need to be applied before setting data** for the chart.
 
-###Axis Dependency
+### Axis Dependency
 
 Per default, all data that is added to the chart plots against the left `YAxis` of the chart. If not further specified and enabled, the right `YAxis` is adjusted to represent the same scale as the left axis.
 
@@ -29,7 +29,7 @@ dataSet.setAxisDependency(AxisDependency.RIGHT);
 
 Setting this will change the axis your data is plotted against.
 
-###The zero line
+### The zero line
 
 Besides the grid-lines, that originate horizontally alongside each value on the `YAxis`, there is the so called zeroline, which is drawn at the zero (0) value on the axis, and is similar to the grid-lines but can be configured separately. 
 
@@ -52,7 +52,7 @@ The above code will result in a zero-line like shown in the image below. No axis
 
 <img src="https://raw.github.com/PhilJay/MPChart/master/screenshots/zero_line_example_barchart.png" width="600">
 
-###More example code
+### More example code
 ```java
 YAxis yAxis = mChart.getAxisLeft();
 yAxis.setTypeface(...); // set a different font
