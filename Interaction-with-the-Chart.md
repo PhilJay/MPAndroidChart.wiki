@@ -1,6 +1,6 @@
 This library allows you to fully customize the possible touch (and gesture) interaction with the chart-view and react to the interaction via callback-methods.
 
-###Enabling / disabling interaction
+### Enabling / disabling interaction
  - <code>setTouchEnabled(boolean enabled)</code>: Allows to enable/disable all possible touch-interactions with the chart.
  - <code>setDragEnabled(boolean enabled)</code>: Enables/disables dragging (panning) for the chart.
  - <code>setScaleEnabled(boolean enabled)</code>: Enables/disables scaling for the chart on both axes.
@@ -9,15 +9,15 @@ This library allows you to fully customize the possible touch (and gesture) inte
  - <code>setPinchZoom(boolean enabled)</code>: If set to true, pinch-zooming is enabled. If disabled, x- and y-axis can be zoomed separately.
  - <code>setDoubleTapToZoomEnabled(boolean enabled)</code>: Set this to false to disallow zooming the chart via double-tap on it.
 
-###Chart fling / deceleration
+### Chart fling / deceleration
  - <code>setDragDecelerationEnabled(boolean enabled)</code>: If set to true, chart continues to scroll after touch up. Default: true.
  - <code>setDragDecelerationFrictionCoef(float coef)</code>: Deceleration friction coefficient in [0 ; 1] interval, higher values indicate that speed will decrease slowly, for example if it set to 0, it will stop immediately. 1 is an invalid value, and will be converted to 0.9999 automatically.
 
-###Highlighting Values
+### Highlighting Values
 
 How to allow highlighting entries via tap-gesture and programmatically is described int the [highlightning section](https://github.com/PhilJay/MPAndroidChart/wiki/Highlighting).
 
-###Gesture callbacks
+### Gesture callbacks
 
 The `OnChartGestureListener` will allow you to react to gestures made on the chart:
 ```java
