@@ -120,3 +120,6 @@ https://play.google.com/store/apps/details?id=com.cars.android
 
 - Sudo Get Fit
 https://play.google.com/store/apps/details?id=com.quadraticlime.sudogetfit
+
+- My Pressure
+https://play.google.com/store/apps/details?id=pl.pcz.wimii.mind.mypressure
