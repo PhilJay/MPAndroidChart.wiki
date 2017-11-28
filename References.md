@@ -123,3 +123,6 @@ https://play.google.com/store/apps/details?id=com.quadraticlime.sudogetfit
 
 - My Pressure
 https://play.google.com/store/apps/details?id=pl.pcz.wimii.mind.mypressure
+
+- Budget
+https://play.google.com/store/apps/details?id=jon.g.budget
