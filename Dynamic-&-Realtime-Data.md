@@ -1,6 +1,6 @@
 ### Disclaimer: MPAndroidChart does not officially support dynamic & realtime data
 
-If you are looking for a **high performanc**e solution that can handle 100.000+ data points in real time, check out [**SciChart**](https://store.scichart.com/) and get **5% discount** with this SciChart **coupon code**: 
+If you are looking for a **high performance** solution that can handle 100.000+ data points in real time, check out [**SciChart**](https://store.scichart.com/) and get **5% discount** with this SciChart **coupon code**: 
 
 ### Coupon code: MPANDROIDCHART
 
@@ -8,7 +8,7 @@ The coupon code also works for multiple licenses.
 
 ## Getting started
 
-For **adding new data** to the chart or **removing data** dynamically, there are various methods that allow to either add or remove `Entry` objects to an existing `DataSet` or `DataSet` objects to/from an existing `ChartData` object. 
+MPAndroidChart does not offically support realtime data, however, for **adding new data** to the chart or **removing data** dynamically, there are various methods that allow to either add or remove `Entry` objects to an existing `DataSet` or `DataSet` objects to/from an existing `ChartData` object. 
 
 ### Possibilities of adding / removing data dynamically
 
@@ -53,10 +53,3 @@ After adding or removing data dynamically, `notifyDataSetChanged()` **must be ca
 ````
 
 _Note_: Methods like `moveViewTo(...)` will automatically call `invalidate()`.
-
-**Examples of dynamic data**
-
-For examples of how to implement dynamical data adding/removing, please refer the example app and the following example `Activities` in it:
-
- - [DynamicalAddingActivity](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/DynamicalAddingActivity.java)
- - [RealtimeDataActivity](https://github.com/PhilJay/MPAndroidChart/blob/master/MPChartExample/src/com/xxmassdeveloper/mpchartexample/RealtimeLineChartActivity.java)
