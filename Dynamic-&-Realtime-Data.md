@@ -1,8 +1,12 @@
-## Disclaimer: MPAndroidChart does not officially support dynamic & realtime data.
+### Disclaimer: MPAndroidChart does not officially support dynamic & realtime data
 
-If you are looking for a solution that can handle 100.000+ data points in real time, check out [**SciChart**](https://store.scichart.com/) and get **5% discount** with this SciChart **coupon code: MPANDROIDCHART**
+If you are looking for a **high performanc**e solution that can handle 100.000+ data points in real time, check out [**SciChart**](https://store.scichart.com/) and get **5% discount** with this SciChart **coupon code**: 
 
-### Getting started
+### Coupon code: MPANDROIDCHART
+
+The coupon code also works for multiple licenses.
+
+## Getting started
 
 For **adding new data** to the chart or **removing data** dynamically, there are various methods that allow to either add or remove `Entry` objects to an existing `DataSet` or `DataSet` objects to/from an existing `ChartData` object. 
 
