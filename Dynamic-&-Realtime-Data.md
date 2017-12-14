@@ -4,7 +4,7 @@ If you are looking for a **high performance** solution that can handle 100.000+ 
 
 ### Coupon code: MPANDROIDCHART
 
-The coupon code also works for multiple licenses.
+The coupon code also works for multiple licenses and can be entered directly on the checkout page.
 
 ## Getting started
 
