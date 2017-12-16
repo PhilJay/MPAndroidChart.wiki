@@ -2,7 +2,7 @@
 
 If you are looking for a **high performance** solution that can handle 100.000+ data points in real time, check out [**SciChart**](https://store.scichart.com/) and get **5% discount** with this SciChart **coupon code**: 
 
-### Coupon code: MPANDROIDCHART
+### Coupon code:
 
 The coupon code also works for multiple licenses and can be entered directly on the checkout page.
 
