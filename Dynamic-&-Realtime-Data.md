@@ -1,4 +1,4 @@
-### Disclaimer: MPAndroidChart does not officially support dynamic & realtime data
+### Disclaimer: No official support for dynamic & realtime data
 
 Enterprise Solution | 5% Discount
 -----
