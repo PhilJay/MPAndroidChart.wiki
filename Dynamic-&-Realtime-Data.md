@@ -16,7 +16,7 @@ All MPAndroidChart users are entitled to a special **discount of 5%** off the [S
 <br/>
 
 
-### Coupon code: MPANDROIDCHART
+### Coupon discount code: MPANDROIDCHART
 
 The coupon code also works for multiple licenses and can be entered directly on the checkout page.
 
