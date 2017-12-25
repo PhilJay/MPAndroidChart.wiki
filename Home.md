@@ -17,6 +17,8 @@ All MPAndroidChart users are entitled to a special **discount of 5%** off the <a
 <br/>
 <br/>
 
+### Core features
+For a list of core features of this library, visit [this page](https://github.com/PhilJay/MPAndroidChart/wiki/Core-Features).
 
 ### Contributing & Issues
 If you want to contribute to this project, please review the [guidelines of contribution](https://github.com/PhilJay/MPAndroidChart/blob/master/CONTRIBUTING.md) before doing so. Before creating new issues, please study the [questions & issues](https://github.com/PhilJay/MPAndroidChart#questions--issues) section, thank you. Your contribution is very much appreciated.
