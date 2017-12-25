@@ -80,9 +80,11 @@ It exists! You can have a look at it [here](https://jitpack.io/com/github/PhilJa
 
 - [25. Realm.io mobile database](https://github.com/PhilJay/MPAndroidChart/wiki/Realm.io-database-integration)
 
-- [26. Creating your own (custom) DataSets](https://github.com/PhilJay/MPAndroidChart/wiki/Custom-DataSets)
+- [26. Xamarin](https://github.com/PhilJay/MPAndroidChart/wiki/Xamarin)
 
-- [27. Miscellaneous (more useful stuff)](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
+- [27. Creating your own (custom) DataSets](https://github.com/PhilJay/MPAndroidChart/wiki/Custom-DataSets)
+
+- [28. Miscellaneous (more useful stuff)](https://github.com/PhilJay/MPAndroidChart/wiki/Miscellaneous)
 
 
 ### Other Information
