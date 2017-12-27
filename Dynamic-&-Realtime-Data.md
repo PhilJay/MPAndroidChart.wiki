@@ -1,6 +1,6 @@
 ### Disclaimer: No official support for dynamic & realtime data
 
-[Enterprise Solution | 5% Discount](http://store.scichart.com?productTab=Android&CouponCode=MPANDROIDCHART)
+[Enterprise Solution 5% Discount Coupon | SciChart](http://store.scichart.com?productTab=Android&CouponCode=MPANDROIDCHART)
 -----
 
 <img align="left" width="190" height="190" style="margin:0px 15px 0px 0px" src="https://raw.github.com/PhilJay/MPChart/master/design/other/left.png">
