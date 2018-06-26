@@ -19,8 +19,6 @@ This page lists the most important core features of **MPAndroidChart**.
  - Lightweight (method count ~1.4K)
  - Available as **.jar file** (only 500kb in size)
  - Available as **gradle dependency** and via **maven**
- - Good [documentation][1]
- - [Example Project][2] (code for demo-application)
  - [Google-PlayStore Demo Application](https://play.google.com/store/apps/details?id=com.xxmassdeveloper.mpchartexample)
  - Widely used, great support on both [GitHub](https://github.com/PhilJay/MPAndroidChart/issues) and stackoverflow - [mpandroidchart](https://stackoverflow.com/questions/tagged/mpandroidchart)
  - Also available for **iOS**: [Charts](https://github.com/danielgindi/Charts) (API works the same way)
