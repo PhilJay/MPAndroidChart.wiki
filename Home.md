@@ -1,4 +1,4 @@
-Welcome to the Documentation of the **MPAndroidChart** library. If you want to stay up to date regarding Kotlin and Android development, sign up for my [**daily coding newsletter**](https://philjay.substack.com).
+Welcome to the Documentation of the **MPAndroidChart** library. If you want to stay up to date regarding Kotlin and Android development, sign up for my [**daily coding newsletter**](https://philjay.substack.com/subscribe).
 
 ## [Realtime Graphing Solution | SciChart](https://scichart.com/android-chart-features?source=MPAndroidChart)
 
