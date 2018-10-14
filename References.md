@@ -10,14 +10,17 @@ This is a small list containing some of the many projects that are **using this 
 
 **Your project is not on the list?** Please send an e-mail containing the link to the Google PlayStore - I will gladly add your project to the list.
 
+- George Go (Banking)
+https://play.google.com/store/apps/details?id=at.erstebank.george
+
+- Drivvo - Vehicle Management
+https://play.google.com/store/apps/details?id=br.com.ctncardoso.ctncar
+
 - Blood Pressure Companion
 https://play.google.com/store/apps/details?id=de.medando.bloodpressurecompanion
 
 - Smoke Free - Stop smoking help
 https://play.google.com/store/apps/details?id=com.portablepixels.smokefree
-
-- Drivvo - Vehicle Management
-https://play.google.com/store/apps/details?id=br.com.ctncardoso.ctncar
 
 - Phone Addiction
 https://play.google.com/store/apps/details?id=com.tutorialsface.phoneaddiction
