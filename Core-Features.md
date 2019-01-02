@@ -15,7 +15,8 @@ This page lists the most important core features of **MPAndroidChart**.
  - Listeners for touch, gesture & selection callbacks
  - Fully customizeable (paints, typefaces, legends, colors, background, dashed lines, ...)
  - [Realm.io](https://realm.io) mobile database support via [MPAndroidChart-Realm](https://github.com/PhilJay/MPAndroidChart-Realm) library
- - Smooth rendering for up to **10.000** data points in Line- and BarChart (tested on OnePlus One)
+ - Smooth rendering for up to **10.000** data points in Line- and BarChart
+(tested on OnePlus One)
  - Lightweight (method count ~1.4K)
  - Available as **.jar file** (only 500kb in size)
  - Available as **gradle dependency** and via **maven**
