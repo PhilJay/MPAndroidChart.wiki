@@ -135,3 +135,6 @@ https://play.google.com/store/apps/details?id=com.edlewjr.lifecycles
 
 - ACDTools Meditation Timer
 https://play.google.com/store/apps/details?id=org.godotengine.ACDTools
+
+- Stock Screener
+https://play.google.com/store/apps/details?id=net.aifinancials.stockscreener
