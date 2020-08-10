@@ -138,3 +138,6 @@ https://play.google.com/store/apps/details?id=org.godotengine.ACDTools
 
 - Stock Screener
 https://play.google.com/store/apps/details?id=net.aifinancials.stockscreener
+
+- Statistical Life Points Calculator
+https://play.google.com/store/apps/details?id=com.cyberskamp.statisticallifepointscalculator
