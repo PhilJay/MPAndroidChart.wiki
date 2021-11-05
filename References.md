@@ -141,3 +141,6 @@ https://play.google.com/store/apps/details?id=net.aifinancials.stockscreener
 
 - Statistical Life Points Calculator
 https://play.google.com/store/apps/details?id=com.cyberskamp.statisticallifepointscalculator
+
+- AnyTracker
+https://play.google.com/store/apps/details?id=com.shervinkoushan.anyTracker
