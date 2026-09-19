@@ -1,8 +1,7 @@
-Welcome to the Documentation of the **MPAndroidChart** library. If you want to stay up to date regarding Kotlin and Android development, sign up for my [**coding newsletter**](https://philjay.substack.com/subscribe).
 
 ## Documentation
 
-The [documentation of MPAndroidChart](https://weeklycoding.com/mpandroidchart/) has moved to it's own [website & blog](https://weeklycoding.com/mpandroidchart/).
+The [documentation of MPAndroidChart](https://philjay.cc/mpandroidchart/) has all details on how to use the library.
 
 ### Contributing & Issues
 If you want to contribute to this project, please review the [guidelines of contribution](https://github.com/PhilJay/MPAndroidChart/blob/master/CONTRIBUTING.md) before doing so. Before creating new issues, please study the [questions & issues](https://github.com/PhilJay/MPAndroidChart#questions--issues) section, thank you. Your contribution is very much appreciated.
